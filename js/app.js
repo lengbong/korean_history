@@ -472,7 +472,7 @@
   }
 
   function setActiveTab(page) {
-    const tab = { era: 'timeline', nations: 'timeline', nation: 'timeline', nstory: 'timeline', nquiz: 'quiz' }[page] || page;
+    const tab = { era: 'timeline', chron: 'timeline', nations: 'timeline', nation: 'timeline', nstory: 'timeline', nquiz: 'quiz' }[page] || page;
     document.querySelectorAll('.tabs a').forEach(a => {
       if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
@@ -638,6 +638,7 @@
         <span class="era-emoji" aria-hidden="true">${e.emoji}</span>
         <div><p class="era-track">${TRACKS[e.track].icon} ${TRACKS[e.track].name}</p><h1>${esc(e.name)}</h1><p>${esc(e.period)}</p></div>
       </header>
+      ${hook('eraTabs', e, 'story')}
       ${modeSwitch(e.color, 'data-era-mode')}
       <section id="story" class="story" aria-live="polite"></section>
       <div id="deep-panels"></div>
@@ -1445,10 +1446,11 @@
     registerView: (page, fn) => { extraViews[page] = fn; },
     // 화면 중간에 다른 파일이 HTML을 끼워 넣는 자리 (home, timeline, quizMenu)
     registerHook: (name, fn) => { hooks[name] = fn; },
+    getHook: name => hooks[name],
     me, save, esc, shuffle, pick, sfx, confetti, openModal, closeModal, focusHeading,
     award, cardTile, rewardCards, speakBtn, stopSpeak, cardById, eraById,
     grown, praise, wrongMsg, storyMode, setStoryMode, STORY_MODES, loadDeep, readMin,
-    loadVideos, videoPanel, ytGroup,
+    loadVideos, videoPanel, ytGroup, viewEra, setTrack,
   };
 
   // ---------- 이벤트 ----------
