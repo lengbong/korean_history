@@ -35,7 +35,6 @@
       ],
       note: '교과서 지도에 칠해진 고조선의 ‘세력 범위’는 유물 분포로 추정한 문화권이다. 실제로 직접 다스린 영토의 경계선으로 읽으면 안 된다.',
       related: ['dangun', 'yan-war', 'iron-sehyeong'], dict: ['비파형 동검', '고인돌'], photo: ['goj-bipa', 'goj-map', 'pre-dolmen'],
-      find: [{ q: 'Liaoning bronze dagger', cap: '요령 지방에서 나온 비파형 동검' }],
     },
     {
       id: 'eight-laws', part: 'o1', y: -500, when: '고조선 시기', kind: 'system',
@@ -50,7 +49,6 @@
       facts: [['살인', '즉시 사형으로 갚는다'], ['상해', '곡식으로 배상한다'], ['절도', '노비로 삼는다. 속죄하려면 50만 전을 낸다']],
       note: '이 기록은 고조선 사람이 아니라 한나라 역사가가 남겼다. 50만 전이라는 액수는 한나라식 표현일 수 있고, 법을 중국에서 온 기자의 가르침과 연결한 대목은 오늘날 학계에서 대체로 받아들이지 않는다.',
       related: ['dangun', 'commanderies', 'buyeo'], dict: ['범금 8조'], photo: ['goj-hanshu'],
-      find: [{ q: 'Book of Han', cap: '고조선의 법을 전하는 『한서』' }],
     },
     {
       id: 'yan-war', part: 'o1', y: -300, when: '기원전 4세기 후반~3세기 초', kind: 'war',
@@ -63,7 +61,6 @@
         '많은 연구자는 이 패배를 계기로 고조선의 중심이 요령에서 대동강 유역으로 옮겨 갔다고 본다. 한편 전쟁과 함께 연의 철기와 화폐도 밀려들었다. 평안도와 압록강 일대에서 무더기로 나온 칼 모양 돈 **명도전**이 그 흔적이다. 적이 가져온 기술과 물건은 고조선이 새 땅에서 다시 일어서는 재료가 되었다.',
       ],
       related: ['bipa-culture', 'iron-sehyeong', 'wiman'], dict: [], photo: ['goj-mingdao'],
-      find: [{ q: 'Warring States period map Yan', cap: '전국 시대의 일곱 강국과 연나라의 위치' }],
     },
     {
       id: 'iron-sehyeong', part: 'o1', y: -290, when: '기원전 5~3세기 무렵', kind: 'culture',
@@ -90,7 +87,6 @@
       facts: [['기원전 195 무렵', '연왕 노관이 흉노로 망명, 위만도 고조선으로 이동'], ['집권 전', '준왕이 박사로 삼고 서쪽 변경을 맡김'], ['기원전 194 무렵', '준왕을 몰아내고 왕위에 오름'], ['집권 뒤', '진번·임둔을 복속해 영토 확장']],
       note: '위만이 어떤 핏줄이었는지는 확실하지 않다. 상투와 옷차림을 근거로 고조선계 사람이었다고 보기도 하지만, 그것만으로 단정하기는 어렵다.',
       related: ['iron-sehyeong', 'relay-trade', 'han-war'], dict: ['위만 조선'], photo: ['goj-semhyeong'],
-      find: [{ q: 'Wiman Joseon map', cap: '위만 조선과 주변 세력을 나타낸 지도' }],
     },
     {
       id: 'relay-trade', part: 'o2', y: -150, when: '기원전 2세기', kind: 'system',
@@ -103,7 +99,6 @@
         '때마침 한나라에는 정복 군주 무제가 있었다. 그는 북쪽의 흉노와 큰 전쟁을 벌이는 중이었고, 동쪽의 고조선이 흉노와 손잡는 일을 걱정했을 것으로 보인다. 교역로를 둘러싼 갈등에 국제 정세가 겹치면서, 부의 원천이던 길목은 전쟁터로 바뀌어 갔다.',
       ],
       related: ['wiman', 'han-war', 'samhan'], dict: ['위만 조선'], photo: ['goj-mingdao'],
-      find: [{ q: 'Ban Liang coin Han', cap: '중국 화폐 반량전. 한반도에서도 출토되어 교역을 보여 준다' }, { q: 'Emperor Wu of Han', cap: '고조선을 침략한 한 무제의 초상' }],
     },
     {
       id: 'han-war', part: 'o2', y: -109, when: '기원전 109~108', kind: 'war', major: true,
@@ -117,7 +112,6 @@
       ],
       facts: [['기원전 109', '사신 섭하 사건, 한나라의 침공'], ['전쟁 초기', '고조선이 한나라 수군과 육군을 막아 냄'], ['기원전 108 여름', '우거왕 피살, 성기의 항전 끝에 왕검성 함락'], ['전쟁 뒤', '한나라가 군현 설치']],
       related: ['relay-trade', 'commanderies', 'wiman'], dict: ['위만 조선'], photo: [],
-      find: [{ q: 'Emperor Wu of Han', cap: '한 무제의 초상' }, { q: 'Han conquest of Gojoseon map', cap: '한나라의 고조선 침략 경로' }, { q: 'Records of the Grand Historian', cap: '전쟁의 전말을 전하는 사마천의 『사기』' }],
     },
     {
       id: 'commanderies', part: 'o2', y: -108, when: '기원전 108~기원후 313년 무렵', kind: 'system',
@@ -131,7 +125,6 @@
       ],
       note: '학계의 다수는 유물과 기록을 근거로 낙랑군의 중심이 평양 일대였다고 본다. 이 사실이 한반도의 발전을 모두 중국 덕분으로 돌린 일제 식민 사학의 주장을 뒷받침하는 것은 아니다. 위치 문제와 역사 해석은 나누어 보아야 한다.',
       related: ['han-war', 'eight-laws', 'early-goguryeo', 'samhan'], dict: ['범금 8조'], photo: [],
-      find: [{ q: 'Lelang Commandery', cap: '낙랑 시기의 유물' }, { q: 'Lelang painted basket', cap: '평양 채협총에서 나온 낙랑 시기의 채화 칠 상자' }, { q: 'Lelang roof tile', cap: '낙랑의 글자가 새겨진 막새기와' }],
     },
     {
       id: 'buyeo', part: 'o3', y: -100, when: '기원전 2세기 무렵~494', kind: 'system', major: true,
@@ -144,7 +137,6 @@
         '부여는 3세기 말부터 선비족의 침입으로 크게 흔들렸고, 결국 494년 고구려에 들어갔다. 그러나 이름은 오래 살아남았다. 고구려의 주몽은 부여에서 내려왔다고 했고, 백제 왕실은 성을 부여씨라 했으며 한때 나라 이름을 남부여로 바꾸기도 했다. 부여는 사라진 북쪽 나라가 아니라 삼국의 기억 속 뿌리였다.',
       ],
       related: ['early-goguryeo', 'festivals', 'okjeo-dongye'], dict: ['사출도', '영고'], photo: [],
-      find: [{ q: 'Buyeo kingdom gold', cap: '부여의 금제 장신구' }, { q: 'Buyeo kingdom map', cap: '부여와 주변 여러 나라의 위치' }, { q: 'Buyeo Laoheshen', cap: '중국 지린성 라오허선 유적에서 나온 부여 계통 유물' }],
     },
     {
       id: 'early-goguryeo', part: 'o3', y: -37, when: '기원전 37년(전승)~3세기', kind: 'culture',
@@ -157,7 +149,6 @@
         '10월이면 온 나라가 모여 **동맹**이라는 제천 행사를 열고, 나라 동쪽 큰 굴에서 신을 맞아 제사 지냈다. 시조와 그 어머니를 섬기는 의례였다고 보는 견해가 많다. 함께 싸우고 함께 제사 지낸 경험은 다섯 부를 한 나라로 묶었고, 고구려는 이윽고 옥저와 동예를 누르는 강국으로 나아간다.',
       ],
       related: ['buyeo', 'okjeo-dongye', 'festivals', 'commanderies'], dict: ['동맹'], photo: ['card-jumong', 'dict-muyongchong'],
-      find: [{ q: 'Wunü Mountain', cap: '중국 환런의 오녀산성. 고구려의 첫 도읍 졸본과 관련된 곳으로 꼽힌다' }],
     },
     {
       id: 'okjeo-dongye', part: 'o3', y: -36, when: '기원 전후~3세기', kind: 'system',
@@ -172,7 +163,6 @@
       facts: [['옥저', '민며느리제, 가족 공동 무덤, 해산물과 소금'], ['동예', '책화, 족외혼, 무천, 단궁·과하마·반어피'], ['공통', '왕이 없고 읍군·삼로가 마을을 다스림']],
       note: '이들에 관한 이야기는 거의 3세기 중국 역사책 『삼국지』 위서 동이전에 기대고 있다. 바깥 사람의 눈으로 본 기록이라 낯선 풍속이 두드러지게 적혔을 수 있다.',
       related: ['early-goguryeo', 'festivals', 'buyeo'], dict: ['민며느리제', '책화', '무천'], photo: [],
-      find: [{ q: 'Samhan Proto Three Kingdoms map', cap: '옥저와 동예, 주변 나라의 위치를 나타낸 지도' }, { q: 'Records of the Three Kingdoms fragment', cap: '여러 나라의 풍속을 전하는 『삼국지』의 옛 사본' }, { q: 'spotted seal Korea', cap: '동예의 특산물 반어피의 재료로 여겨지는 바다표범' }],
     },
     {
       id: 'samhan', part: 'o3', y: -35, when: '기원전 2세기 무렵~3세기', kind: 'system',
@@ -186,7 +176,6 @@
       ],
       note: '마을 어귀에 새를 앉힌 장대인 솟대가 소도에서 비롯되었다는 이야기는 널리 알려졌지만, 직접 이어진다는 확실한 증거가 있는 것은 아니다.',
       related: ['festivals', 'relay-trade', 'iron-sehyeong', 'commanderies'], dict: ['소도'], photo: [],
-      find: [{ q: 'Sotdae Korea', cap: '마을 어귀에 세우는 솟대. 소도와 관련짓는 견해가 있다' }, { q: 'Samhan map', cap: '마한·진한·변한의 위치' }, { q: 'Byeonhan iron ingot', cap: '돈처럼 쓰인 덩이쇠' }],
     },
     {
       id: 'festivals', part: 'o3', y: -34, when: '여러 나라 시대', kind: 'culture',
@@ -200,7 +189,6 @@
       ],
       facts: [['영고', '부여 · 12월(은나라 달력 정월)'], ['동맹', '고구려 · 10월'], ['무천', '동예 · 10월'], ['계절제', '삼한 · 5월과 10월']],
       related: ['buyeo', 'early-goguryeo', 'okjeo-dongye', 'samhan'], dict: ['영고', '동맹', '무천', '소도'], photo: ['goj-cheonjedan', 'goj-chamseong'],
-      find: [{ q: 'Muyongchong dancers mural', cap: '고구려 무용총의 춤추는 사람들. 옛사람의 가무를 보여 준다' }],
     },
   ],
 });

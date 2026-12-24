@@ -24,7 +24,6 @@
       ],
       facts: [['8.15', '일본 항복, 조선 건국 준비 위원회 활동 시작'], ['9.6', '조선 인민 공화국 선포'], ['9.8', '미군 인천 상륙'], ['9.9', '서울에서 일본군 항복 조인, 미군정 시작'], ['11월', '김구 등 임시 정부 요인 1진 귀국']],
       related: ['trusteeship', 'coalition', 'election510'], dict: ['조선 건국 준비 위원회'], photo: [],
-      find: [{ q: 'Japanese surrender Seoul September 1945', cap: '1945년 9월 9일 서울에서 열린 일본군 항복 조인식' }, { q: '38th parallel Korea sign', cap: '38도선을 알리는 표지' }, { q: 'Lyuh Woon-hyung 1945', cap: '광복 직후의 여운형' }],
     },
     {
       id: 'trusteeship', part: 'k1', y: 1945.9, when: '1945.12~1947', kind: 'event',
@@ -38,7 +37,6 @@
       ],
       note: '1945년 12월 27일 동아일보는 소련이 신탁 통치를, 미국이 즉시 독립을 주장한다고 보도했다. 실제로 신탁 통치를 오래 구상하고 먼저 제안한 쪽은 미국이어서, 이 보도는 대표적인 오보로 꼽힌다.',
       related: ['line38', 'coalition', 'northsouth48'], dict: ['모스크바 3국 외상 회의'], photo: [],
-      find: [{ q: 'anti-trusteeship Korea 1945', cap: '신탁 통치에 반대하는 시위' }, { q: 'US-Soviet Joint Commission Korea 1946', cap: '1946년 서울에서 열린 미소 공동 위원회' }],
     },
     {
       id: 'coalition', part: 'k1', y: 1946, when: '1946~1947', kind: 'event',
@@ -52,7 +50,6 @@
       ],
       facts: [['1946.6', '이승만의 정읍 발언'], ['1946.7', '좌우 합작 위원회 구성'], ['1946.10', '좌우 합작 7원칙 발표'], ['1947.7', '여운형 암살']],
       related: ['trusteeship', 'northsouth48', 'line38'], dict: ['좌우 합작 운동'], photo: [],
-      find: [{ q: 'Lyuh Woon-hyung', cap: '좌우 합작을 이끈 여운형' }, { q: 'Kim Kyu-sik', cap: '좌우 합작 위원회의 우측 대표 김규식' }],
     },
     {
       id: 'jeju43', part: 'k1', y: 1947.2, when: '1947.3~1954.9', kind: 'war',
@@ -67,7 +64,6 @@
       facts: [['1947.3.1', '경찰 발포로 주민 6명 사망'], ['1948.4.3', '무장대의 봉기'], ['1948.11', '제주도에 계엄 선포, 중산간 마을 초토화'], ['1954.9', '한라산 출입 금지 해제'], ['2000', '4·3 특별법 제정'], ['2003', '정부 진상 보고서 확정, 대통령 사과'], ['2025', '기록물 유네스코 세계 기록 유산 등재']],
       note: '희생자 수는 정부 진상 조사 보고서가 인구 변동 등으로 추정한 값이고, 위원회가 심사해 결정한 희생자는 이보다 적다. ‘봉기’와 ‘항쟁’ 등 사건을 부르는 이름에도 시각 차이가 남아 있어 공식 명칭은 ‘제주 4·3 사건’이다.',
       related: ['election510', 'northsouth48', 'civilians'], dict: ['제주 4·3 사건', '5·10 총선거'], photo: [],
-      find: [{ q: 'Jeju 4.3 Peace Park', cap: '제주 4·3 평화 공원' }, { q: 'Jeju uprising 1948', cap: '제주 4·3 당시의 모습' }],
     },
     {
       id: 'northsouth48', part: 'k1', y: 1948.3, when: '1948.4', kind: 'event',
@@ -80,7 +76,6 @@
         '김구와 김규식은 돌아와 5·10 총선거에 참여하지 않았다. 결국 그해 여름과 가을 남북에 두 정부가 섰고, 김구는 1949년 6월 26일 경교장에서 육군 소위 안두희의 총에 숨졌다. 현실을 몰랐던 이상이라는 평가와, 분단 뒤에 올 **전쟁을 내다본** 결단이었다는 평가가 함께 있다. 적어도 그의 걱정은 두 해 뒤 현실이 되었다.',
       ],
       related: ['coalition', 'election510', 'war-outbreak'], dict: ['남북 협상'], photo: ['card-kimgu'],
-      find: [{ q: 'Kim Gu 38th parallel 1948', cap: '1948년 38선 앞에 선 김구 일행' }, { q: 'Gyeonggyojang House', cap: '김구가 마지막까지 머문 서울 경교장' }],
     },
     {
       id: 'election510', part: 'k1', y: 1948.5, when: '1948.5~8', kind: 'event', major: true,
@@ -94,7 +89,6 @@
       ],
       facts: [['5.10', '제헌 국회의원 총선거'], ['5.31', '제헌 국회 개원'], ['7.17', '헌법 공포'], ['7.20', '국회, 이승만을 대통령으로 선출'], ['8.15', '대한민국 정부 수립 선포'], ['12.12', '유엔 총회의 승인']],
       related: ['northsouth48', 'jeju43', 'antijapan', 'landreform'], dict: ['5·10 총선거', '제헌 국회'], photo: ['kr-1948', 'card-taegukgi'],
-      find: [{ q: 'South Korea election May 1948', cap: '1948년 5·10 총선거 투표 모습' }],
     },
     {
       id: 'antijapan', part: 'k2', y: 1948.7, when: '1948.9~1949.8', kind: 'system',
@@ -108,7 +102,6 @@
       ],
       facts: [['1948.9', '반민족 행위 처벌법 공포'], ['1949.1', '특위 활동 시작, 박흥식 체포'], ['1949.6.6', '경찰의 특위 사무실 습격'], ['1949.8', '공소 시효 만료로 활동 종료']],
       related: ['election510', 'landreform', 'rhee'], dict: ['반민특위', '제헌 국회'], photo: [],
-      find: [{ q: '반민특위', cap: '반민족 행위 특별 조사 위원회 관련 자료' }, { q: 'Yi Kwang-su writer', cap: '반민특위에 체포된 문인 이광수' }, { q: 'Hwashin Department Store', cap: '박흥식이 운영한 서울 종로의 화신 백화점' }],
     },
     {
       id: 'landreform', part: 'k2', y: 1949.5, when: '1949~1950년대', kind: 'system',
@@ -122,7 +115,6 @@
       ],
       note: '남한은 유상 매수·유상 분배, 북한은 무상 몰수·무상 분배였다. 다만 북한에서 나누어 준 땅은 마음대로 팔 수 없었고, 1950년대에 협동 농장으로 묶였다.',
       related: ['election510', 'war-outbreak', 'fiveyear'], dict: ['농지 개혁법', '제헌 국회'], photo: [],
-      find: [{ q: 'Korea farmer 1950 rice', cap: '1950년 무렵 농사짓는 농민' }, { q: '지가증권', cap: '농지 대금으로 지주에게 준 지가 증권' }, { q: 'Korea rice paddy 1946', cap: '광복 직후의 농촌' }],
     },
     {
       id: 'war-outbreak', part: 'k2', y: 1950.48, when: '1950.6~9', kind: 'war', major: true,
@@ -137,7 +129,6 @@
       facts: [['6.25', '북한군의 전면 남침'], ['6.28', '한강 인도교 폭파, 서울 함락'], ['7.5', '오산 죽미령에서 미군의 첫 전투'], ['7.14', '작전 지휘권 이양'], ['8~9월', '낙동강 방어선 전투']],
       note: '누가 먼저 공격했는가는 더 이상 학문적 쟁점이 아니다. 전면전은 북한의 계획된 남침으로 시작되었다. 다만 해방 뒤의 좌우 갈등과 38선 충돌이라는 배경을 함께 보아야 전쟁의 성격을 온전히 이해할 수 있다.',
       related: ['incheon', 'civilians', 'northsouth48', 'armistice'], dict: ['애치슨 선언', '인천 상륙 작전'], photo: [],
-      find: [{ q: 'Pusan Perimeter 1950', cap: '1950년 여름 낙동강 방어선의 유엔군' }, { q: 'Hangang bridge 1950 destroyed', cap: '1950년 폭파된 한강 다리' }, { q: 'Task Force Smith Korea', cap: '1950년 7월 한국에 도착한 미군 스미스 부대' }],
     },
     {
       id: 'incheon', part: 'k2', y: 1950.7, when: '1950.9~1951.3', kind: 'war',
@@ -151,7 +142,6 @@
       ],
       facts: [['9.15', '인천 상륙 작전'], ['9.28', '서울 수복'], ['10.19', '평양 점령, 중국군이 압록강을 건넘'], ['12월', '흥남 철수'], ['1951.1.4', '서울을 다시 내줌'], ['1951.3', '서울 재수복']],
       related: ['war-outbreak', 'civilians', 'armistice'], dict: ['인천 상륙 작전', '1·4 후퇴'], photo: ['korea-incheon'],
-      find: [{ q: 'Hungnam evacuation refugees', cap: '1950년 12월 흥남 철수 때의 피란민' }, { q: 'Chosin Reservoir marines', cap: '장진호 전투의 미 해병대' }],
     },
     {
       id: 'civilians', part: 'k2', y: 1950.9, when: '1950~1953', kind: 'war',
@@ -165,7 +155,6 @@
       ],
       note: '민간인 희생자의 정확한 수는 알 수 없고 자료마다 차이가 크다. 가해의 주체도 북한군과 좌익, 국군과 경찰, 우익 단체, 미군으로 다양해 어느 한쪽의 일로만 기억하면 실제 모습을 놓치게 된다.',
       related: ['war-outbreak', 'incheon', 'jeju43', 'aftermath'], dict: ['1·4 후퇴'], photo: ['kr-refugees'],
-      find: [{ q: 'No Gun Ri bridge', cap: '총탄 자국이 남은 충북 영동 노근리 쌍굴 다리' }, { q: 'Korean War refugees Pusan', cap: '부산으로 몰려든 피란민' }],
     },
     {
       id: 'armistice', part: 'k2', y: 1953, when: '1951.7~1953.7', kind: 'event', major: true,
@@ -180,7 +169,6 @@
       facts: [['1951.7', '개성에서 정전 회담 시작'], ['1952.10', '백마고지 전투'], ['1953.6.18', '이승만 정부의 반공 포로 석방'], ['1953.7.27', '판문점에서 정전 협정 체결'], ['1953.10.1', '한미 상호 방위 조약 조인'], ['1954', '제네바 정치 회담 결렬']],
       note: '지금의 휴전선은 38선과 다르다. 서쪽은 38선보다 남쪽으로, 동쪽은 북쪽으로 기울어 개성은 북한 땅이, 철원과 속초 등은 남한 땅이 되었다.',
       related: ['incheon', 'aftermath', 'rhee'], dict: ['정전 협정', '한미 상호 방위 조약'], photo: ['kr-armistice', 'dict-panmunjom'],
-      find: [{ q: 'Korean Demilitarized Zone', cap: '비무장 지대' }],
     },
     {
       id: 'aftermath', part: 'k2', y: 1953.8, when: '1950년대', kind: 'system',
@@ -193,7 +181,6 @@
         '그래도 이 시기를 폐허로만 기억할 수는 없다. 사람들은 천막 아래에서도 아이를 학교에 보냈다. 의무 교육이 퍼져 해방 무렵 열에 여덟 가까이였던 **문맹**은 1950년대 말 크게 줄었다. 무너진 것 위에서 자란 이 세대가 1960년의 광장과 그 뒤의 공장을 채우게 된다.',
       ],
       related: ['armistice', 'civilians', 'fiveyear', 'rhee'], dict: ['정전 협정', '한미 상호 방위 조약'], photo: ['kr-refugees'],
-      find: [{ q: 'KBS Finding Dispersed Families', cap: '1983년 KBS 이산가족 찾기 때 벽보를 살피는 사람들' }, { q: 'Seoul 1950s ruins Korean War', cap: '전쟁으로 부서진 서울 거리' }],
     },
     {
       id: 'rhee', part: 'k2', y: 1954, when: '1948~1960', kind: 'king',
@@ -207,7 +194,6 @@
       ],
       facts: [['1948.7', '국회에서 초대 대통령으로 선출'], ['1952.7', '발췌 개헌, 이어 직선제로 재선'], ['1953.10', '한미 상호 방위 조약 조인'], ['1954.11', '사사오입 개헌'], ['1959.7', '조봉암 사형 집행'], ['1960.4.26', '하야 발표']],
       related: ['election510', 'armistice', 'april19', 'antijapan'], dict: ['발췌 개헌', '사사오입 개헌', '한미 상호 방위 조약'], photo: [],
-      find: [{ q: 'Syngman Rhee', cap: '이승만 대통령' }, { q: 'Cho Bong-am', cap: '진보당을 이끈 조봉암' }],
     },
     {
       id: 'april19', part: 'k2', y: 1960.3, when: '1960.2~4', kind: 'war', major: true,
@@ -221,7 +207,6 @@
       ],
       facts: [['2.28', '대구 고등학생 시위'], ['3.15', '부정 선거와 마산 시위'], ['4.11', '김주열의 시신 발견'], ['4.19', '전국 시위, 경찰의 발포'], ['4.25', '대학교수단 시위'], ['4.26', '이승만 하야 발표']],
       related: ['rhee', 'coup516', 'june87', 'buma'], dict: ['3·15 부정 선거', '4·19 혁명'], photo: ['kr-419'],
-      find: [{ q: 'April 19th National Cemetery', cap: '서울 수유동의 국립 4·19 민주 묘지' }],
     },
     {
       id: 'coup516', part: 'k3', y: 1961, when: '1960.8~1963', kind: 'event',
@@ -235,7 +220,6 @@
       ],
       facts: [['1960.6', '내각 책임제 개헌'], ['1960.8', '장면 내각 출범'], ['1961.5.16', '군사 정변'], ['1961.6', '중앙정보부 설치'], ['1962.12', '대통령 중심제 개헌'], ['1963.10', '박정희 대통령 당선']],
       related: ['april19', 'fiveyear', 'yusin'], dict: ['장면 내각', '5·16 군사 정변', '경제 개발 5개년 계획'], photo: [],
-      find: [{ q: 'Park Chung-hee May 16 coup 1961', cap: '1961년 5·16 군사 정변 때의 박정희' }, { q: 'Chang Myon', cap: '장면 국무총리' }],
     },
     {
       id: 'fiveyear', part: 'k3', y: 1962, when: '1962~1981', kind: 'system', major: true,
@@ -249,7 +233,6 @@
       ],
       facts: [['1962', '제1차 계획 시작, 울산 공업 단지 착공'], ['1964', '연간 수출 1억 달러 돌파'], ['1973', '중화학 공업화 선언, 제1차 석유 파동'], ['1977', '수출 100억 달러 달성'], ['1981', '제4차 계획 종료']],
       related: ['coup516', 'korjapan', 'heavy', 'jeontaeil'], dict: ['경제 개발 5개년 계획'], photo: ['kr-posco', 'card-hangang'],
-      find: [{ q: 'South Korea factory workers 1960s', cap: '수출품을 만들던 공장의 노동자들' }, { q: 'Guro Industrial Complex', cap: '서울 구로 공단' }],
     },
     {
       id: 'germany', part: 'k3', y: 1963.9, when: '1963~1977', kind: 'system',
@@ -263,7 +246,6 @@
       ],
       note: '광부와 간호사의 임금을 담보로 서독의 차관을 빌렸다는 이야기가 널리 퍼져 있으나, 차관 교섭이 파견보다 앞섰고 임금이 담보로 잡힌 기록도 확인되지 않아 사실이 아니라는 연구가 있다. 파견 인원도 자료마다 조금씩 다르다.',
       related: ['fiveyear', 'vietnam', 'jeontaeil'], dict: ['경제 개발 5개년 계획'], photo: [],
-      find: [{ q: 'Korean nurses in Germany', cap: '서독으로 간 한국인 간호사들' }, { q: 'Namhae German Village', cap: '독일에서 돌아온 교포들이 정착한 남해 독일 마을' }, { q: 'Hamborn mine Duisburg', cap: '한국인 광부들이 일한 독일 뒤스부르크의 탄광' }],
     },
     {
       id: 'vietnam', part: 'k3', y: 1964.7, when: '1964~1973', kind: 'war',
@@ -277,7 +259,6 @@
       ],
       facts: [['1964.9', '의료진 등 비전투 부대 파견'], ['1965.10', '전투 부대 베트남 도착'], ['1966.3', '브라운 각서'], ['1973.3', '한국군 철수 완료'], ['1992.12', '한국·베트남 수교']],
       related: ['korjapan', 'fiveyear', 'germany', 'yusin'], dict: ['베트남 파병'], photo: [],
-      find: [{ q: 'Republic of Korea Army Vietnam War', cap: '베트남 전쟁에 파병된 한국군' }, { q: 'Tiger Division Vietnam Korean', cap: '맹호 부대 장병들' }],
     },
     {
       id: 'korjapan', part: 'k3', y: 1964.5, when: '1964~1965', kind: 'event',
@@ -291,7 +272,6 @@
       ],
       facts: [['1962.11', '김종필·오히라 메모'], ['1964.6.3', '서울에 비상계엄 선포'], ['1965.6.22', '한일 기본 조약과 부속 협정 조인'], ['2018.10', '대법원, 강제 동원 피해 배상 판결']],
       related: ['fiveyear', 'vietnam', 'heavy'], dict: ['한일 협정'], photo: [],
-      find: [{ q: 'Treaty on Basic Relations Japan Korea 1965', cap: '1965년 한일 기본 조약 조인' }, { q: '6·3 항쟁 1964', cap: '1964년 한일 회담 반대 시위' }, { q: 'Kim Jong-pil 1960s', cap: '한일 회담의 막후 교섭을 맡은 김종필' }],
     },
     {
       id: 'heavy', part: 'k3', y: 1970.5, when: '1968~1979', kind: 'system',
@@ -318,7 +298,6 @@
       ],
       note: '이때 지붕에 널리 쓰인 슬레이트에는 석면이 들어 있었다. 석면의 해로움이 알려진 뒤 이를 걷어 내는 일은 수십 년이 지난 지금까지 이어지고 있다.',
       related: ['fiveyear', 'heavy', 'yusin'], dict: ['새마을 운동'], photo: [],
-      find: [{ q: 'Saemaul Undong', cap: '새마을 운동 당시의 마을 공사' }, { q: 'Saemaul flag', cap: '새마을 깃발' }],
     },
     {
       id: 'jeontaeil', part: 'k3', y: 1970.9, when: '1970.11.13', kind: 'person',
@@ -332,7 +311,6 @@
       ],
       facts: [['1948', '대구에서 태어남'], ['1965 무렵', '평화 시장에서 일하기 시작'], ['1969', '재단사들과 바보회를 만듦'], ['1970.11.13', '분신, 22세로 숨짐'], ['1970.11.27', '청계 피복 노동조합 결성']],
       related: ['fiveyear', 'buma', 'june87', 'heavy'], dict: ['경제 개발 5개년 계획', '부마 민주 항쟁'], photo: [],
-      find: [{ q: 'Jeon Tae-il statue', cap: '서울 청계천 전태일 다리의 동상' }, { q: 'Cheonggyecheon Pyeonghwa Market', cap: '서울 청계천 평화 시장' }],
     },
     {
       id: 'joint74', part: 'k3', y: 1972.5, when: '1972.7.4', kind: 'event',
@@ -345,7 +323,6 @@
         '감격은 짧았다. 그해 10월 남쪽은 통일에 대비한다며 유신을 선포했고, 12월 북쪽은 김일성의 권한을 키운 새 헌법을 만들었다. 이듬해 대화는 끊겼다. 통일이 양쪽 **권력을 굳히는 명분**으로 쓰였다는 비판이 나오는 까닭이다. 그래도 세 원칙은 이후 남북이 만날 때마다 되돌아가는 출발점이 되었다.',
       ],
       related: ['yusin', 'nordpolitik', 'summit2000'], dict: ['7·4 남북 공동 성명', '유신 헌법'], photo: ['dict-panmunjom'],
-      find: [{ q: 'Nixon Mao 1972', cap: '1972년 중국을 찾은 닉슨과 마오쩌둥. 이 만남이 남북 대화에 영향을 주었다' }, { q: 'Lee Hu-rak', cap: '평양을 비밀리에 방문한 이후락' }],
     },
     {
       id: 'yusin', part: 'k3', y: 1972.8, when: '1972.10~1979.10', kind: 'system', major: true,
@@ -359,7 +336,6 @@
       ],
       facts: [['1969', '3선 개헌'], ['1971.4', '대통령 선거에서 김대중과 접전'], ['1972.10.17', '비상계엄 선포와 국회 해산'], ['1972.12', '유신 헌법 공포'], ['1974.1', '긴급 조치 1호'], ['1975.5', '긴급 조치 9호'], ['1979.10.26', '박정희 피살로 체제 붕괴']],
       related: ['joint74', 'buma', 'fiveyear', 'coup516'], dict: ['유신 헌법'], photo: [],
-      find: [{ q: 'Park Chung-hee president', cap: '박정희 대통령' }, { q: 'Myeongdong Cathedral', cap: '1976년 3·1 민주 구국 선언이 발표된 명동 성당' }, { q: 'Kim Dae-jung 1971', cap: '1971년 대통령 선거 무렵의 김대중' }],
     },
     {
       id: 'buma', part: 'k3', y: 1979.7, when: '1979.8~10', kind: 'war',
@@ -373,7 +349,6 @@
       ],
       facts: [['8.11', '신민당사의 YH 노동자 강제 해산'], ['10.4', '김영삼 의원 제명'], ['10.16', '부산에서 시위 시작'], ['10.18', '부산에 계엄 선포, 시위 마산으로 확산'], ['10.26', '박정희 대통령 피살']],
       related: ['yusin', 'may18', 'jeontaeil', 'june87'], dict: ['부마 민주 항쟁'], photo: [],
-      find: [{ q: 'Bu-Ma Democratic Protests', cap: '1979년 부마 민주 항쟁' }, { q: 'Kim Young-sam 1979', cap: '1979년 무렵의 김영삼' }, { q: 'Kim Jae-gyu', cap: '재판을 받는 김재규' }],
     },
     {
       id: 'may18', part: 'k4', y: 1980.4, when: '1979.12~1980.5', kind: 'war', major: true,
@@ -388,7 +363,6 @@
       facts: [['1979.12.12', '신군부의 군사 반란'], ['5.17', '비상계엄 전국 확대'], ['5.18', '광주에서 시위와 유혈 진압'], ['5.21', '도청 앞 집단 발포'], ['5.27', '계엄군의 도청 진압'], ['1997.4', '전두환·노태우 유죄 확정, 그해 말 사면'], ['2011', '기록물 세계 기록 유산 등재']],
       note: '북한군이 개입했다는 주장은 여러 차례의 정부 조사와 법원 판결에서 근거가 없는 것으로 확인되었다. 누가 어떻게 발포를 명령했는지, 행방불명자가 어디에 묻혔는지는 2024년 끝난 조사에서도 다 밝혀지지 않았다.',
       related: ['buma', 'eighties', 'june87'], dict: ['5·18 민주화 운동'], photo: [],
-      find: [{ q: 'May 18th National Cemetery Gwangju', cap: '광주 국립 5·18 민주 묘지' }, { q: 'Former South Jeolla Provincial Office', cap: '시민군의 마지막 항전지였던 옛 전남도청' }, { q: 'Jürgen Hinzpeter', cap: '광주의 참상을 세계에 알린 독일 기자 위르겐 힌츠페터' }],
     },
     {
       id: 'eighties', part: 'k4', y: 1983, when: '1980~1986', kind: 'culture',
@@ -402,7 +376,6 @@
       ],
       facts: [['1980.8~', '삼청 교육대 운영'], ['1980.11', '언론 통폐합'], ['1982.1', '야간 통행금지 해제'], ['1982.3', '프로 야구 개막'], ['1985.2', '총선에서 신한 민주당 돌풍'], ['1986', '3저 호황, 서울 아시안 게임']],
       related: ['may18', 'june87', 'olympic88'], dict: ['5·18 민주화 운동', '6월 민주 항쟁'], photo: [],
-      find: [{ q: 'Chun Doo-hwan', cap: '전두환 대통령' }, { q: 'KBO League 1982', cap: '1982년 출범한 프로 야구' }, { q: 'Seoul 1980s street', cap: '1980년대 서울 거리' }],
     },
     {
       id: 'june87', part: 'k4', y: 1987.5, when: '1987.1~10', kind: 'war', major: true,
@@ -416,7 +389,6 @@
       ],
       facts: [['1.14', '박종철 고문치사'], ['4.13', '호헌 조치'], ['6.9', '이한열 최루탄 피격, 7월 5일 숨짐'], ['6.10', '전국에서 국민 대회'], ['6.29', '민주화 선언'], ['10.27', '개헌 국민 투표'], ['12.16', '직선제 대통령 선거에서 노태우 당선']],
       related: ['eighties', 'may18', 'april19', 'olympic88'], dict: ['6월 민주 항쟁', '6·29 민주화 선언'], photo: ['kr-june'],
-      find: [{ q: 'Lee Han-yeol', cap: '이한열을 기리는 추모 공간' }, { q: 'Namyeong-dong Democracy Human Rights Hall', cap: '박종철이 숨진 옛 남영동 대공분실' }],
     },
     {
       id: 'olympic88', part: 'k4', y: 1988.7, when: '1988.9.17~10.2', kind: 'culture',
@@ -430,7 +402,6 @@
       ],
       facts: [['1981.9.30', '바덴바덴에서 서울 개최 결정'], ['1986', '서울 아시안 게임'], ['1987.11', '대한항공 858편 폭파 사건'], ['1988.9.17', '개막'], ['1989', '해외여행 전면 자유화']],
       related: ['june87', 'nordpolitik', 'eighties', 'worldcup'], dict: [], photo: ['kr-olympic', 'card-hodori'],
-      find: [{ q: '1988 Summer Olympics opening ceremony', cap: '서울 올림픽 개회식' }],
     },
     {
       id: 'nordpolitik', part: 'k4', y: 1991, when: '1989~1992', kind: 'event',
@@ -444,7 +415,6 @@
       ],
       facts: [['1988.7.7', '민족 자존과 통일 번영을 위한 특별 선언'], ['1989.2', '헝가리와 수교'], ['1990.9', '소련과 수교'], ['1991.9.17', '남북한 유엔 동시 가입'], ['1991.12', '남북 기본 합의서, 비핵화 공동 선언 합의'], ['1992.8.24', '중국과 수교']],
       related: ['olympic88', 'joint74', 'summit2000'], dict: ['남북 기본 합의서'], photo: [],
-      find: [{ q: 'Roh Tae-woo Gorbachev', cap: '노태우 대통령과 고르바초프' }, { q: 'Roh Tae-woo', cap: '노태우 대통령' }, { q: 'Headquarters of the United Nations flags', cap: '회원국의 깃발이 걸린 유엔 본부' }],
     },
     {
       id: 'kimys', part: 'k5', y: 1993, when: '1993~1998', kind: 'king',
@@ -458,7 +428,6 @@
       ],
       facts: [['1993.3~', '하나회 숙청, 공직자 재산 공개'], ['1993.8.12', '금융 실명제 실시'], ['1995.6', '지방 선거 전면 실시, 삼풍 백화점 붕괴'], ['1995.8.15', '옛 조선 총독부 청사 철거 시작'], ['1996.12', '경제 협력 개발 기구 가입'], ['1997.11', '국제 통화 기금에 구제 금융 요청']],
       related: ['imf', 'june87', 'may18'], dict: ['금융 실명제', '외환 위기'], photo: [],
-      find: [{ q: 'Kim Young-sam president', cap: '김영삼 대통령' }, { q: 'Japanese General Government Building Seoul demolition', cap: '철거된 옛 조선 총독부 청사' }, { q: 'Sampoong Department Store collapse', cap: '1995년 무너진 삼풍 백화점' }],
     },
     {
       id: 'imf', part: 'k5', y: 1997.9, when: '1997.11~2001.8', kind: 'event', major: true,
@@ -472,7 +441,6 @@
       ],
       facts: [['1997.1', '한보 철강 부도'], ['1997.11.21', '구제 금융 요청 발표'], ['1997.12.18', '김대중 대통령 당선'], ['1998.1~', '금 모으기 운동'], ['1999', '대우 그룹 해체'], ['2001.8.23', 'IMF 차입금 전액 상환']],
       related: ['kimys', 'summit2000', 'fiveyear', 'aging'], dict: ['외환 위기'], photo: [],
-      find: [{ q: 'Gold collecting campaign Korea 1998', cap: '1998년 금 모으기 운동' }, { q: 'Kim Dae-jung president', cap: '외환 위기 속에 취임한 김대중 대통령' }],
     },
     {
       id: 'summit2000', part: 'k5', y: 2000.5, when: '1998~2008', kind: 'event',
@@ -486,7 +454,6 @@
       ],
       facts: [['1998.6', '정주영의 소 떼 방북'], ['1998.11', '금강산 관광 시작'], ['2000.6.13~15', '첫 남북 정상 회담과 6·15 공동 선언'], ['2002.6.29', '제2 연평 해전'], ['2004.12', '개성 공단 첫 제품 생산'], ['2007.10.4', '두 번째 정상 회담 선언'], ['2008.7', '금강산 관광 중단']],
       related: ['joint74', 'nordpolitik', 'summit2018', 'imf'], dict: ['6·15 남북 공동 선언'], photo: [],
-      find: [{ q: 'Inter-Korean summit 2000', cap: '2000년 남북 정상 회담' }, { q: 'Kaesong Industrial Region', cap: '개성 공단' }, { q: 'Kim Dae-jung Nobel Peace Prize', cap: '김대중 대통령' }],
     },
     {
       id: 'worldcup', part: 'k5', y: 2002.5, when: '2002.5.31~6.30', kind: 'culture',
@@ -500,7 +467,6 @@
       ],
       facts: [['6.4', '폴란드에 2 대 0, 월드컵 첫 승리'], ['6.14', '포르투갈에 1 대 0, 16강 진출'], ['6.18', '이탈리아에 2 대 1'], ['6.22', '스페인에 승부차기 승'], ['6.25', '독일에 0 대 1'], ['6.29', '튀르키예에 2 대 3, 4위']],
       related: ['olympic88', 'candle', 'hallyu'], dict: [], photo: [],
-      find: [{ q: '2002 FIFA World Cup Seoul street cheering', cap: '2002년 월드컵 거리 응원' }, { q: 'Seoul World Cup Stadium', cap: '서울 월드컵 경기장' }, { q: 'Guus Hiddink', cap: '한국 대표팀을 이끈 거스 히딩크' }],
     },
     {
       id: 'hoju', part: 'k5', y: 2005, when: '2005~2008', kind: 'system',
@@ -514,7 +480,6 @@
       ],
       facts: [['1989', '가족법 개정으로 상속·친권 차별 축소'], ['1997', '동성동본 혼인 금지 헌법 불합치'], ['2005.2.3', '호주제 헌법 불합치 결정'], ['2005.3', '호주제를 없애는 민법 개정안 통과'], ['2008.1.1', '가족 관계 등록 제도 시행']],
       related: ['june87', 'aging', 'jeontaeil'], dict: [], photo: [],
-      find: [{ q: 'Constitutional Court of Korea', cap: '호주제에 헌법 불합치 결정을 내린 헌법 재판소' }, { q: 'Lee Tai-young lawyer', cap: '가족법 개정 운동에 앞장선 이태영 변호사' }],
     },
     {
       id: 'hallyu', part: 'k5', y: 2012, when: '1990년대 말~', kind: 'culture',
@@ -528,7 +493,6 @@
       ],
       facts: [['2003', '「겨울 연가」 일본 방송'], ['2012', '「강남 스타일」 유튜브 10억 조회'], ['2020', '「기생충」 아카데미 4관왕, 방탄소년단 빌보드 1위'], ['2021', '「오징어 게임」 공개'], ['2024', '한강 노벨 문학상 수상'], ['2026', '「케이팝 데몬 헌터스」 아카데미 2관왕']],
       related: ['worldcup', 'olympic88', 'eighties'], dict: [], photo: ['card-hallyu'],
-      find: [{ q: 'Han Kang 2024', cap: '2024년 노벨 문학상을 받은 작가 한강' }, { q: 'Bong Joon-ho', cap: '「기생충」의 봉준호 감독' }],
     },
     {
       id: 'candle', part: 'k5', y: 2016.9, when: '2016.10~2017.5', kind: 'event',
@@ -543,7 +507,6 @@
       facts: [['2014.4.16', '세월호 참사'], ['2016.10.24', '연설문 사전 유출 보도'], ['2016.12.9', '국회, 탄핵 소추안 가결'], ['2017.3.10', '헌법 재판소, 대통령 파면'], ['2017.5.9', '문재인 대통령 당선'], ['2021.12', '박근혜 특별 사면']],
       note: '대통령 탄핵 심판은 세 번 있었다. 2004년 노무현 대통령은 헌법 재판소가 기각해 직무에 돌아왔고, 2017년과 2025년에는 파면이 결정되었다. 집회 참가자 수는 주최 쪽과 경찰의 계산 방식이 달라 차이가 크다.',
       related: ['june87', 'summit2018', 'martial2024', 'worldcup'], dict: [], photo: [],
-      find: [{ q: '2016 Seoul candlelight protest', cap: '2016년 광화문 광장의 촛불 집회' }, { q: 'Park Geun-hye', cap: '박근혜 대통령' }],
     },
     {
       id: 'summit2018', part: 'k5', y: 2018, when: '2018~2020년대', kind: 'event',
@@ -557,7 +520,6 @@
       ],
       facts: [['2018.2', '평창 동계 올림픽, 여자 아이스하키 단일팀'], ['2018.4.27', '판문점 정상 회담'], ['2018.6.12', '싱가포르 북미 정상 회담'], ['2018.9', '평양 정상 회담과 9·19 군사 합의'], ['2019.2', '하노이 회담 결렬'], ['2020.6.16', '남북 공동 연락 사무소 폭파']],
       related: ['summit2000', 'candle', 'joint74'], dict: ['6·15 남북 공동 선언'], photo: ['dict-panmunjom'],
-      find: [{ q: 'April 2018 inter-Korean summit', cap: '2018년 4월 27일 판문점에서 만난 남북 정상' }, { q: '2018 Winter Olympics opening ceremony Korea unified', cap: '평창 동계 올림픽에서 공동 입장하는 남북 선수단' }],
     },
     {
       id: 'covid', part: 'k5', y: 2020, when: '2020.1~2023.8', kind: 'event',
@@ -571,7 +533,6 @@
       ],
       facts: [['2020.1.20', '국내 첫 확진자 확인'], ['2020.2~3', '대구·경북 대유행'], ['2020.4.15', '국회의원 총선거 실시'], ['2021.2.26', '백신 접종 시작'], ['2022.3', '오미크론 유행의 정점'], ['2023.8.31', '4급 감염병으로 전환']],
       related: ['aging', 'summit2018', 'martial2024'], dict: [], photo: [],
-      find: [{ q: 'COVID-19 South Korea drive-through testing', cap: '코로나19 승차 검사소' }, { q: 'COVID-19 pandemic Seoul mask', cap: '마스크를 쓴 서울 시민들' }],
     },
     {
       id: 'aging', part: 'k5', y: 2024.5, when: '2000년대~', kind: 'system',
@@ -586,7 +547,6 @@
       facts: [['1960', '합계 출산율 약 6명'], ['1996', '출산 억제 정책 종료'], ['2018', '합계 출산율 0.98명, 처음 1명 아래로'], ['2020', '사망자가 출생아보다 많아짐'], ['2023', '합계 출산율 0.72명'], ['2024.12', '65세 이상 인구 20퍼센트 돌파'], ['2025', '합계 출산율 0.80명']],
       note: '초고령 사회 진입 시점은 어떤 통계를 쓰느냐에 따라 다르다. 주민 등록 인구로는 2024년 12월, 실제 거주 인구를 헤아리는 통계로는 2025년이다.',
       related: ['imf', 'hoju', 'covid'], dict: ['외환 위기'], photo: ['card-hangang'],
-      find: [{ q: 'Family planning poster South Korea', cap: '1970~80년대 출산을 줄이자고 권하던 표어' }, { q: 'Population pyramid South Korea', cap: '한국의 인구 피라미드' }],
     },
     {
       id: 'martial2024', part: 'k5', y: 2024.93, when: '2024.12~2025.6', kind: 'event',
@@ -601,7 +561,6 @@
       facts: [['2024.12.3', '비상계엄 선포'], ['2024.12.4', '국회의 해제 요구 의결, 계엄 해제'], ['2024.12.14', '탄핵 소추안 가결'], ['2025.4.4', '헌법 재판소, 대통령 파면'], ['2025.6.3', '이재명 대통령 당선'], ['2026.2.19', '윤석열 전 대통령 1심 무기 징역 선고']],
       note: '형사 재판은 2026년 12월 현재 진행 중이어서 유무죄와 형량이 확정되지 않았다. 헌법 재판소의 파면 결정은 형사 처벌과 별개로, 대통령직을 계속 맡길 수 있는지를 판단한 것이다.',
       related: ['candle', 'may18', 'june87'], dict: [], photo: [],
-      find: [{ q: '2024 South Korean martial law National Assembly', cap: '2024년 12월 비상계엄 당시의 국회' }, { q: 'Yoon Suk Yeol impeachment protest', cap: '2024년 12월 탄핵을 요구하는 집회' }, { q: 'National Assembly Building Seoul', cap: '서울 여의도의 국회 의사당' }],
     },
   ],
   roll: {

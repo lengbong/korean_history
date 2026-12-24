@@ -96,6 +96,13 @@
       <button type="button" class="photo-zoom" data-chron-pic="${esc(m.id)}" aria-label="${esc(m.caption)} 크게 보기"><img src="${esc(m.file)}" alt="${esc(m.caption)}" loading="lazy" decoding="async"></button>
       <figcaption>${esc(m.caption)}<small>${credit(m)}</small></figcaption>
     </figure>`;
+  // 공용에서 바로 불러오는 사진이 안 열리면(인터넷 끊김 등) 빈 칸을 남기지 않아요
+  document.addEventListener('error', ev => {
+    const img = ev.target;
+    if (!(img instanceof HTMLImageElement)) return;
+    if (img.classList.contains('ci-thumb')) img.hidden = true;
+    else { const fig = img.closest('.chron-pic'); if (fig) fig.hidden = true; }
+  }, true);
   const loadingHtml = '<section class="panel"><p class="hint">연표를 불러오는 중…</p></section>';
   const failHtml = '<section class="panel"><p>연표를 불러오지 못했어요. 인터넷 연결을 확인한 뒤 다시 열어 주세요.</p><button type="button" class="btn btn-blue" data-chron-retry>다시 불러오기</button></section>';
 
@@ -117,7 +124,7 @@
           <span class="ci-sum">${esc(plain(it.sum))}</span>
           ${done ? '<span class="ci-read">✓ 읽음</span>' : ''}
         </span>
-        ${pic ? `<img class="ci-thumb" src="${esc(pic.file)}" alt="" loading="lazy" decoding="async">` : ''}
+        ${pic ? `<img class="ci-thumb" src="${esc(pic.file.replace('/960px-', '/250px-'))}" alt="" loading="lazy" decoding="async">` : ''}
       </a>
     </li>`;
   }
@@ -161,9 +168,17 @@
     load(ids).then(() => { if (same()) { render(); A.focusHeading(); } },
       () => { const b = $app.querySelector('#chron-body'); if (same() && b) b.innerHTML = failHtml; });
   }
+  let kept = null;     // 글을 열기 전의 거르기·찾는 말
   function backToItem() {
     const id = lastItem;
     lastItem = null;
+    if (id && kept && kept.hash === location.hash) {
+      const q = $app.querySelector('[data-chron-q]');
+      if (q) q.value = kept.q;
+      const b = $app.querySelector(`[data-chron-kind="${kept.kind}"]`);
+      if (b) pickKind(b);
+    }
+    kept = null;
     if (id) setTimeout(() => { const li = document.getElementById(id); if (li) li.scrollIntoView({ block: 'center' }); }, 0);
   }
 
@@ -384,7 +399,12 @@
     }
     if (t.closest('[data-chron-retry]')) { window.dispatchEvent(new HashChangeEvent('hashchange')); return; }
     const item = t.closest('.ci-link');
-    if (item) fromAll = !!item.closest('.chron-all');
+    if (item) {
+      fromAll = !!item.closest('.chron-all');
+      const q = $app.querySelector('[data-chron-q]');
+      const on = $app.querySelector('[data-chron-kind][aria-pressed="true"]');
+      kept = { hash: location.hash, q: q ? q.value : '', kind: on ? on.dataset.chronKind : '' };
+    }
   });
 
   A.registerView('era', viewEra);

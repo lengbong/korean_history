@@ -24,8 +24,7 @@
       ],
       facts: [['901', '궁예, 후고구려 건국'], ['903', '왕건, 나주 일대 점령(909년 무렵이라는 견해도 있음)'], ['918', '왕건 즉위, 고려 건국'], ['919', '송악(개경)으로 천도']],
       note: '궁예의 포악한 모습은 그를 몰아낸 고려 쪽의 기록을 바탕으로 전해졌다. 정변을 정당화하려고 과장된 부분이 있을 수 있다.',
-      related: ['tongil', 'taejo'], dict: ['왕건'], photo: ['gr-later3', 'card-wanggeon'],
-      find: [{ q: 'Manwoldae Kaesong', cap: '개성 만월대 — 고려의 궁궐이 있던 자리' }]
+      related: ['tongil', 'taejo'], dict: ['왕건'], photo: ['gr-later3', 'card-wanggeon']
     },
     {
       id: 'tongil', part: 'g1', y: 936, when: '927~936', kind: 'war', major: true,
@@ -39,8 +38,7 @@
       ],
       facts: [['927', '공산 전투에서 고려군 참패'], ['930', '고창 전투 승리'], ['934', '발해 세자 대광현 귀순'], ['935', '견훤 귀순, 신라 경순왕 항복'], ['936', '일리천 전투, 후백제 멸망']],
       note: '대광현의 귀순은 『고려사』에 934년으로 적혀 있지만, 발해가 멸망한 직후인 925~926년 무렵으로 적은 기록도 있다.',
-      related: ['geonguk', 'taejo'], dict: ['왕건'], photo: ['gr-gaetae'],
-      find: [{ q: '신숭겸 유적', cap: '공산 전투에서 왕건을 구하고 전사한 신숭겸을 기리는 대구의 유적' }, { q: 'Geumsansa', cap: '김제 금산사 — 견훤이 아들 신검에게 갇혔던 절' }, { q: 'Royal Tomb of King Gyeongsun', cap: '연천 경순왕릉 — 고려에 항복한 신라 마지막 왕의 무덤' }]
+      related: ['geonguk', 'taejo'], dict: ['왕건'], photo: ['gr-gaetae']
     },
     {
       id: 'taejo', part: 'g1', y: 943, when: '918~943', kind: 'king',
@@ -54,8 +52,7 @@
       ],
       facts: [['918', '즉위, 흑창 설치'], ['926', '발해 멸망, 이후 유민이 잇따라 귀순'], ['935', '경순왕을 경주 사심관으로 임명'], ['936', '후삼국 통일'], ['942', '만부교 사건, 거란과 단교'], ['943', '훈요 10조를 남기고 별세']],
       note: '훈요 10조에는 “차현 이남, 공주강 밖” 사람을 쓰지 말라는 조항이 있다. 이 조항이 정확히 어디를 가리키는지, 훗날 고쳐진 것은 아닌지를 두고 의견이 갈린다. 실제로는 나주 출신 왕비의 아들 혜종이 왕위를 이었다.',
-      related: ['tongil', 'hyejong-jeongjong', 'gwangjong'], dict: ['왕건', '사심관', '기인', '훈요 10조'], photo: ['card-wanggeon'],
-      find: [{ q: 'Tomb of King Taejo of Goryeo Kaesong', cap: '개성 현릉 — 태조 왕건의 무덤' }]
+      related: ['tongil', 'hyejong-jeongjong', 'gwangjong'], dict: ['왕건', '사심관', '기인', '훈요 10조'], photo: ['card-wanggeon']
     },
     {
       id: 'hyejong-jeongjong', part: 'g1', y: 943.5, when: '943~949', kind: 'king',
@@ -69,8 +66,7 @@
       ],
       facts: [['943', '혜종 즉위'], ['945', '왕규 제거, 정종 즉위'], ['947', '거란에 대비해 광군 조직'], ['949', '정종 별세, 광종 즉위']],
       note: '‘왕규의 난’은 승자가 남긴 기록이다. 왕규는 오히려 혜종을 지키던 쪽이었고, 정종 형제가 그를 역적으로 몰았다고 보는 연구도 있다.',
-      related: ['taejo', 'gwangjong'], dict: ['서경(평양)'], photo: [],
-      find: [{ q: '나주 완사천', cap: '나주 완사천 — 왕건과 혜종의 어머니 장화왕후가 만났다는 전설이 깃든 샘' }, { q: 'Pyongyang Taedongmun', cap: '평양 대동문 — 정종이 도읍을 옮기려 한 서경(평양)의 성문. 지금 건물은 조선 시대에 다시 지었다' }]
+      related: ['taejo', 'gwangjong'], dict: ['서경(평양)'], photo: []
     },
     {
       id: 'gwangjong', part: 'g1', y: 949, when: '949~975', kind: 'king', major: true,
@@ -84,8 +80,7 @@
       ],
       facts: [['949', '즉위'], ['956', '노비안검법 실시'], ['958', '쌍기의 건의로 과거제 시행'], ['960', '공복 제정, 준풍 연호, 숙청 시작'], ['963', '제위보 설치'], ['975', '별세']],
       note: '노비안검법은 노비 제도를 없앤 것이 아니다. 불법으로 노비가 된 사람을 되돌린 조치였고, 성종 때는 옛 주인을 업신여긴 이들을 다시 노비로 만드는 법도 생겼다.',
-      related: ['hyejong-jeongjong', 'gyeongjong', 'seongjong'], dict: ['광종', '노비안검법', '과거제'], photo: [],
-      find: [{ q: 'Gwanchoksa Eunjin Mireuk', cap: '논산 관촉사 석조 미륵보살 입상 — 광종 때 만들기 시작한 높이 약 18m의 고려 최대 석불' }, { q: 'Goryeo Buddhist iron statue National Museum of Korea', cap: '고려 초에 유행한 철로 만든 불상 (국립중앙박물관)' }]
+      related: ['hyejong-jeongjong', 'gyeongjong', 'seongjong'], dict: ['광종', '노비안검법', '과거제'], photo: []
     },
     {
       id: 'gyeongjong', part: 'g1', y: 976, when: '975~981', kind: 'king',
@@ -98,8 +93,7 @@
         '경종 자신은 뒤로 갈수록 정치에 흥미를 잃고 바둑과 잔치에 빠졌다고 한다. 981년 병이 들자 두 살배기 아들 대신 사촌이자 처남인 개령군에게 왕위를 넘겼는데, 그가 성종이다. 남겨진 왕비 헌애왕후와 어린 아들은 훗날 천추태후와 목종이 되어 다시 역사의 한복판에 선다.'
       ],
       facts: [['975', '즉위, 갇힌 사람들을 석방'], ['976', '시정 전시과 실시'], ['977', '공신과 귀순한 성주에게 훈전 지급'], ['981', '성종에게 양위하고 별세']],
-      related: ['gwangjong', 'seongjong', 'munjong'], dict: ['전시과'], photo: [],
-      find: [{ q: '하남 교산동 마애약사여래좌상', cap: '하남 교산동 마애 약사여래 좌상 — 경종 때인 977년에 불상을 고치며 황제의 만수무강을 빈 글이 새겨져 있다' }, { q: '연천 숭의전', cap: '연천 숭의전 — 조선 시대에 고려 왕들을 제사 지내던 사당' }]
+      related: ['gwangjong', 'seongjong', 'munjong'], dict: ['전시과'], photo: []
     },
     {
       id: 'seongjong', part: 'g2', y: 981, when: '981~997', kind: 'king', major: true,
@@ -113,8 +107,7 @@
       ],
       facts: [['982', '최승로, 시무 28조를 올림'], ['983', '12목에 지방관 파견'], ['986', '흑창을 의창으로 확대'], ['992', '국자감 정비'], ['993', '거란 1차 침입, 상평창 설치'], ['996', '건원중보 주조']],
       note: '시무 28조 가운데 지금 내용이 전하는 것은 22개 조이다. 나머지 6개 조는 거란의 침입 같은 전란으로 잃어버렸다고 본다.',
-      related: ['gwangjong', 'jedo', 'seohui'], dict: ['성종(고려)', '시무 28조', '의창', '상평창'], photo: [],
-      find: [{ q: '건원중보', cap: '건원중보 — 성종 때 만든 우리나라 최초의 금속 화폐' }, { q: 'Kaesong Songgyungwan', cap: '개성 성균관 — 성종이 정비한 국자감의 뒤를 이은 고려 최고 교육 기관' }]
+      related: ['gwangjong', 'jedo', 'seohui'], dict: ['성종(고려)', '시무 28조', '의창', '상평창'], photo: []
     },
     {
       id: 'jedo', part: 'g2', y: 983, when: '10~11세기', kind: 'system',
@@ -128,8 +121,7 @@
       ],
       facts: [['중서문하성', '최고 정무 기관, 장관은 문하시중'], ['도병마사', '국방과 군사 문제를 합의'], ['식목도감', '법과 의례의 규정을 논의'], ['대간', '어사대와 낭사, 간쟁·봉박·서경'], ['5도 양계', '안찰사와 병마사 파견']],
       note: '고려의 삼사는 회계 기관이다. 사헌부·사간원·홍문관을 묶은 조선의 3사와 이름만 같고 하는 일은 다르다.',
-      related: ['seongjong', 'hyeonjong', 'mangi-manjeok'], dict: ['2성 6부', '도병마사', '대간', '5도 양계'], photo: ['gr-manwoldae'],
-      find: [{ q: 'Manwoldae palace model', cap: '고려 궁궐 만월대의 옛 모습을 되살린 모형' }]
+      related: ['seongjong', 'hyeonjong', 'mangi-manjeok'], dict: ['2성 6부', '도병마사', '대간', '5도 양계'], photo: ['gr-manwoldae']
     },
     {
       id: 'seohui', part: 'g2', y: 993, when: '993', kind: 'person',
@@ -143,8 +135,7 @@
       ],
       facts: [['993', '소손녕 침입, 안융진 승리와 담판'], ['994', '송과 국교를 끊고 거란 연호 사용'], ['994~996', '압록강 동쪽에 여러 성을 쌓음']],
       note: '‘80만’은 소손녕이 스스로 한 말이다. 실제 병력은 훨씬 적었을 것으로 보는 연구가 많다.',
-      related: ['seongjong', 'ganjo', 'gwiju'], dict: ['서희'], photo: ['gr-seohui'],
-      find: [{ q: '서희 장군묘', cap: '여주 서희 장군 묘' }]
+      related: ['seongjong', 'ganjo', 'gwiju'], dict: ['서희'], photo: ['gr-seohui']
     },
     {
       id: 'ganjo', part: 'g2', y: 1010, when: '1009~1011', kind: 'war',
@@ -157,8 +148,7 @@
         '보급로가 위태로워진 거란은 현종이 직접 찾아와 인사한다는 약속만 받고 물러났다. 현종은 병을 핑계로 가지 않았고, 강동 6주도 돌려주지 않았다. 전쟁은 아직 끝나지 않았다. 피란길에서 지방의 민낯을 본 젊은 왕은 돌아와 나라를 새로 짜기 시작한다.'
       ],
       facts: [['1009', '강조의 정변, 현종 즉위'], ['1010. 11', '거란 성종 침입, 통주에서 패배'], ['1011. 1', '개경 함락, 현종 나주로 피란'], ['1011', '양규와 김숙흥 전사, 거란군 철수']],
-      related: ['seohui', 'hyeonjong', 'gwiju', 'choejo'], dict: ['서희', '귀주 대첩'], photo: ['gr-manwoldae'],
-      find: [{ q: '양규 장군 고려', cap: '거란의 2차 침입 때 활약한 양규 관련 자료' }, { q: 'Khitan warriors painting', cap: '거란 사람들을 그린 옛 그림' }]
+      related: ['seohui', 'hyeonjong', 'gwiju', 'choejo'], dict: ['서희', '귀주 대첩'], photo: ['gr-manwoldae']
     },
     {
       id: 'hyeonjong', part: 'g2', y: 1011, when: '1009~1031', kind: 'king',
@@ -171,8 +161,7 @@
         '1019년 강감찬이 귀주에서 거란을 꺾자 현종은 직접 나가 금으로 만든 꽃 여덟 가지를 꽂아 주었다. 그 뒤로 개경을 둘러싸는 **나성**도 완성했다. 이후 고려의 왕은 모두 현종의 핏줄이다. 버려진 아이였던 그가 사실상 고려의 두 번째 창업자가 된 셈이다.'
       ],
       facts: [['1009', '강조의 정변으로 즉위'], ['1010', '연등회와 팔관회 부활'], ['1011', '나주 피란, 대장경 조성 시작'], ['1018', '지방 제도 정비'], ['1019', '귀주 대첩'], ['1029', '개경 나성 완성']],
-      related: ['ganjo', 'gwiju', 'choejo', 'jedo'], dict: ['5도 양계', '귀주 대첩'], photo: [],
-      find: [{ q: 'Hyeonhwasa Kaesong pagoda', cap: '개성 현화사 칠층 석탑 — 현종이 부모의 명복을 빌며 세운 절의 탑' }, { q: '현화사비', cap: '현화사비 — 현종이 부모를 위해 절을 지은 내력을 새긴 비석' }, { q: 'Kaesong city wall', cap: '개성의 옛 성벽' }]
+      related: ['ganjo', 'gwiju', 'choejo', 'jedo'], dict: ['5도 양계', '귀주 대첩'], photo: []
     },
     {
       id: 'gwiju', part: 'g2', y: 1019, when: '1018~1019', kind: 'war', major: true,
@@ -186,8 +175,7 @@
       ],
       facts: [['1018. 12', '소배압 침입, 흥화진 승리'], ['1019. 1', '거란군, 개경 근처까지 왔다가 퇴각'], ['1019. 2', '귀주 대첩'], ['1020 무렵', '거란과 관계 회복'], ['1031', '강감찬 별세']],
       note: '물을 막아 적을 휩쓴 전투는 귀주가 아니라 그 전의 흥화진 전투이다. 두 장면이 뒤섞여 알려진 경우가 많다.',
-      related: ['ganjo', 'hyeonjong', 'choejo', 'munjong'], dict: ['귀주 대첩'], photo: ['card-gangamchan'],
-      find: [{ q: 'Battle of Kuju Goryeo', cap: '귀주 대첩을 그린 기록화' }, { q: 'Nakseongdae', cap: '서울 낙성대 — 강감찬이 태어난 곳으로 전하는 자리' }]
+      related: ['ganjo', 'hyeonjong', 'choejo', 'munjong'], dict: ['귀주 대첩'], photo: ['card-gangamchan']
     },
     {
       id: 'choejo', part: 'g2', y: 1033, when: '1011~1087', kind: 'culture',
@@ -200,8 +188,7 @@
         '초조대장경 목판은 대구 부인사에 보관되다가 1232년 몽골군이 쳐들어왔을 때 불타 버렸다. 그러나 찍어 낸 책은 한국과 일본에 상당수 남아 있다. 이때 쌓은 기술과 교정의 경험은 헛되지 않아, 뒷날 몽골과 싸우며 다시 새긴 팔만대장경의 밑거름이 된다.'
       ],
       facts: [['1011 무렵', '초조대장경 조성 시작'], ['1029', '개경 나성 완성'], ['1033~1044', '천리장성 축조'], ['1087', '초조대장경 완성'], ['1232', '몽골 침입으로 목판이 불탐']],
-      related: ['gwiju', 'palman', 'uicheon'], dict: ['천리장성(고려)', '팔만대장경'], photo: [],
-      find: [{ q: 'Tripitaka Koreana first edition', cap: '초조대장경 인쇄본 — 11세기에 새긴 고려 첫 대장경을 찍은 책' }, { q: '초조본', cap: '초조대장경으로 찍은 불경 (국보·보물로 지정된 인쇄본)' }]
+      related: ['gwiju', 'palman', 'uicheon'], dict: ['천리장성(고려)', '팔만대장경'], photo: []
     },
     {
       id: 'munjong', part: 'g2', y: 1046, when: '1046~1083', kind: 'king',
@@ -214,8 +201,7 @@
         '그늘도 함께 자랐다. 문종은 경원(인천) 이씨 이자연의 세 딸을 왕비로 맞았고, 이 집안은 이후 70여 년 동안 왕실의 외척으로 군림했다. 음서로 벼슬을, 공음전으로 땅을 물려주는 **문벌 귀족**의 전성기이기도 했던 것이다. 그 끝에 이자겸이 있다.'
       ],
       facts: [['1047', '사형수를 세 번 심사하도록 함'], ['1049', '공음전 제도 정비'], ['1055 무렵', '최충, 9재 학당을 엶'], ['1067', '흥왕사 완공, 남경 설치'], ['1071', '송과 국교 재개'], ['1076', '경정 전시과와 관제 정비']],
-      related: ['gwiju', 'uicheon', 'byeokrando', 'ijagyeom'], dict: ['공음전', '음서', '전시과'], photo: [],
-      find: [{ q: 'Jigwang Guksa Hyeonmyotap', cap: '원주 법천사지 지광국사탑 — 문종이 스승으로 받든 해린의 사리탑, 고려 석조 조각의 걸작' }, { q: '법천사지 지광국사탑비', cap: '원주 법천사지 지광국사탑비 (국보)' }]
+      related: ['gwiju', 'uicheon', 'byeokrando', 'ijagyeom'], dict: ['공음전', '음서', '전시과'], photo: []
     },
     {
       id: 'byeokrando', part: 'g2', y: 1050, when: '11~12세기', kind: 'system',
@@ -229,8 +215,7 @@
       ],
       facts: [['송', '비단·약재·책 수입, 인삼·종이·먹 수출'], ['거란·여진', '은·말·모피와 곡식·농기구 교환'], ['일본', '수은·유황 등 수입'], ['아라비아', '1024·1025·1040년 상인 방문 기록']],
       note: '‘코리아’가 아라비아 상인을 통해 퍼졌다는 설명은 널리 알려져 있으나 확실한 증거가 많지 않다. 13세기 몽골 제국 시기에 유럽에 전해진 기록이 더 뚜렷하다.',
-      related: ['munjong', 'celadon', 'sukjong'], dict: ['벽란도'], photo: ['gr-incense'],
-      find: [{ q: 'Goryeo ship bronze mirror', cap: '배가 새겨진 고려 청동 거울 — 거친 바다를 건너는 돛단배와 ‘황비창천’ 글자' }, { q: 'Goryeo lacquer mother-of-pearl', cap: '고려 나전 칠기 — 송 사람들도 감탄한 고려의 대표 수출품' }, { q: 'Ryesong River', cap: '벽란도가 있던 예성강' }]
+      related: ['munjong', 'celadon', 'sukjong'], dict: ['벽란도'], photo: ['gr-incense']
     },
     {
       id: 'uicheon', part: 'g2', y: 1085, when: '1055~1101', kind: 'person',
@@ -244,8 +229,7 @@
       ],
       facts: [['1065', '열한 살에 출가'], ['1085~1086', '송에 유학'], ['1090', '『신편제종교장총록』 편찬'], ['1097', '국청사 완성, 천태종을 엶'], ['1101', '별세, 대각국사로 추증']],
       note: '교장을 ‘속장경’이라 부르기도 하지만 대장경의 속편이 아니라 주석서를 모은 별개의 총서여서 요즘은 교장이라는 이름을 더 쓴다.',
-      related: ['munjong', 'sukjong', 'jinul', 'choejo'], dict: ['의천'], photo: [],
-      find: [{ q: 'Uicheon portrait Seonamsa', cap: '대각국사 의천 진영 (순천 선암사)' }, { q: 'Yeongtongsa Kaesong', cap: '개성 영통사 — 의천이 출가해 공부한 절 (다시 지은 모습)' }]
+      related: ['munjong', 'sukjong', 'jinul', 'choejo'], dict: ['의천'], photo: []
     },
     {
       id: 'sukjong', part: 'g2', y: 1095, when: '1095~1105', kind: 'king',
@@ -258,8 +242,7 @@
         '숙종 말년에는 북쪽에서 먹구름이 몰려왔다. 완옌부를 중심으로 뭉친 여진과 1104년 두 차례 맞붙어 모두 진 것이다. 숙종은 하늘에 복수를 맹세하고 **별무반**을 만들게 했으나, 이듬해 서경에서 돌아오는 길에 숨졌다. 못다 한 일은 아들 예종과 윤관의 몫이 되었다.'
       ],
       facts: [['1095', '이자의 제거, 헌종의 양위로 즉위'], ['1097', '화폐를 만드는 관청 설치'], ['1101', '은병 유통, 남경 건설 추진'], ['1102', '해동통보 유통'], ['1104', '여진에 패배, 별무반 조직'], ['1105', '별세']],
-      related: ['uicheon', 'byeolmuban', 'yejong'], dict: ['의천', '별무반'], photo: [],
-      find: [{ q: 'Haedong tongbo coin', cap: '해동통보 — 숙종 때 만든 고려의 동전' }, { q: 'Goryeo silver bottle money', cap: '은병(활구) — 은으로 만든 고액 화폐' }, { q: 'Samhan tongbo', cap: '삼한통보 — 고려의 동전' }]
+      related: ['uicheon', 'byeolmuban', 'yejong'], dict: ['의천', '별무반'], photo: []
     },
     {
       id: 'byeolmuban', part: 'g2', y: 1107, when: '1104~1109', kind: 'war',
@@ -273,8 +256,7 @@
       ],
       facts: [['1104', '여진에 패배, 별무반 조직'], ['1107~1108', '여진 정벌과 동북 9성 축조'], ['1109', '9성 반환'], ['1115', '여진의 아구타, 금 건국']],
       note: '9성의 위치는 함흥평야 일대로 보는 견해, 길주까지로 보는 견해, 두만강 너머로 보는 견해가 있다. 두만강 북쪽 선춘령에 윤관이 비를 세웠다는 기록은 조선 초 지리지에 나온다.',
-      related: ['sukjong', 'yejong', 'ijagyeom'], dict: ['별무반'], photo: [],
-      find: [{ q: '척경입비도', cap: '「척경입비도」 — 윤관이 9성을 쌓고 국경에 비를 세우는 장면을 그린 조선 후기 그림' }, { q: 'Yun Gwan tomb Paju', cap: '파주 윤관 장군 묘' }]
+      related: ['sukjong', 'yejong', 'ijagyeom'], dict: ['별무반'], photo: []
     },
     {
       id: 'yejong', part: 'g2', y: 1109, when: '1105~1122', kind: 'king',
@@ -287,8 +269,7 @@
         '지방관이 없던 작은 고을에 감무를 보내 떠도는 백성을 붙들려 한 것도 그의 일이다. 그러나 조정은 신진 관료인 한안인 쪽과 외척 이자겸 쪽으로 갈라졌다. 1122년 예종이 병으로 떠나고 열네 살 아들 인종이 즉위하자, 그 외할아버지 이자겸을 막을 사람은 없었다.'
       ],
       facts: [['1105', '즉위'], ['1106', '작은 고을에 감무 파견'], ['1107', '여진 정벌'], ['1109', '9성 반환, 국학에 7재 설치'], ['1112', '혜민국 설치'], ['1116', '대성악 수용'], ['1119', '양현고 설치']],
-      related: ['byeolmuban', 'munjong', 'ijagyeom'], dict: ['별무반'], photo: [],
-      find: [{ q: 'Kaesong Confucian academy Koryo museum', cap: '개성 성균관 — 고려의 최고 교육 기관이던 국학의 전통을 이은 건물' }, { q: 'Aak Confucian ritual music Korea', cap: '아악 연주 — 예종 때 송에서 들어온 대성악에서 비롯한 음악' }]
+      related: ['byeolmuban', 'munjong', 'ijagyeom'], dict: ['별무반'], photo: []
     },
     {
       id: 'celadon', part: 'g2', y: 1123, when: '11~13세기', kind: 'culture',
@@ -302,8 +283,7 @@
       ],
       facts: [['10세기 무렵', '청자 생산 시작'], ['12세기 전반', '비색 청자의 전성기'], ['12세기 중엽', '상감 청자 유행'], ['14세기', '쇠퇴하며 분청사기로 이어짐']],
       note: '흙을 메워 무늬를 내는 방법 자체는 중국에도 있었다. 고려의 독창성은 이를 청자의 대표 기법으로 발전시켜 예술로 완성한 데 있다.',
-      related: ['byeokrando', 'life', 'mangi-manjeok'], dict: ['상감 청자'], photo: ['goryeo-celadon', 'gr-incense'],
-      find: [{ q: 'Goryeo celadon melon-shaped bottle', cap: '청자 참외 모양 병 — 인종의 무덤에서 나온 것으로 전하는 12세기 비색 청자의 대표작' }]
+      related: ['byeokrando', 'life', 'mangi-manjeok'], dict: ['상감 청자'], photo: ['goryeo-celadon', 'gr-incense']
     },
     {
       id: 'ijagyeom', part: 'g3', y: 1126, when: '1126', kind: 'event',
@@ -317,8 +297,7 @@
       ],
       facts: [['1122', '인종 즉위, 한안인 제거'], ['1126. 2', '인종의 제거 시도 실패, 궁궐이 불탐'], ['1126', '금의 사대 요구 수용'], ['1126. 5', '척준경이 이자겸을 체포, 영광 유배'], ['1127', '척준경 축출']],
       note: '영광에 간 이자겸이 말린 조기에 ‘굴비(屈非)’, 곧 굽히지 않는다는 이름을 붙여 보냈다는 이야기는 근거가 분명하지 않은 전승이다.',
-      related: ['yejong', 'myocheong', 'byeolmuban'], dict: ['이자겸의 난'], photo: ['gr-manwoldae'],
-      find: [{ q: '인종시책', cap: '인종 시책 — 고려 17대 왕 인종에게 시호를 올리며 새긴 옥책 (국립중앙박물관)' }]
+      related: ['yejong', 'myocheong', 'byeolmuban'], dict: ['이자겸의 난'], photo: ['gr-manwoldae']
     },
     {
       id: 'myocheong', part: 'g3', y: 1135, when: '1128~1136', kind: 'event',
@@ -332,8 +311,7 @@
       ],
       facts: [['1128~1129', '서경에 대화궁 건설'], ['1132', '인종의 서경 행차에 거듭 재난'], ['1135. 1', '묘청의 거병, 국호 대위'], ['1136. 2', '서경 함락']],
       note: '신채호는 이 사건을 자주파와 사대파의 대결로 보고 ‘조선 역사상 일천 년 이래 제일대 사건’이라 불렀다. 식민지 시기의 문제의식이 담긴 평가로, 오늘날에는 지역과 정치 세력의 갈등을 함께 살핀다.',
-      related: ['ijagyeom', 'gimbusik', 'musin'], dict: ['묘청의 서경 천도 운동', '서경(평양)', '풍수지리설'], photo: [],
-      find: [{ q: 'Pyongyang old map painting', cap: '평양(서경)을 그린 조선 시대 그림' }, { q: 'Sin Chae-ho', cap: '신채호 — 묘청의 난을 천 년 역사에서 가장 큰 사건이라 평가한 역사가' }, { q: 'Pyongyang Taedong River Pubyok', cap: '평양 부벽루와 대동강 — 고려의 서경이 있던 곳' }]
+      related: ['ijagyeom', 'gimbusik', 'musin'], dict: ['묘청의 서경 천도 운동', '서경(평양)', '풍수지리설'], photo: []
     },
     {
       id: 'gimbusik', part: 'g3', y: 1145, when: '1145', kind: 'culture',
@@ -346,8 +324,7 @@
         '앞서 있던 『구삼국사』 같은 책은 전하지 않는다. 그러니 온달과 을지문덕, 계백의 이야기를 우리가 읽을 수 있는 것은 이 책 덕분이다. 약 140년 뒤 승려 일연은 김부식이 빼놓은 이야기를 모아 『삼국유사』를 쓴다. 두 책을 나란히 놓을 때 삼국은 비로소 입체로 보인다.'
       ],
       facts: [['1135~1136', '묘청의 난 진압'], ['1145', '『삼국사기』 완성'], ['구성', '본기 28권·연표 3권·지 9권·열전 10권'], ['1151', '김부식 별세']],
-      related: ['myocheong', 'yusa', 'musin'], dict: ['김부식', '삼국사기'], photo: ['dict-samguksagi'],
-      find: []
+      related: ['myocheong', 'yusa', 'musin'], dict: ['김부식', '삼국사기'], photo: ['dict-samguksagi']
     },
     {
       id: 'life', part: 'g3', y: 1146, when: '12세기를 중심으로', kind: 'culture',
@@ -361,8 +338,7 @@
       ],
       facts: [['상속', '아들과 딸에게 고르게 나눔'], ['혼인', '처가살이가 흔함, 재혼도 가능'], ['호적', '나이순 기록, 여성 호주 사례'], ['제사', '아들딸이 돌아가며 맡기도 함']],
       note: '남아 있는 기록은 대부분 귀족과 관리 집안의 것이다. 이름 없는 농민과 노비 여성의 삶까지 같았다고 단정하기는 어렵다.',
-      related: ['celadon', 'chungnyeol', 'gwonmun'], dict: ['음서'], photo: [],
-      find: [{ q: '염경애 묘지명', cap: '염경애 묘지명 — 남편 최루백이 아내를 그리며 지은 글 (국립중앙박물관)' }, { q: '밀양 박익 벽화묘', cap: '밀양 박익 벽화묘 — 고려 말 조선 초 사람들의 옷차림을 보여 주는 무덤 벽화' }, { q: 'Goryeo epitaph tablet', cap: '고려의 묘지석 — 죽은 이의 일생을 돌에 새겨 무덤에 넣었다' }, { q: '수월관음도 고려', cap: '고려 불화 「수월관음도」 — 귀족들이 소망을 담아 그리게 한 그림' }]
+      related: ['celadon', 'chungnyeol', 'gwonmun'], dict: ['음서'], photo: []
     },
     {
       id: 'musin', part: 'g3', y: 1170, when: '1170', kind: 'event', major: true,
@@ -375,8 +351,7 @@
         '반발도 거셌다. 1173년 김보당이 의종을 다시 세우려 했고, 1174년 서경의 조위총이 군사를 일으켰다. 의종은 이의민의 손에 경주에서 처참하게 죽었다. 무신의 집권은 1270년까지 꼭 백 년 이어진다. 오래된 차별을 뒤엎은 사건이었지만, 권력을 나눌 규칙은 없었다. 다음 이야기는 무신이 무신을 죽이는 시대이다.'
       ],
       facts: [['1170. 8', '보현원에서 거사, 명종 즉위'], ['1173', '김보당의 난, 의종 피살'], ['1174~1176', '조위총의 난'], ['1270', '무신 정권의 끝']],
-      related: ['gimbusik', 'choechungheon', 'mangi-manjeok'], dict: ['무신 정변'], photo: [],
-      find: [{ q: '거제 둔덕기성', cap: '거제 둔덕기성 — 쫓겨난 의종이 머물렀다고 전하는 옛 성' }, { q: '고려 명종 지릉', cap: '무신들이 세운 왕 명종의 무덤' }, { q: 'Goryeo armor helmet', cap: '고려의 갑옷과 무기' }]
+      related: ['gimbusik', 'choechungheon', 'mangi-manjeok'], dict: ['무신 정변'], photo: []
     },
     {
       id: 'mangi-manjeok', part: 'g3', y: 1176, when: '1176~1198', kind: 'war',
@@ -389,8 +364,7 @@
         '봉기는 모두 실패했다. 하지만 차별받는 땅을 일반 고을로 바꾸어 달라는 요구, 천한 신분 자체를 없애자는 외침은 이전에 보기 힘든 것이었다. 향·부곡·소는 고려 후기를 지나며 차츰 줄어 조선 초에 거의 사라진다. 이들의 저항은 몽골이 쳐들어왔을 때 나라를 지킨 힘이 되기도 했다.'
       ],
       facts: [['1176', '공주 명학소 망이·망소이의 봉기'], ['1177', '재봉기 끝에 진압'], ['1182', '전주 관노의 봉기'], ['1193', '김사미·효심의 봉기'], ['1198', '만적의 봉기 모의 발각']],
-      related: ['musin', 'choechungheon', 'gimyunhu', 'jedo'], dict: ['망이·망소이의 난', '만적의 난'], photo: [],
-      find: [{ q: '망이 망소이 기념탑', cap: '대전 명학소 민중 봉기 기념탑' }, { q: 'Kaesong Songaksan', cap: '개성 송악산 — 만적이 노비들을 모은 개경 북쪽의 산줄기' }, { q: '운문사 청도', cap: '청도 운문사 — 김사미 무리가 근거지로 삼은 운문 지역의 절' }]
+      related: ['musin', 'choechungheon', 'gimyunhu', 'jedo'], dict: ['망이·망소이의 난', '만적의 난'], photo: []
     },
     {
       id: 'jinul', part: 'g3', y: 1190, when: '1190~1210', kind: 'person',
@@ -403,8 +377,7 @@
         '비슷한 때 요세는 강진 백련사에서 참회와 염불을 앞세운 결사를 이끌어 백성의 호응을 얻었다. 최씨 정권도 수선사를 후원했으니, 권력과 완전히 떨어진 운동은 아니었다. 그래도 지눌의 제자 혜심은 유교와 불교의 근본이 다르지 않다고 말해 새 학문이 들어올 문을 열어 두었고, 지눌의 가르침은 오늘날 한국 불교의 큰 줄기인 조계종으로 이어진다.'
       ],
       facts: [['1158', '출생'], ['1182', '승과에 합격, 결사를 약속'], ['1190', '「권수정혜결사문」 발표'], ['1200', '순천 송광산으로 옮김'], ['1210', '입적, 보조국사로 추증']],
-      related: ['uicheon', 'choechungheon', 'sadaebu'], dict: ['지눌'], photo: [],
-      find: [{ q: 'Songgwangsa Suncheon', cap: '순천 송광사 — 지눌이 수선사 결사를 이끈 절' }, { q: '보조국사 지눌 진영', cap: '보조국사 지눌의 초상' }, { q: 'Baengnyeonsa Gangjin', cap: '강진 백련사 — 요세가 백련 결사를 이끈 절' }]
+      related: ['uicheon', 'choechungheon', 'sadaebu'], dict: ['지눌'], photo: []
     },
     {
       id: 'choechungheon', part: 'g3', y: 1196, when: '1170~1219', kind: 'person',
@@ -417,8 +390,7 @@
         '경대승까지의 집권자들이 칼만 믿었다면, 최충헌은 기관과 재산, 그리고 이규보 같은 문신의 붓까지 이용했다. 덕분에 정권은 아들 최우, 손자 최항, 증손 최의까지 60여 년 이어졌다. 그러나 왕도 나라도 아닌 한 집안을 지키는 데 군사력을 쏟는 동안, 북쪽 초원에서는 칭기즈 칸이 몽골을 통일하고 있었다.'
       ],
       facts: [['1174', '이의방 피살, 정중부 집권'], ['1179', '경대승, 정중부 제거'], ['1183', '경대승 병사, 이의민 집권'], ['1196', '최충헌 집권, 봉사 10조'], ['1209', '교정도감 설치'], ['1219', '최충헌 별세, 최우 계승']],
-      related: ['musin', 'choeu', 'mangi-manjeok'], dict: ['최충헌', '교정도감'], photo: [],
-      find: [{ q: '최충헌 묘지명', cap: '최충헌 묘지명 — 권력자의 일생을 새긴 돌' }, { q: '이규보 묘 강화', cap: '강화 이규보 묘 — 최씨 정권에서 활동한 문장가' }, { q: '최충헌 경', cap: '최충헌과 두 아들을 위해 만든 휴대용 불경과 경갑' }]
+      related: ['musin', 'choeu', 'mangi-manjeok'], dict: ['최충헌', '교정도감'], photo: []
     },
     {
       id: 'choeu', part: 'g3', y: 1225, when: '1219~1249', kind: 'person',
@@ -431,8 +403,7 @@
         '강화에서 그는 으리으리한 저택을 짓고 정원에 심을 나무를 육지에서 날라 오게 했다. 잔치에는 악공이 천 명을 넘었다고 한다. 동시에 대장경을 다시 새기게 하고 큰 재산을 내놓았다. 한 사람 안에 문화의 후원자와 백성을 돌보지 않은 독재자가 함께 있었다. 1249년 그가 죽은 뒤 최씨 정권은 기울기 시작한다.'
       ],
       facts: [['1219', '권력 승계'], ['1225', '정방 설치'], ['1227', '서방 설치'], ['1232', '강화 천도'], ['1236', '대장경 조성 시작'], ['1249', '별세, 최항 계승']],
-      related: ['choechungheon', 'mongol1', 'palman'], dict: ['최우', '정방', '삼별초'], photo: ['gr-gungji'],
-      find: [{ q: '강화 선원사지', cap: '강화 선원사 터 — 최우가 세운 절의 자리로 알려진 곳' }]
+      related: ['choechungheon', 'mongol1', 'palman'], dict: ['최우', '정방', '삼별초'], photo: ['gr-gungji']
     },
     {
       id: 'mongol1', part: 'g4', y: 1231, when: '1231~1232', kind: 'war', major: true,
@@ -446,8 +417,7 @@
       ],
       facts: [['1219', '강동성에서 몽골과 연합'], ['1225', '몽골 사신 저고여 피살'], ['1231', '1차 침입, 귀주성 항전'], ['1232. 6', '강화 천도'], ['1238 무렵', '황룡사 구층 목탑 소실'], ['1254', '20만여 명이 포로로 끌려감']],
       note: '강화 천도는 끈질긴 항전의 상징이면서, 백성을 두고 정권을 지킨 선택이라는 비판도 받는다. 침입 횟수는 세는 방법에 따라 6차, 7차 등으로 다르다.',
-      related: ['choeu', 'gimyunhu', 'palman', 'sambyeolcho'], dict: ['강화도 천도', '최우'], photo: ['gr-gungji', 'me-mongol'],
-      find: [{ q: 'Ganghwasanseong', cap: '강화산성 — 고려가 강화도로 옮기며 쌓은 성에서 비롯한 성곽 (지금 모습은 조선 시대에 고쳐 쌓음)' }, { q: 'Hwangnyongsa site', cap: '경주 황룡사 터 — 몽골 침입 때 불탄 구층 목탑의 자리' }]
+      related: ['choeu', 'gimyunhu', 'palman', 'sambyeolcho'], dict: ['강화도 천도', '최우'], photo: ['gr-gungji', 'me-mongol']
     },
     {
       id: 'gimyunhu', part: 'g4', y: 1232, when: '1232 · 1253', kind: 'person',
@@ -461,8 +431,7 @@
       ],
       facts: [['1232. 12', '처인성에서 살리타 전사'], ['1253', '충주성 70여 일 방어'], ['1254', '충주가 국원경으로 승격']],
       note: '살리타를 쏜 사람은 흔히 김윤후라고 하지만, 『고려사』에는 본인이 자기 공이 아니라고 했다는 말도 함께 실려 있다. 그 시대 ‘백정’은 도축업자가 아니라 일반 농민을 가리킨다.',
-      related: ['mongol1', 'mangi-manjeok', 'palman'], dict: ['김윤후'], photo: [],
-      find: [{ q: '용인 처인성', cap: '용인 처인성 — 1232년 몽골군 총사령관 살리타가 전사한 흙성' }, { q: '충주산성', cap: '충주의 산성 — 몽골군에 맞선 충주성의 위치를 두고 여러 견해가 있다' }]
+      related: ['mongol1', 'mangi-manjeok', 'palman'], dict: ['김윤후'], photo: []
     },
     {
       id: 'palman', part: 'g4', y: 1236, when: '1236~1251', kind: 'culture',
@@ -475,8 +444,7 @@
         '전쟁 중에 막대한 재물을 불경에 쏟은 일을 어떻게 볼 것인가. 백성을 외면한 정권의 치장이라는 비판도, 두려움에 떨던 사람들을 하나로 묶은 힘이었다는 평가도 있다. 경판은 조선 초 해인사로 옮겨져 바람이 잘 통하는 **장경판전**에 지금도 빽빽이 꽂혀 있다. 칠백 년이 넘도록 뒤틀리지 않은 나무판이야말로 고려가 남긴 가장 큰 책이다.'
       ],
       facts: [['1232', '초조대장경 목판 소실'], ['1236', '조성 시작'], ['1251', '완성 기념 행사'], ['1398~1399 무렵', '해인사로 옮김'], ['1995', '장경판전 세계 유산 등재'], ['2007', '경판 세계 기록 유산 등재']],
-      related: ['choejo', 'choeu', 'mongol1', 'jikji'], dict: ['팔만대장경'], photo: ['card-tripitaka', 'gr-janggyeong'],
-      find: []
+      related: ['choejo', 'choeu', 'mongol1', 'jikji'], dict: ['팔만대장경'], photo: ['card-tripitaka', 'gr-janggyeong']
     },
     {
       id: 'sambyeolcho', part: 'g4', y: 1270, when: '1259~1273', kind: 'war',
@@ -489,8 +457,7 @@
         '1271년 5월 고려·몽골 연합군이 진도를 무너뜨렸다. **김통정**이 남은 이들을 이끌고 제주 항파두리에 성을 쌓았지만, 1273년 4월 끝내 진압되었다. 정권의 사병이라는 출신과 외세에 맞선 항쟁의 뜻이 한 몸에 있던 군대였다. 원은 제주에 탐라총관부를 두고 말을 길렀으며, 이제 고려의 배와 군사를 바다 건너 일본으로 내몬다.'
       ],
       facts: [['1258', '최의 피살, 쌍성총관부 설치'], ['1259', '태자가 몽골로 감, 고종 별세'], ['1270', '무신 정권 종말, 개경 환도, 삼별초 봉기'], ['1271', '진도 함락'], ['1273', '제주 항파두리 함락']],
-      related: ['mongol1', 'choeu', 'chungnyeol', 'ilbon'], dict: ['삼별초', '쌍성총관부'], photo: ['gr-gungji'],
-      find: [{ q: '진도 용장성', cap: '진도 용장성 — 삼별초가 궁궐을 짓고 항쟁한 곳' }, { q: 'Hangpaduri', cap: '제주 항파두리 항몽 유적 — 삼별초 최후의 근거지' }]
+      related: ['mongol1', 'choeu', 'chungnyeol', 'ilbon'], dict: ['삼별초', '쌍성총관부'], photo: ['gr-gungji']
     },
     {
       id: 'chungnyeol', part: 'g5', y: 1274, when: '1274~1308', kind: 'king', major: true,
@@ -503,8 +470,7 @@
         '그래도 일방적으로 당하기만 한 것은 아니다. 충렬왕은 직접 원에 가서 다루가치와 주둔군을 물러가게 했고, 동녕부와 제주를 돌려받았다. 부마라는 지위를 외교의 무기로 쓴 것이다. 하지만 왕의 힘이 원에서 나오는 이상, 왕과 세자가 원의 신임을 다투는 일이 벌어졌다. 충렬왕과 아들 충선왕의 갈등이 그 시작이었다.'
       ],
       facts: [['1274', '원 공주와 혼인, 즉위, 1차 일본 원정'], ['1275', '관제와 왕실 호칭 격하'], ['1279', '도병마사를 도평의사사로 고침'], ['1280', '정동행성 설치'], ['1290', '동녕부 반환'], ['1298', '충선왕에게 양위했다가 복위'], ['1308', '별세']],
-      related: ['sambyeolcho', 'ilbon', 'chungseon', 'gwonmun'], dict: ['정동행성', '쌍성총관부', '도병마사'], photo: ['me-paiza'],
-      find: [{ q: 'Portrait of Kublai Khan', cap: '쿠빌라이 칸 초상 — 충렬왕의 장인이 된 원의 황제' }, { q: 'Goryeo Royal scribed Yuan hunting painting Cheonsan', cap: '고려 후기의 사냥 그림 「천산대렵도」 — 몽골식 옷차림과 머리 모양이 보인다' }]
+      related: ['sambyeolcho', 'ilbon', 'chungseon', 'gwonmun'], dict: ['정동행성', '쌍성총관부', '도병마사'], photo: ['me-paiza']
     },
     {
       id: 'ilbon', part: 'g5', y: 1281, when: '1274 · 1281', kind: 'war',
@@ -518,8 +484,7 @@
       ],
       facts: [['1274. 10', '1차 원정, 합포 출항'], ['1280', '정동행성 설치'], ['1281', '2차 원정, 태풍으로 실패'], ['1294', '쿠빌라이 사망, 원정 계획 중단']],
       note: '1차 원정의 철수가 태풍 때문인지, 피로와 화살 부족 등으로 스스로 물러난 것인지를 두고 의견이 갈린다. 일본 쪽 기록에는 큰 폭풍이 뚜렷하지 않다.',
-      related: ['chungnyeol', 'sambyeolcho', 'waegu'], dict: ['정동행성'], photo: [],
-      find: [{ q: 'Moko Shurai Ekotoba', cap: '「몽고습래회사」 — 일본 무사와 맞선 원·고려 연합군을 그린 13세기 말 그림' }, { q: 'Genko Borui stone wall Fukuoka', cap: '후쿠오카에 남은 돌담 — 두 번째 침입에 대비해 일본이 쌓은 방어벽' }]
+      related: ['chungnyeol', 'sambyeolcho', 'waegu'], dict: ['정동행성'], photo: []
     },
     {
       id: 'yusa', part: 'g5', y: 1287, when: '1280년대', kind: 'culture',
@@ -533,8 +498,7 @@
       ],
       facts: [['1193', '이규보, 「동명왕편」'], ['1206', '일연 출생'], ['1280년대', '『삼국유사』 완성으로 추정'], ['1287', '이승휴, 『제왕운기』를 올림'], ['1289', '일연 입적']],
       note: '『삼국유사』가 정확히 어느 해에 완성되었는지는 알 수 없다. 제자 무극이 덧붙인 글도 들어 있어, 한 번에 끝난 책이 아니다.',
-      related: ['gimbusik', 'chungnyeol', 'mongol1'], dict: ['삼국유사', '제왕운기'], photo: ['dict-samgukyusa', 'goj-yusa'],
-      find: [{ q: '군위 인각사', cap: '군위 인각사 — 일연이 만년을 보낸 절' }]
+      related: ['gimbusik', 'chungnyeol', 'mongol1'], dict: ['삼국유사', '제왕운기'], photo: ['dict-samgukyusa', 'goj-yusa']
     },
     {
       id: 'chungseon', part: 'g5', y: 1298, when: '1298 · 1308~1313', kind: 'king',
@@ -547,8 +511,7 @@
         '1314년 그는 연경 집에 책이 만 권이라는 뜻의 **만권당**을 열었다. 명필 조맹부를 비롯한 원의 학자들이 드나들었고, 고려에서는 이제현을 불러 어울리게 했다. 성리학과 새로운 글씨체, 그림이 이 다리를 건너왔다. 황제가 바뀌자 1320년 그는 멀리 티베트로 유배되었고, 풀려난 뒤 1325년 연경에서 삶을 마쳤다. 그가 뿌린 씨앗은 신진 사대부라는 숲으로 자란다.'
       ],
       facts: [['1298', '즉위, 개혁 후 7개월 만에 퇴위'], ['1308', '복위, 심양왕에도 봉해짐'], ['1309', '소금 전매제 시행'], ['1313', '충숙왕에게 양위'], ['1314', '연경에 만권당 설치'], ['1320', '토번(티베트)으로 유배'], ['1325', '별세']],
-      related: ['chungnyeol', 'gwonmun', 'sadaebu'], dict: ['정방', '신진 사대부'], photo: [],
-      find: [{ q: 'Yi Jehyeon portrait', cap: '이제현 초상 — 만권당에서 원의 학자들과 사귄 고려의 대학자 (국보)' }, { q: 'Zhao Mengfu calligraphy', cap: '조맹부의 글씨 — 고려와 조선의 글씨에 큰 영향을 주었다' }]
+      related: ['chungnyeol', 'gwonmun', 'sadaebu'], dict: ['정방', '신진 사대부'], photo: []
     },
     {
       id: 'gwonmun', part: 'g5', y: 1340, when: '13세기 말~14세기 중엽', kind: 'system',
@@ -561,8 +524,7 @@
         '문화는 권력과 다른 결로 흘렀다. 변발과 몽골 옷, 소주가 들어왔고, 임금의 밥상을 이르는 ‘수라’나 벼슬아치·장사치의 ‘-치’도 몽골어에서 왔다고 본다. 이를 **몽골풍**이라 한다. 거꾸로 고려의 옷과 떡, 만두 같은 음식도 원에서 유행해 고려양이라 불렸다. 1348년 세운 경천사 십층 석탑은 두 세계가 만난 모습을 돌로 보여 준다.'
       ],
       facts: [['1340', '기씨, 원의 제2황후가 됨'], ['1344', '충혜왕, 유배길에 사망'], ['1347', '정치도감 설치'], ['1348', '경천사 십층 석탑 건립'], ['1356', '공민왕, 기철 일파 숙청']],
-      related: ['chungnyeol', 'gongmin', 'sadaebu', 'life'], dict: ['권문세족', '경천사지 10층 석탑'], photo: ['goryeo-gyeongcheonsa'],
-      find: [{ q: 'Empress Gi', cap: '기황후로 전하는 원 황후의 초상 (다른 황후라는 견해도 있음)' }, { q: 'Yuan dynasty clothing Mongol mural', cap: '몽골 사람들의 옷차림을 그린 원나라 시기 그림' }]
+      related: ['chungnyeol', 'gongmin', 'sadaebu', 'life'], dict: ['권문세족', '경천사지 10층 석탑'], photo: ['goryeo-gyeongcheonsa']
     },
     {
       id: 'gongmin', part: 'g5', y: 1351, when: '1351~1374', kind: 'king', major: true,
@@ -576,8 +538,7 @@
       ],
       facts: [['1341', '원으로 가서 생활'], ['1351', '즉위'], ['1356', '기철 숙청, 쌍성총관부 수복'], ['1361', '홍건적 침입, 안동으로 피란'], ['1365', '노국 대장 공주 별세'], ['1366', '전민변정도감 설치'], ['1374', '시해됨']],
       note: '공민왕 말년의 추문과 우왕이 신돈의 아들이라는 이야기는 조선 건국 세력이 편찬한 『고려사』에 실렸다. 그대로 믿기 어렵다는 견해가 많다.',
-      related: ['gwonmun', 'sadaebu', 'waegu', 'wihwado'], dict: ['공민왕', '전민변정도감', '쌍성총관부'], photo: [],
-      find: [{ q: 'King Gongmin and Princess Noguk portrait', cap: '공민왕과 노국 대장 공주 초상 (조선 시대에 옮겨 그린 것)' }, { q: 'Tomb of King Kongmin', cap: '개성 공민왕릉 — 왕비의 무덤과 나란히 놓인 쌍무덤' }, { q: '천산대렵도', cap: '「천산대렵도」 — 공민왕이 그렸다고 전하는 사냥 그림' }]
+      related: ['gwonmun', 'sadaebu', 'waegu', 'wihwado'], dict: ['공민왕', '전민변정도감', '쌍성총관부'], photo: []
     },
     {
       id: 'waegu', part: 'g5', y: 1359, when: '1350~1389', kind: 'war',
@@ -590,8 +551,7 @@
         '1383년 정지가 관음포에서 다시 화포로 이겼고, 1389년 박위는 쓰시마를 쳤다. 왜구는 잦아들었다. 그러나 전쟁은 권력의 지도를 바꾸었다. 청렴한 명문가 출신의 최영과 변방에서 온 이성계가 백성의 영웅이 된 것이다. 나라를 함께 지킨 두 사람은 1388년 요동으로 가는 길 앞에서 갈라선다.'
       ],
       facts: [['1359 · 1361', '홍건적의 두 차례 침입'], ['1376', '최영의 홍산 대첩'], ['1377', '화통도감 설치'], ['1380', '진포 대첩과 황산 대첩'], ['1383', '정지의 관음포 대첩'], ['1389', '박위의 쓰시마 정벌']],
-      related: ['gongmin', 'wihwado', 'mokhwa', 'ilbon'], dict: ['공민왕', '위화도 회군'], photo: ['card-yiseonggye'],
-      find: [{ q: 'Choe Museon', cap: '최무선 관련 동상·기념물' }, { q: '황산대첩비지', cap: '남원 황산 대첩비 터 — 이성계의 승리를 기린 곳' }, { q: 'Choe Yeong general tomb', cap: '고양 최영 장군 묘' }]
+      related: ['gongmin', 'wihwado', 'mokhwa', 'ilbon'], dict: ['공민왕', '위화도 회군'], photo: ['card-yiseonggye']
     },
     {
       id: 'mokhwa', part: 'g5', y: 1363, when: '1363~1370년대', kind: 'person',
@@ -605,8 +565,7 @@
       ],
       facts: [['1363', '사신단에 끼어 원으로 감'], ['1364 무렵', '귀국, 산청에서 재배 시작'], ['1367 무렵', '씨앗을 이웃에 나눔'], ['1398', '문익점 별세']],
       note: '붓두껍에 숨겨 왔다는 이야기는 후대에 붙은 것이다. 실록에는 주머니에 넣어 왔다고 했고, 당시 목화가 반출 금지품이었다는 증거도 뚜렷하지 않다. 부여의 백제 유적에서 면직물이 나와, 그 전에도 면 자체는 알려져 있었다.',
-      related: ['waegu', 'gongmin', 'life'], dict: [], photo: ['card-munikjeom', 'gr-cotton'],
-      find: [{ q: 'Korean spinning wheel mulle', cap: '물레 — 솜에서 실을 뽑는 도구' }]
+      related: ['waegu', 'gongmin', 'life'], dict: [], photo: ['card-munikjeom', 'gr-cotton']
     },
     {
       id: 'sadaebu', part: 'g5', y: 1367, when: '13세기 말~14세기', kind: 'culture',
@@ -619,8 +578,7 @@
         '붓만으로는 세상을 바꿀 수 없었다. 이들은 왜구를 물리친 이성계의 칼과 손을 잡는다. 하지만 목표가 달랐다. 이색과 정몽주는 고려를 고쳐 쓰자고 했고, **정도전**과 조준은 새 집을 짓자고 했다. 한 교실에서 공부한 스승과 벗들이 곧 목숨을 건 적이 된다.'
       ],
       facts: [['1290 무렵', '안향, 주희의 책을 들여옴'], ['1314', '만권당에서 이제현 교류'], ['1367', '성균관 재정비, 이색이 이끎'], ['1375', '정도전 등 친원 외교에 반대하다 유배'], ['1388', '이성계와 함께 정권 장악']],
-      related: ['chungseon', 'gongmin', 'myeolmang', 'gwonmun'], dict: ['신진 사대부', '정도전'], photo: ['dict-anhyang'],
-      find: [{ q: 'Yi Saek portrait', cap: '이색 초상 — 정몽주와 정도전을 가르친 고려 말의 대학자' }, { q: 'Jeong Mongju portrait', cap: '정몽주 초상' }]
+      related: ['chungseon', 'gongmin', 'myeolmang', 'gwonmun'], dict: ['신진 사대부', '정도전'], photo: ['dict-anhyang']
     },
     {
       id: 'jikji', part: 'g5', y: 1377, when: '1377', kind: 'culture',
@@ -634,8 +592,7 @@
       ],
       facts: [['1234 무렵', '『상정고금예문』 인쇄 기록'], ['1372', '백운화상, 『직지』를 엮음'], ['1377', '청주 흥덕사에서 인쇄'], ['1972', '파리 전시로 세계에 알려짐'], ['2001', '세계 기록 유산 등재']],
       note: '『직지』는 최초의 금속 활자 인쇄물이 아니라 현재 전하는 것 가운데 가장 오래된 금속 활자본이다. 약탈된 것이 아니라 수집과 경매를 거쳐 프랑스에 간 책이라는 점도 의궤와 다르다.',
-      related: ['palman', 'choeu', 'gongmin'], dict: ['직지심체요절'], photo: ['gr-jikji'],
-      find: [{ q: 'Heungdeoksa Cheongju', cap: '청주 흥덕사 터 — 『직지』를 찍은 절의 자리' }, { q: 'Goryeo metal type', cap: '고려의 금속 활자' }]
+      related: ['palman', 'choeu', 'gongmin'], dict: ['직지심체요절'], photo: ['gr-jikji']
     },
     {
       id: 'wihwado', part: 'g5', y: 1388, when: '1388', kind: 'event', major: true,
@@ -649,8 +606,7 @@
       ],
       facts: [['1388. 1', '최영·이성계, 이인임 일파 제거'], ['1388. 2~3', '명의 철령위 설치 통보'], ['1388. 4', '요동 정벌군 출발'], ['1388. 5. 22', '위화도에서 회군'], ['1388. 6', '우왕 폐위, 창왕 즉위'], ['1388. 12', '최영 처형']],
       note: '4불가론은 이성계의 후손이 세운 조선에서 편찬한 기록에 실려 전한다. 회군을 정당화하는 시각이 담겼을 수 있음을 헤아려 읽어야 한다.',
-      related: ['gongmin', 'waegu', 'myeolmang'], dict: ['위화도 회군'], photo: ['card-yiseonggye'],
-      find: [{ q: '최영 장군 묘', cap: '고양 최영 장군 묘' }, { q: 'Yalu River Wihwado', cap: '압록강과 위화도 일대' }]
+      related: ['gongmin', 'waegu', 'myeolmang'], dict: ['위화도 회군'], photo: ['card-yiseonggye']
     },
     {
       id: 'myeolmang', part: 'g5', y: 1392, when: '1389~1392', kind: 'event', major: true,
@@ -664,8 +620,7 @@
       ],
       facts: [['1389', '공양왕 즉위'], ['1390', '옛 토지 문서 소각'], ['1391', '과전법 실시'], ['1392. 4. 4', '정몽주 피살'], ['1392. 7. 17', '이성계 즉위, 고려 멸망'], ['1394', '공양왕 살해됨']],
       note: '정몽주가 죽은 곳이 선죽교라는 것과 이방원의 「하여가」, 정몽주의 「단심가」는 후대 기록과 전승으로 널리 알려졌다. 『고려사』에는 집으로 돌아가던 길에서 죽었다고만 되어 있다.',
-      related: ['wihwado', 'sadaebu', 'gongmin'], dict: ['과전법', '신진 사대부', '정도전'], photo: ['card-yiseonggye'],
-      find: [{ q: 'Sonjuk Bridge', cap: '개성 선죽교 — 정몽주가 죽임을 당했다고 전하는 다리' }, { q: 'Portrait of Jeong Mong-ju', cap: '정몽주 초상' }, { q: '고양 공양왕릉', cap: '고양 공양왕릉 — 고려 마지막 왕의 무덤으로 전하는 곳 (삼척에도 무덤이 전한다)' }]
+      related: ['wihwado', 'sadaebu', 'gongmin'], dict: ['과전법', '신진 사대부', '정도전'], photo: ['card-yiseonggye']
     }
   ],
   roll: {

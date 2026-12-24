@@ -24,7 +24,7 @@
       facts: [['641', '의자왕 즉위'], ['642', '신라 대야성 함락'], ['660년 7월 9일', '황산벌 전투(음력)'], ['660년 7월 18일', '의자왕 항복(음력)']],
       note: '삼천 궁녀가 낙화암에서 몸을 던졌다는 이야기는 조선 시대 시인들의 글을 거치며 굳어진 과장이다. 『삼국유사』에는 궁인들이 떨어져 죽어 타사암이라 불렀다는 전승만 나온다.',
       related: ['baekje-revival', 'goguryeo-fall', 'nadang-war'], dict: ['황산벌 전투', '나당 동맹'],
-      photo: ['dict-jeongnimsa', 'card-kimyusin'], find: [{ q: 'Nakhwaam Buyeo', cap: '부여 백마강가의 낙화암' }, { q: 'Gyebaek statue Buyeo', cap: '부여의 계백 장군 동상' }]
+      photo: ['dict-jeongnimsa', 'card-kimyusin']
     },
     {
       id: 'baekje-revival', part: 'n1', y: 663, when: '660~663년', kind: 'war',
@@ -39,7 +39,7 @@
       facts: [['660', '각지에서 부흥군이 일어남'], ['661', '부여풍이 왜에서 돌아와 왕이 됨(662년설도 있음)'], ['663년 8월', '백강 전투 패배'], ['663년 9월', '주류성 함락'], ['663년 말', '임존성 함락']],
       note: '흑치상지는 뒤에 당의 장수가 되어 토번, 돌궐과 싸웠고 모함을 받아 죽었다. 주류성의 위치는 서천, 부안 등으로 견해가 나뉜다.',
       related: ['baekje-fall', 'goguryeo-fall', 'nadang-war'], dict: ['백강 전투'],
-      photo: [], find: [{ q: 'Imjonseong Yesan', cap: '예산 임존성 — 백제 부흥군의 근거지' }, { q: 'Mizuki castle Dazaifu', cap: '일본 다자이후의 미즈키 — 백강 패전 뒤 왜가 쌓은 방어 시설' }]
+      photo: []
     },
     {
       id: 'goguryeo-fall', part: 'n1', y: 668, when: '668년', kind: 'war',
@@ -53,7 +53,7 @@
       ],
       facts: [['661~662', '평양성 포위를 견디고 사수에서 승리'], ['665년 무렵', '연개소문 사망'], ['666', '남생이 당에 투항'], ['667', '신성 함락'], ['668년 9월', '평양성 함락(음력)'], ['670', '검모잠의 부흥 운동']],
       related: ['baekje-fall', 'nadang-war', 'daejoyeong'], dict: ['나당 동맹', '나당 전쟁'],
-      photo: [], find: [{ q: 'Pyongyang Castle Taedongmun', cap: '평양성 대동문 — 고구려 평양성 자리에 세운 조선 시대의 성문' }, { q: 'Li Ji Tang general', cap: '고구려 원정을 이끈 당의 장수 이적(이세적)' }]
+      photo: []
     },
     {
       id: 'nadang-war', part: 'n1', y: 670, when: '670~676년', kind: 'war', major: true,
@@ -68,7 +68,7 @@
       facts: [['670', '신라군이 압록강 너머로 출병'], ['671', '사비 점령, 소부리주 설치'], ['674', '안승을 보덕국왕으로 봉함'], ['675', '매소성 전투'], ['676', '기벌포 전투, 당군 철수']],
       note: '매소성의 20만이라는 수에는 과장이 있을 수 있고, 중국 기록에는 당이 이겼다는 서술도 있다. 토번 전쟁을 얼마나 중요하게 보느냐도 학자마다 다르다.',
       related: ['goguryeo-fall', 'munmu', 'sinmun', 'daejoyeong'], dict: ['나당 전쟁'],
-      photo: [], find: [{ q: 'Daejeon-ri Fortress Yeoncheon', cap: '연천 대전리산성 — 매소성으로 추정되는 산성' }, { q: 'Protectorate General to Pacify the East map', cap: '7세기 후반 당의 안동 도호부와 한반도' }]
+      photo: []
     },
     {
       id: 'munmu', part: 'n1', y: 681, when: '661~681', kind: 'king',
@@ -83,7 +83,7 @@
       facts: [['661', '즉위'], ['663', '백강 전투 승리'], ['668', '고구려 멸망'], ['674', '궁궐 안에 연못(월지)을 팜'], ['676', '당군을 몰아냄'], ['681', '세상을 떠나 화장함']],
       note: '대왕암 한가운데 물길에 놓인 큰 돌 아래 유골함이 있는지, 아니면 바위에서 뼛가루를 뿌렸는지는 확인되지 않았다.',
       related: ['nadang-war', 'sinmun', 'wonhyo-uisang'], dict: ['나당 전쟁'],
-      photo: ['nb-munmu', 'nb-gameun'], find: [{ q: 'Donggung Wolji night', cap: '경주 동궁과 월지' }]
+      photo: ['nb-munmu', 'nb-gameun']
     },
     {
       id: 'sinmun', part: 'n2', y: 682, when: '681~692', kind: 'king', major: true,
@@ -97,7 +97,7 @@
       ],
       facts: [['681', '즉위, 김흠돌의 난 진압'], ['682', '국학 설립, 감은사 완공'], ['685', '9주 5소경 완비'], ['687', '관료전 지급'], ['689', '녹읍 폐지, 달구벌 천도 실패'], ['692', '세상을 떠남']],
       related: ['nine-ju', 'munmu', 'hyegong', 'village-doc'], dict: ['신문왕', '김흠돌의 난', '녹읍', '국학'],
-      photo: ['nambuk-gameunsa'], find: [{ q: 'Tomb of King Sinmun Gyeongju', cap: '경주 신문왕릉으로 전하는 무덤' }]
+      photo: ['nambuk-gameunsa']
     },
     {
       id: 'nine-ju', part: 'n2', y: 685, when: '7세기 후반', kind: 'system',
@@ -111,7 +111,7 @@
       ],
       note: '9주의 이름을 상주·양주·강주, 웅주·전주·무주, 한주·삭주·명주로 고친 것은 757년 경덕왕 때다. 오늘날 전주, 광주(무주) 같은 도시의 역사가 여기에 닿아 있다.',
       related: ['sinmun', 'village-doc', 'hyegong'], dict: ['9주 5소경', '9서당 10정', '상수리 제도', '시중'],
-      photo: [], find: [{ q: 'Unified Silla map nine provinces', cap: '통일 신라의 9주 5소경 지도' }, { q: 'Sangdangsanseong Cheongju', cap: '청주 상당산성 — 서원경이 있던 청주의 산성' }]
+      photo: []
     },
     {
       id: 'wonhyo-uisang', part: 'n2', y: 686, when: '7세기 후반', kind: 'person',
@@ -126,7 +126,7 @@
       facts: [['617', '원효 탄생'], ['625', '의상 탄생'], ['661년 무렵', '함께 당 유학길에 오름'], ['676', '의상이 부석사 창건'], ['686', '원효가 세상을 떠남'], ['702', '의상이 세상을 떠남']],
       note: '해골에 고인 물을 마셨다는 이야기는 후대의 중국 문헌에 나온다. 10세기 말 『송고승전』에는 무덤에서 잔 일로만 적혀 있다.',
       related: ['munmu', 'hyecho', 'bulguksa'], dict: ['원효', '의상'],
-      photo: ['card-wonhyo', 'goryeo-muryangsujeon'], find: [{ q: 'Uisang portrait monk', cap: '의상 대사 진영' }]
+      photo: ['card-wonhyo', 'goryeo-muryangsujeon']
     },
     {
       id: 'hyecho', part: 'n2', y: 727, when: '723~727년 무렵', kind: 'person',
@@ -140,7 +140,7 @@
       ],
       facts: [['723년 무렵', '바닷길로 인도로 떠남'], ['727', '쿠차를 거쳐 당으로 돌아옴'], ['780', '오대산에서 불경을 옮겨 적음'], ['1908', '펠리오가 둔황에서 필사본 발견']],
       related: ['wonhyo-uisang', 'bulguksa', 'jangbogo'], dict: ['혜초'],
-      photo: ['cl-mahabodhi'], find: [{ q: 'Wang ocheonchukguk jeon', cap: '『왕오천축국전』 필사본 (프랑스 국립도서관)' }, { q: 'Paul Pelliot Dunhuang cave 1908', cap: '1908년 둔황 석굴에서 문서를 살피는 폴 펠리오' }]
+      photo: ['cl-mahabodhi']
     },
     {
       id: 'printing', part: 'n2', y: 740, when: '8세기 전반', kind: 'culture',
@@ -155,7 +155,7 @@
       facts: [['704', '경전의 한문 번역'], ['706', '황복사 탑에 이 경을 봉안'], ['751년 무렵', '불국사와 석가탑 건립'], ['1966', '석가탑 수리 중 발견']],
       note: '석가탑에서는 고려 1024년과 1038년에 탑을 고친 기록도 나왔다. 그래서 봉안 과정을 두고 논의가 있었지만, 8세기 신라의 인쇄물로 보는 것이 일반적이다.',
       related: ['bulguksa', 'bell'], dict: ['불국사 3층 석탑'],
-      photo: ['dict-mugujeong'], find: [{ q: 'Seokgatap Bulguksa', cap: '경주 불국사 삼층 석탑(석가탑)' }]
+      photo: ['dict-mugujeong']
     },
     {
       id: 'bulguksa', part: 'n2', y: 751, when: '751년~', kind: 'culture',
@@ -183,7 +183,7 @@
       ],
       note: '작성 연대는 문서의 ‘을미년’을 어느 해로 보느냐에 따라 695년, 755년, 815년설이 있다.',
       related: ['nine-ju', 'sinmun', 'peasant-revolt'], dict: ['민정 문서', '관료전'],
-      photo: [], find: [{ q: 'Silla village register Shosoin', cap: '신라 촌락 문서(민정 문서)' }, { q: 'Shosoin Todaiji', cap: '신라 촌락 문서가 발견된 일본 나라 도다이사 쇼소인' }]
+      photo: []
     },
     {
       id: 'bell', part: 'n2', y: 771, when: '771년', kind: 'culture',
@@ -196,7 +196,7 @@
         '어린아이를 쇳물에 넣어 에밀레라고 운다는 전설이 유명하다. 옛 기록에서는 찾기 어렵고 근대에 널리 퍼진 이야기로 보며, 성분 조사에서도 근거는 나오지 않았다. 그래도 큰 국가사업마다 백성의 눈물이 있었다는 기억이 그 슬픈 이야기에 스며들었는지 모른다. 종이 완성되고 9년 뒤 혜공왕은 반란 속에 목숨을 잃고, 신라의 전성기도 막을 내린다.'
       ],
       related: ['bulguksa', 'hyegong', 'printing'], dict: ['성덕 대왕 신종'],
-      photo: ['nambuk-bell'], find: [{ q: 'Bell of King Seongdeok apsara', cap: '성덕 대왕 신종의 비천상' }, { q: 'Sangwonsa bell', cap: '평창 상원사 동종 — 725년에 만든, 현존하는 가장 오래된 한국 종' }]
+      photo: ['nambuk-bell']
     },
     {
       id: 'daejoyeong', part: 'n3', y: 698, when: '698년', kind: 'king', major: true,
@@ -211,7 +211,7 @@
       facts: [['696', '거란의 반란, 영주 탈출'], ['698', '동모산에서 건국'], ['700년 무렵', '신라에 사신을 보냄'], ['713', '당이 발해군왕으로 책봉'], ['719', '세상을 떠남, 시호 고왕']],
       note: '『구당서』는 대조영을 고구려의 별종, 『신당서』는 고구려에 붙은 속말말갈이라 적었다. 중국은 발해를 당의 지방 정권으로 설명하지만, 한국 학계는 고구려를 계승한 독립국으로 본다.',
       related: ['mu', 'goguryeo-fall', 'balhae-culture'], dict: ['대조영'],
-      photo: ['nb-balhae-map'], find: [{ q: 'Dongmoshan Balhae Dunhua', cap: '중국 둔화의 성산자산성 — 발해가 일어난 동모산으로 꼽혀 온 곳' }]
+      photo: ['nb-balhae-map']
     },
     {
       id: 'mu', part: 'n3', y: 732, when: '719~737', kind: 'king',
@@ -225,7 +225,7 @@
       ],
       facts: [['719', '즉위, 연호 인안'], ['726', '당이 흑수말갈 땅에 관청을 둠'], ['727', '일본에 첫 사신 파견'], ['732', '장문휴의 등주 공격'], ['733', '신라의 발해 공격 실패'], ['737', '세상을 떠남']],
       related: ['daejoyeong', 'mun', 'balhae-culture'], dict: ['무왕(발해)'],
-      photo: ['nb-balhae-map'], find: [{ q: 'Penglai Shandong Dengzhou', cap: '중국 산둥성 펑라이 — 발해 수군이 공격한 등주의 옛터가 있는 곳' }, { q: 'Shoku Nihongi', cap: '『속일본기』 — 발해 무왕의 국서가 실린 일본 역사책' }]
+      photo: ['nb-balhae-map']
     },
     {
       id: 'mun', part: 'n3', y: 755, when: '737~793', kind: 'king',
@@ -239,7 +239,7 @@
       ],
       facts: [['737', '즉위, 연호 대흥'], ['755년 무렵', '상경으로 천도'], ['762', '당이 발해국왕으로 책봉'], ['785년 무렵', '동경으로 천도'], ['793', '세상을 떠남']],
       related: ['mu', 'seon', 'balhae-culture'], dict: ['문왕', '3성 6부', '주자감', '중정대'],
-      photo: ['nb-jeonghyo', 'nb-brick'], find: [{ q: 'Shangjing Longquanfu ruins', cap: '발해 상경 용천부 궁궐터 (중국 헤이룽장성 닝안)' }]
+      photo: ['nb-jeonghyo', 'nb-brick']
     },
     {
       id: 'seon', part: 'n3', y: 818, when: '818~830', kind: 'king', major: true,
@@ -254,7 +254,7 @@
       facts: [['793~818', '왕이 자주 바뀌는 혼란기'], ['818', '즉위, 연호 건흥'], ['820년대', '말갈 복속과 영토 확장'], ['830', '세상을 떠남'], ['831~857', '대이진 재위, 번영이 이어짐']],
       note: '해동성국이라는 말이 선왕 때 붙은 별명인지 그 뒤의 모습을 가리킨 것인지는 분명하지 않다. 62주의 완성도 선왕 이후까지 걸렸다고 보기도 한다.',
       related: ['mun', 'balhae-culture', 'balhae-fall'], dict: ['선왕'],
-      photo: ['nb-balhae-map', 'card-daejoyeong'], find: [{ q: 'Balhae Shangjing palace site', cap: '발해의 도읍 상경성 터' }]
+      photo: ['nb-balhae-map', 'card-daejoyeong']
     },
     {
       id: 'balhae-culture', part: 'n3', y: 834, when: '8~10세기', kind: 'culture',
@@ -267,7 +267,7 @@
         '상경에서 신라 국경까지는 역이 서른아홉 곳 이어진 **신라도**가 있었다. 사이가 늘 좋지는 않았지만 두 나라는 벽이 아니라 길로도 이어져 있었다. 고구려의 뿌리에 당의 옷을 걸치고 말갈의 숨결을 품은 문화, 그것이 발해였다.'
       ],
       related: ['mun', 'seon', 'daejoyeong', 'balhae-fall'], dict: ['문왕', '3성 6부'],
-      photo: ['nb-jeonghyo', 'card-daejoyeong', 'nb-brick'], find: [{ q: 'Balhae Buddha two seated', cap: '발해의 이불병좌상 — 석가불과 다보불이 나란히 앉은 불상' }, { q: 'Balhae dragon head', cap: '상경성에서 나온 발해의 돌 용머리' }]
+      photo: ['nb-jeonghyo', 'card-daejoyeong', 'nb-brick']
     },
     {
       id: 'balhae-fall', part: 'n3', y: 926, when: '926년', kind: 'war',
@@ -282,7 +282,7 @@
       facts: [['907', '당 멸망'], ['916', '야율아보기가 황제에 오름'], ['925년 말', '거란군의 침공'], ['926년 정월', '홀한성 항복'], ['934', '대광현이 고려로 귀순']],
       note: '백두산 폭발 때문에 망했다는 이야기가 있지만, 대분화는 946년 무렵으로 측정되어 멸망보다 20년 뒤의 일이다. 대광현이 온 해는 기록에 따라 925년, 934년 등으로 다르다.',
       related: ['seon', 'balhae-culture', 'later-three'], dict: ['선왕', '왕건'],
-      photo: ['nb-brick'], find: [{ q: 'Abaoji Yelü', cap: '거란의 태조 야율아보기' }, { q: 'Khitan horsemen painting', cap: '거란 사람들을 그린 옛 그림' }]
+      photo: ['nb-brick']
     },
     {
       id: 'hyegong', part: 'n4', y: 780, when: '780~822년', kind: 'event',
@@ -297,7 +297,7 @@
       facts: [['768', '대공의 난'], ['780', '혜공왕 피살, 선덕왕 즉위'], ['785', '원성왕 즉위'], ['788', '독서삼품과 시행'], ['822', '김헌창의 난'], ['825', '김범문의 난']],
       note: '혜공왕을 죽인 사람을 『삼국사기』는 김지정의 반란군처럼, 『삼국유사』는 김양상(선덕왕) 쪽으로 적어 기록이 엇갈린다. 이 선덕왕(宣德)은 여왕 선덕(善德)과 다른 사람이다.',
       related: ['sinmun', 'jangbogo', 'choe', 'peasant-revolt'], dict: ['김헌창의 난', '독서삼품과'],
-      photo: [], find: [{ q: 'Wonseongwang tomb Gyeongju Gwaereung', cap: '경주 원성왕릉(괘릉) — 서역 사람을 닮은 무인석으로 유명하다' }, { q: 'Gwaereung stone statue foreigner', cap: '원성왕릉 앞의 무인석' }]
+      photo: []
     },
     {
       id: 'jangbogo', part: 'n4', y: 828, when: '828~846년', kind: 'person',
@@ -312,7 +312,7 @@
       facts: [['828', '청해진 설치'], ['839', '김우징을 도와 신무왕으로 세움'], ['846', '피살(『삼국사기』)'], ['851', '청해진 폐지, 주민을 벽골군으로 옮김']],
       note: '죽은 해를 『삼국사기』는 846년으로, 일본 기록과 엔닌의 일기는 841년 무렵으로 전한다. 당대 외국 기록을 따라 841년으로 보는 연구가 많다.',
       related: ['hyegong', 'choe', 'peasant-revolt'], dict: ['장보고'],
-      photo: ['nb-cheonghae', 'card-jangbogo'], find: [{ q: 'Chishan Fahua temple Shandong', cap: '중국 산둥성 룽청 적산 법화원 (다시 지은 것)' }]
+      photo: ['nb-cheonghae', 'card-jangbogo']
     },
     {
       id: 'peasant-revolt', part: 'n4', y: 889, when: '889년~', kind: 'event',
@@ -326,7 +326,7 @@
       ],
       facts: [['821', '도의가 당에서 선종을 배워 돌아옴'], ['889', '원종·애노의 난'], ['891~892', '궁예와 견훤이 세력을 키우기 시작'], ['896', '적고적이 경주 근처까지 침입']],
       related: ['hyegong', 'choe', 'later-three', 'village-doc'], dict: ['원종·애노의 난', '선종', '풍수지리설'],
-      photo: [], find: [{ q: 'Ssangbongsa Stupa Master Cheolgam', cap: '화순 쌍봉사 철감선사탑 (868년 무렵, 국보)' }, { q: 'Borimsa Vairocana Jangheung', cap: '장흥 보림사 철조 비로자나불 좌상 (858년 무렵, 국보)' }]
+      photo: []
     },
     {
       id: 'choe', part: 'n4', y: 894, when: '857~10세기 초', kind: 'person',
@@ -340,7 +340,7 @@
       ],
       facts: [['868', '당으로 유학'], ['874', '빈공과 급제'], ['881', '「토황소격문」 지음'], ['885', '신라로 돌아옴'], ['894', '시무 10여 조를 올림']],
       related: ['hyegong', 'peasant-revolt', 'later-three'], dict: ['최치원'],
-      photo: ['dict-choechiwon'], find: [{ q: 'Ssanggyesa stele Jingam', cap: '하동 쌍계사 진감선사탑비 — 최치원이 글을 짓고 쓴 비석 (국보)' }]
+      photo: ['dict-choechiwon']
     },
     {
       id: 'later-three', part: 'n4', y: 900, when: '900~918년', kind: 'event', major: true,
@@ -355,7 +355,7 @@
       facts: [['892', '견훤이 무진주를 점령'], ['900', '후백제 건국'], ['901', '후고구려 건국'], ['905', '궁예가 철원으로 천도'], ['911', '국호를 태봉으로 고침'], ['918', '왕건이 고려를 세움']],
       note: '궁예의 폭정은 그를 몰아낸 고려 쪽에서 정리한 기록이라 부풀려졌을 수 있다. 태어난 내력에도 설화가 섞여 있다.',
       related: ['peasant-revolt', 'choe', 'balhae-fall'], dict: ['왕건', '원종·애노의 난'],
-      photo: ['gr-later3', 'card-wanggeon'], find: [{ q: 'Gyeon Hwon tomb Nonsan', cap: '논산 견훤왕릉으로 전하는 무덤' }, { q: 'Donggosanseong Jeonju', cap: '전주 동고산성 — 견훤의 궁성 터로 전하는 곳' }]
+      photo: ['gr-later3', 'card-wanggeon']
     }
   ]
 });

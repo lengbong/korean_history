@@ -22,7 +22,6 @@
       ],
       note: '‘약 70만 년 전’은 동물 화석과 지층으로 어림한 연대에 기댄 숫자여서 그대로 받아들이기 어렵다는 학자도 적지 않다. 흥수아이의 연대도 구석기 시대가 맞는지를 두고 이견이 있다.',
       related: ['jeongok', 'paleo-day', 'tanged-point'], dict: ['뗀석기'], photo: ['pre-jeongok'],
-      find: [{ q: 'Danyang Geumgul cave', cap: '단양 금굴. 이른 시기의 구석기 유적으로 보고된 석회암 동굴' }, { q: 'Heungsu child Korea paleolithic', cap: '청주 두루봉 동굴에서 발견된 흥수아이의 복원 모습' }],
     },
     {
       id: 'jeongok', part: 'p1', y: -300000, when: '유적은 수십만~수만 년 전 · 1978년 발견', kind: 'culture', major: true,
@@ -50,7 +49,6 @@
       ],
       note: '평등 사회라는 설명은 불평등의 증거가 보이지 않는다는 뜻이지, 다툼이나 영향력 차이가 전혀 없었다는 증명은 아니다. 나무·가죽·식물은 썩어 없어져 돌 도구가 실제보다 두드러져 보인다는 점도 생각해야 한다.',
       related: ['jeongok', 'tanged-point', 'amsadong'], dict: ['뗀석기'], photo: ['pre-jeongokri'],
-      find: [{ q: 'Seokjang-ri Museum Gongju', cap: '공주 석장리 유적의 막집 복원 모습' }, { q: 'Gongju Seokjangri paleolithic', cap: '공주 석장리 구석기 유적' }],
     },
     {
       id: 'tanged-point', part: 'p1', y: -35000, when: '약 4만~1만 년 전', kind: 'culture',
@@ -63,7 +61,6 @@
         '구석기 시대 끝 무렵에는 손톱만 한 **좀돌날**을 뼈나 나무 자루의 홈에 줄지어 끼워 썼다. 날이 상하면 그 조각만 갈면 되니 오늘날의 교체식 칼날과 비슷하다. 이렇게 가볍고 정교해진 도구는 빙하기가 끝난 뒤 빠르고 작은 짐승을 쫓는 새 환경으로 이어지는 다리가 되었다.',
       ],
       related: ['jeongok', 'neolithic'], dict: ['뗀석기'], photo: [],
-      find: [{ q: 'Tanged point paleolithic Korea', cap: '슴베찌르개. 아래쪽을 가늘게 다듬어 자루에 끼웠다' }, { q: '슴베찌르개', cap: '후기 구석기 시대의 슴베찌르개' }, { q: 'Suyanggae Danyang', cap: '단양 수양개 유적 전시관' }],
     },
     {
       id: 'neolithic', part: 'p2', y: -10000, when: '약 1만 년 전', kind: 'event', major: true,
@@ -76,7 +73,6 @@
         '이 큰 변화를 두고 농사와 정착이 한꺼번에 시작된 ‘신석기 혁명’으로 부르기도 한다. 그러나 한반도에서는 물가의 풍부한 먹을거리 덕분에 **정착이 먼저** 이루어지고, 농사는 나중에 천천히 더해진 것으로 보는 견해가 많다. 혁명이라기보다 수천 년에 걸친 적응이었고, 그 적응이 마침내 사람들을 한곳에 묶어 마을을 낳았다.',
       ],
       related: ['tanged-point', 'comb-pottery', 'amsadong'], dict: ['간석기'], photo: [],
-      find: [{ q: 'Jeju Gosan-ri site', cap: '제주 고산리 유적. 한반도에서 가장 이른 신석기 유적 가운데 하나' }, { q: 'Neolithic Korea polished stone', cap: '신석기 시대의 간석기' }, { q: 'Neolithic grinding stone Korea', cap: '곡식과 도토리를 갈던 갈판과 갈돌' }],
     },
     {
       id: 'comb-pottery', part: 'p2', y: -5000, when: '기원전 5000~4000년 무렵부터', kind: 'culture',
@@ -90,7 +86,6 @@
       ],
       note: '빗살무늬 토기는 신석기 시대의 유일한 토기가 아니다. 이른 민무늬 토기와 덧무늬 토기가 그보다 먼저 나타났고, 청동기 시대의 민무늬 토기와도 구별해야 한다.',
       related: ['neolithic', 'amsadong', 'songgukri'], dict: ['빗살무늬 토기'], photo: ['pre-comb'],
-      find: [{ q: 'Korean Neolithic comb pattern pottery', cap: '바닥이 뾰족한 빗살무늬 토기' }],
     },
     {
       id: 'amsadong', part: 'p2', y: -4000, when: '기원전 4000년 무렵', kind: 'culture',
@@ -116,7 +111,6 @@
       ],
       note: '애니미즘·토테미즘·샤머니즘은 근대 인류학이 만든 개념을 유물에 적용한 해석이다. 고래를 새긴 울산 반구대 암각화도 이 시대 신앙과 예술의 자료로 자주 꼽히지만, 신석기와 청동기 가운데 언제 것인지는 견해가 갈린다.',
       related: ['amsadong', 'bangudae', 'neolithic'], dict: [], photo: [],
-      find: [{ q: 'Dongsam-dong shell midden mask', cap: '부산 동삼동 조개더미에서 나온 조개 가면' }, { q: 'Dongsamdong Shell Mound Busan', cap: '부산 동삼동 조개더미 유적' }, { q: 'Osan-ri Yangyang neolithic', cap: '양양 오산리 신석기 유적' }],
     },
     {
       id: 'bronze-age', part: 'p3', y: -2000, when: '기원전 2000~1500년 무렵', kind: 'event', major: true,
@@ -130,7 +124,6 @@
       ],
       note: '청동기 시대에도 농기구는 거의 돌과 나무로 만들었다. ‘청동 농기구로 농사를 지었다’는 말은 대표적인 오해다. 시작 연대는 지역마다 다르고 연구자 사이에도 차이가 있다.',
       related: ['dolmen', 'songgukri', 'bangudae'], dict: ['비파형 동검', '반달 돌칼'], photo: ['pre-bipa', 'pre-mirror'],
-      find: [{ q: 'Bronze Age Korea bronze bell', cap: '의례에 쓰인 청동 방울' }],
     },
     {
       id: 'dolmen', part: 'p3', y: -1200, when: '청동기 시대', kind: 'culture',
@@ -144,7 +137,6 @@
       ],
       note: '고인돌이 모두 권력자의 무덤은 아니다. 작은 고인돌 수백 기가 모여 있거나 아이가 묻힌 사례도 있어, 가족의 묘역이나 제단·표지로 쓰인 것도 있었다고 본다.',
       related: ['bronze-age', 'songgukri'], dict: ['고인돌'], photo: ['pre-dolmen', 'card-goindol'],
-      find: [{ q: 'Hwasun dolmen site', cap: '화순 고인돌 유적' }],
     },
     {
       id: 'songgukri', part: 'p3', y: -800, when: '기원전 8~5세기 무렵', kind: 'system',
@@ -157,7 +149,6 @@
         '송국리와 닮은 둥근 집과 토기, 벼농사 기술은 바다 건너 일본 규슈에서도 보인다. 한반도 남부의 농경민이 건너가 일본 야요이 문화가 시작되는 데 큰 영향을 준 것으로 본다. 쌀은 배를 불린 동시에 마을의 울타리를 높이고, 창고를 가진 자의 힘을 키우며, 사람과 기술을 바다 너머로 옮겼다.',
       ],
       related: ['bronze-age', 'dolmen', 'amsadong'], dict: ['반달 돌칼'], photo: ['pre-bandal'],
-      find: [{ q: 'Songguk-ri Buyeo', cap: '부여 송국리 유적' }, { q: 'Mumun pottery', cap: '청동기 시대의 민무늬 토기' }],
     },
     {
       id: 'bangudae', part: 'p3', y: -790, when: '신석기 후기~청동기 (견해 갈림)', kind: 'culture',
@@ -171,7 +162,6 @@
       ],
       facts: [['1965', '하류에 사연댐 건설'], ['1970', '천전리 암각화 발견'], ['1971', '대곡리 반구대 암각화 발견'], ['1995', '국보로 지정'], ['2025', '‘반구천의 암각화’ 유네스코 세계 유산 등재']],
       related: ['shell-mound', 'bronze-age'], dict: [], photo: [],
-      find: [{ q: 'Bangudae Petroglyphs', cap: '울산 대곡리 반구대 암각화' }, { q: '반구대 암각화', cap: '반구대 암각화의 고래와 동물 그림' }, { q: 'Cheonjeon-ri petroglyphs Ulsan', cap: '울산 천전리 암각화의 기하학 무늬' }],
     },
   ],
 });

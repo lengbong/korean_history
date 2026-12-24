@@ -25,7 +25,7 @@
       facts: [['기원전 69', '나정에서 혁거세 탄생(전승)'], ['기원전 57', '거서간으로 추대'], ['기원후 4', '혁거세가 세상을 떠남'], ['65', '김알지 탄생 전승']],
       note: '기원전 57년은 1145년에 펴낸 『삼국사기』의 연대다. 신라를 세 나라 가운데 가장 먼저 세운 것으로 적었지만, 학계는 국가 체제를 갖춘 순서로는 신라가 가장 늦었다고 본다.',
       related: ['goguryeo-founding', 'naemul', 'golpum'], dict: ['화백 회의'],
-      photo: ['thr-oreung'], find: [{ q: 'Najeong Gyeongju', cap: '경주 나정 — 박혁거세가 태어난 알이 있었다고 전하는 우물터' }]
+      photo: ['thr-oreung']
     },
     {
       id: 'goguryeo-founding', part: 't1', y: -37, when: '기원전 37년(전승)', kind: 'king', major: true,
@@ -55,7 +55,7 @@
       facts: [['기원전 18', '위례성에서 건국'], ['기원전 5', '한강 남쪽으로 도읍을 옮겼다고 전함'], ['기원후 9', '마한을 병합했다는 기록'], ['28', '온조왕이 세상을 떠남']],
       note: '『삼국사기』에는 비류가 시조이고 어머니 소서노가 두 아들을 이끌고 내려왔다는 다른 이야기도 함께 실려 있다. 건국 세력이 하나가 아니었을 가능성을 보여 준다.',
       related: ['goguryeo-founding', 'goi', 'geunchogo'], dict: [],
-      photo: ['card-geunchogo'], find: [{ q: 'Pungnaptoseong', cap: '서울 풍납토성 — 한성 백제의 왕성으로 꼽히는 흙성' }, { q: 'Seokchon-dong Tombs Seoul', cap: '서울 석촌동 고분군의 백제 돌무지무덤' }]
+      photo: ['card-geunchogo']
     },
     {
       id: 'gaya', part: 't1', y: 42, when: '42년(전승)~4세기', kind: 'king',
@@ -70,7 +70,7 @@
       facts: [['42', '김수로 건국(가락국기 전승)'], ['3세기', '낙랑·왜와 철 교역 번성'], ['400', '고구려군의 남하로 큰 타격'], ['5세기 후반', '대가야가 연맹의 중심이 됨']],
       note: '가야를 따로 세워 ‘사국 시대’로 부르자는 주장도 있다. 가야고분군 7곳은 2023년 유네스코 세계유산에 올랐다.',
       related: ['gaya-fall', 'gwanggaeto', 'to-japan'], dict: ['금관가야', '대가야'],
-      photo: ['thr-gaya'], find: [{ q: 'Tomb of King Suro Gimhae', cap: '김해 수로왕릉' }, { q: 'Daeseong-dong tombs Gimhae', cap: '김해 대성동 고분군 — 금관가야 지배층의 무덤' }]
+      photo: ['thr-gaya']
     },
     {
       id: 'taejo', part: 't1', y: 53, when: '1~2세기', kind: 'king',
@@ -85,7 +85,7 @@
       facts: [['53', '즉위(삼국사기)'], ['56', '동옥저 정벌'], ['121', '한 군현과 큰 싸움'], ['146', '아우 차대왕에게 왕위가 넘어감']],
       note: '『삼국사기』대로라면 재위 94년에 100세를 훌쩍 넘겨 살았다. 기록이 합쳐졌거나 연대가 늘어났다고 보는 견해가 많다.',
       related: ['goguryeo-founding', 'gogukcheon'], dict: ['태조왕'],
-      photo: [], find: [{ q: 'Gungnae Fortress Jian', cap: '중국 지안의 국내성 성벽 — 고구려의 옛 도읍' }, { q: 'Hwando Mountain Fortress', cap: '중국 지안의 환도산성' }]
+      photo: []
     },
     {
       id: 'gogukcheon', part: 't1', y: 179, when: '179~197', kind: 'king',
@@ -100,7 +100,7 @@
       facts: [['179', '즉위'], ['190~191', '좌가려 등의 반란 진압'], ['191', '을파소를 국상으로 등용'], ['194', '진대법 시행'], ['197', '세상을 떠남']],
       note: '교과서는 이때 왕위 부자 상속이 자리 잡았다고 설명한다. 다만 고국천왕은 아들이 없어 아우 산상왕이 뒤를 이었고, 아들에게 잇는 관행은 그 다음부터 뚜렷해진다.',
       related: ['taejo', 'micheon', 'sosurim'], dict: ['고국천왕', '진대법'],
-      photo: [], find: [{ q: 'Goguryeo tomb mural granary', cap: '고구려 고분 벽화에 그려진 생활 모습' }, { q: 'Anak Tomb No. 3 kitchen', cap: '안악 3호분 벽화의 부엌과 고기 창고 (4세기, 황해도 안악)' }]
+      photo: []
     },
     {
       id: 'goi', part: 't1', y: 234, when: '234~286', kind: 'king',
@@ -115,7 +115,7 @@
       facts: [['234', '즉위'], ['246', '낙랑 변경 습격'], ['260', '6좌평과 16관등, 공복 제정'], ['262', '뇌물 받은 관리를 벌하는 법'], ['286', '세상을 떠남']],
       note: '6좌평과 16관등이 한꺼번에 완성된 모습은 후대의 제도를 고이왕 때로 끌어올려 적은 것이라고 보는 견해가 많다. 이때 첫 틀이 잡혔다고 이해하면 무난하다.',
       related: ['baekje-founding', 'geunchogo'], dict: ['고이왕'],
-      photo: ['card-geunchogo'], find: [{ q: 'Mongchontoseong', cap: '서울 몽촌토성의 성벽과 목책' }, { q: 'Hanseong Baekje Museum', cap: '한성백제박물관의 풍납토성 성벽 단면 전시' }]
+      photo: ['card-geunchogo']
     },
     {
       id: 'micheon', part: 't2', y: 300, when: '300~331', kind: 'king',
@@ -129,7 +129,7 @@
       ],
       facts: [['300', '창조리의 정변으로 즉위'], ['302', '현도군 공격'], ['311', '서안평 점령'], ['313', '낙랑군 축출'], ['314', '대방군 축출']],
       related: ['gogukwon', 'geunchogo', 'gogukcheon'], dict: ['미천왕'],
-      photo: [], find: [{ q: 'Lelang Commandery', cap: '평양 일대에서 나온 낙랑 유물' }, { q: '낙랑 금제 띠고리', cap: '평양 석암리 9호분 금제 띠고리 (낙랑, 국보)' }]
+      photo: []
     },
     {
       id: 'gogukwon', part: 't2', y: 342, when: '342~371', kind: 'war',
@@ -143,7 +143,7 @@
       ],
       facts: [['331', '즉위'], ['342', '전연의 침입으로 환도성 함락'], ['355', '전연에서 어머니가 돌아옴'], ['369', '치양 전투에서 백제에 패배'], ['371', '평양성에서 전사']],
       related: ['micheon', 'geunchogo', 'sosurim', 'nadong'], dict: ['고국원왕'],
-      photo: [], find: [{ q: 'Hwando Mountain Fortress Ji\'an', cap: '환도산성 터와 산성 아래 고분군 (중국 지린성 지안)' }, { q: 'Anak Tomb No. 3 procession', cap: '안악 3호분 벽화의 대행렬도 — 북한 학계는 고국원왕의 무덤으로 보기도 한다' }]
+      photo: []
     },
     {
       id: 'geunchogo', part: 't2', y: 346, when: '346~375', kind: 'king', major: true,
@@ -173,7 +173,7 @@
       facts: [['356', '즉위'], ['381', '고구려를 거쳐 전진에 사신 파견'], ['392', '실성을 고구려에 볼모로 보냄'], ['400', '고구려 원군이 왜를 격퇴'], ['402', '세상을 떠남']],
       note: '마립간 칭호를 처음 쓴 왕을 『삼국유사』는 내물, 『삼국사기』는 눌지라고 적었다. 지금은 내물 때로 보는 견해가 일반적이다.',
       related: ['silla-founding', 'gwanggaeto', 'nadong', 'tombs'], dict: ['내물 마립간', '돌무지덧널무덤'],
-      photo: ['dict-geumgwan'], find: [{ q: 'Tomb of King Naemul Gyeongju', cap: '경주 내물왕릉으로 전하는 무덤' }, { q: 'Houchong bronze bowl Gwanggaeto', cap: '호우총 청동 그릇 — 광개토대왕을 기리는 글자가 새겨진 고구려 그릇' }]
+      photo: ['dict-geumgwan']
     },
     {
       id: 'sosurim', part: 't2', y: 371, when: '371~384', kind: 'king',
@@ -187,7 +187,7 @@
       ],
       facts: [['371', '즉위'], ['372', '전진에서 불교 수용, 태학 설립'], ['373', '율령 반포'], ['375', '초문사·이불란사 창건'], ['384', '세상을 떠남']],
       related: ['gogukwon', 'gwanggaeto', 'beopheung'], dict: ['소수림왕', '태학'],
-      photo: [], find: [{ q: '연가7년명 금동여래입상', cap: '금동 연가 7년명 여래 입상 — 고구려의 불상 (6세기, 국보)' }, { q: 'Goguryeo gilt-bronze Buddha', cap: '고구려의 금동 불상' }]
+      photo: []
     },
     {
       id: 'gwanggaeto', part: 't3', y: 391, when: '391~412', kind: 'king', major: true,
@@ -202,7 +202,7 @@
       facts: [['391', '즉위, 연호 영락'], ['395', '거란 계통의 비려 정벌'], ['396', '백제 공격, 아신왕의 항복'], ['400', '5만 군사로 신라 구원, 왜 격퇴'], ['410', '동부여 정벌'], ['412', '세상을 떠남']],
       note: '비문은 즉위를 391년으로, 『삼국사기』는 392년으로 적었다. 첫해를 세는 방식의 차이로 설명하곤 하며, 당대 기록인 비문을 따르는 것이 일반적이다.',
       related: ['sosurim', 'gwanggaeto-stele', 'naemul', 'jangsu'], dict: ['광개토대왕'],
-      photo: ['three-gwanggaeto'], find: [{ q: 'Taewangneung Ji\'an', cap: '태왕릉 — 광개토대왕의 무덤으로 보는 견해가 우세하다 (중국 지안)' }]
+      photo: ['three-gwanggaeto']
     },
     {
       id: 'gwanggaeto-stele', part: 't3', y: 414, when: '414년', kind: 'culture',
@@ -215,7 +215,7 @@
         '정인보는 주어를 고구려로 보아 다르게 읽었고, 1972년 이진희는 일본군이 글자를 고쳤다고 주장했다. 이후 석회를 바르기 전의 탁본이 연구되면서 조작설은 대체로 받아들여지지 않는다. 지금은 백제 정벌의 명분을 세우려고 왜의 활동을 부풀린 문장이라는 해석이 힘을 얻고 있다.'
       ],
       related: ['gwanggaeto', 'jangsu', 'goguryeo-founding'], dict: ['광개토대왕'],
-      photo: ['thr-stele', 'card-gwanggaeto'], find: [{ q: 'Gwanggaeto Stele old photograph', cap: '20세기 초에 찍은 광개토대왕릉비' }]
+      photo: ['thr-stele', 'card-gwanggaeto']
     },
     {
       id: 'jangsu', part: 't3', y: 427, when: '412~491', kind: 'king', major: true,
@@ -230,7 +230,7 @@
       facts: [['412', '즉위'], ['414', '광개토대왕릉비 건립'], ['427', '평양 천도'], ['435', '북위와 외교 관계'], ['475', '백제 한성 함락'], ['491', '세상을 떠남']],
       note: '원년을 이듬해로 세어 재위를 413~491년으로 적기도 한다. 중국 지안의 장군총은 장수왕의 무덤으로 자주 소개되지만 확정된 것은 아니다.',
       related: ['gwanggaeto', 'nadong', 'tombs'], dict: ['장수왕', '충주 고구려비'],
-      photo: ['dict-chungju', 'thr-janggun'], find: [{ q: 'Anhak Palace Pyongyang', cap: '평양 안학궁 터 — 평양 천도 뒤의 궁궐로 보기도 한다' }]
+      photo: ['dict-chungju', 'thr-janggun']
     },
     {
       id: 'tombs', part: 't3', y: 450, when: '4~7세기', kind: 'culture',
@@ -244,7 +244,7 @@
       ],
       note: '백제 송산리 6호분과 능산리 고분에도 사신도가 있다. 벽화가 고구려만의 것은 아니다. 고구려 고분군은 2004년 북한과 중국에서 각각 세계유산에 올랐다.',
       related: ['jangsu', 'muryeong', 'naemul', 'buddhist-art'], dict: ['돌무지덧널무덤', '굴식 돌방무덤'],
-      photo: ['thr-muyong', 'three-cheonma', 'dict-geumgwan'], find: [{ q: 'Gangseo Great Tomb Hyeonmu', cap: '강서대묘 벽화의 현무 (고구려, 평남 강서)' }]
+      photo: ['thr-muyong', 'three-cheonma', 'dict-geumgwan']
     },
     {
       id: 'nadong', part: 't3', y: 475, when: '433~475년', kind: 'war',
@@ -259,7 +259,7 @@
       facts: [['433', '비유왕과 눌지 마립간의 화친'], ['472', '개로왕이 북위에 도움을 청함'], ['475', '한성 함락, 웅진 천도'], ['493', '동성왕이 신라 귀족의 딸과 혼인'], ['553', '신라의 한강 하류 점령으로 동맹 붕괴']],
       note: '도림 이야기는 패배의 책임을 왕의 사치에 돌리는 옛 역사책의 전형적인 서술이기도 하다. 첩자 한 사람보다 두 나라의 국력 차이를 함께 보아야 한다.',
       related: ['jangsu', 'muryeong', 'gwansan', 'gogukwon'], dict: ['나제 동맹', '문주왕'],
-      photo: [], find: [{ q: 'Achasan Fortress Seoul', cap: '서울 아차산성 — 개로왕이 최후를 맞은 아차성으로 전하는 산성' }, { q: 'Gongsanseong Gongju', cap: '공주 공산성 — 백제가 옮겨 간 웅진의 왕성' }]
+      photo: []
     },
     {
       id: 'muryeong', part: 't4', y: 479, when: '479~523', kind: 'king',
@@ -273,7 +273,7 @@
       ],
       facts: [['479', '동성왕 즉위'], ['493', '신라와 결혼 동맹'], ['501', '동성왕 피살, 무령왕 즉위'], ['521', '양에 강국 회복을 알림'], ['523', '무령왕이 세상을 떠남'], ['1971', '무령왕릉 발견']],
       related: ['nadong', 'gwansan', 'tombs', 'to-japan'], dict: ['동성왕', '무령왕', '22담로', '무령왕릉'],
-      photo: ['three-muryeong'], find: [{ q: 'Tomb of King Muryeong interior', cap: '공주 무령왕릉 내부의 벽돌방' }, { q: 'Jinmyosu Muryeong', cap: '무령왕릉을 지키던 돌짐승 진묘수 (국보)' }]
+      photo: ['three-muryeong']
     },
     {
       id: 'jijeung', part: 't4', y: 500, when: '500~514', kind: 'king',
@@ -287,7 +287,7 @@
       ],
       facts: [['500', '즉위'], ['502', '순장 금지, 우경 장려'], ['503', '국호 신라와 왕 칭호 확정'], ['505', '주·군·현 정비, 이사부를 군주로 보냄'], ['509', '동시전 설치'], ['512', '우산국 복속']],
       related: ['beopheung', 'naemul', 'golpum'], dict: ['지증왕', '독도'],
-      photo: ['topic-dokdo'], find: [{ q: 'Naengsu-ri Silla Monument Pohang', cap: '포항 냉수리 신라비 — 지증왕 무렵 왕과 귀족이 재산 다툼을 판결한 내용 (국보)' }, { q: 'Ulleungdo', cap: '울릉도 — 옛 우산국' }]
+      photo: ['topic-dokdo']
     },
     {
       id: 'beopheung', part: 't4', y: 514, when: '514~540', kind: 'king', major: true,
@@ -302,7 +302,7 @@
       facts: [['514', '즉위'], ['517', '병부 설치'], ['520', '율령 반포, 공복 제정'], ['527', '이차돈 순교, 불교 공인'], ['531', '상대등 설치'], ['532', '금관가야 병합'], ['536', '연호 건원']],
       note: '불교가 공인된 해는 기록에 따라 527년 또는 528년으로 잡는다. 흰 피 이야기는 순교를 기리는 종교적 전승으로 읽는 것이 좋다.',
       related: ['jijeung', 'jinheung', 'golpum', 'gaya-fall'], dict: ['법흥왕'],
-      photo: [], find: [{ q: 'Ichadon martyrdom monument', cap: '이차돈 순교비 — 목에서 흰 피가 솟는 장면을 새긴 돌기둥 (818년 무렵, 국립경주박물관)' }, { q: 'Bongpyeong-ri Silla Monument Uljin', cap: '울진 봉평리 신라비 — 524년 법흥왕 때 율령이 시행되었음을 보여 주는 비석 (국보)' }]
+      photo: []
     },
     {
       id: 'golpum', part: 't4', y: 520, when: '6세기 정비', kind: 'system',
@@ -316,7 +316,7 @@
       ],
       note: '성골과 진골이 무엇으로 갈렸는지는 지금도 뚜렷하지 않다. 부모가 모두 왕족인지에 따른 구분이라는 설명이 널리 알려졌지만 반론도 많다.',
       related: ['beopheung', 'hwarang', 'seondeok', 'chunchu'], dict: ['골품제', '화백 회의'],
-      photo: [], find: [{ q: 'Donggung and Wolji Gyeongju', cap: '경주 동궁과 월지 — 신라 왕실과 귀족의 생활을 보여 주는 유물이 많이 나왔다' }, { q: 'Silla gold belt', cap: '신라의 금제 허리띠 — 지배층의 지위를 드러내던 꾸미개' }]
+      photo: []
     },
     {
       id: 'gaya-fall', part: 't4', y: 532, when: '532~562년', kind: 'event',
@@ -330,7 +330,7 @@
       ],
       facts: [['479', '가라왕 하지가 남제에 사신을 보냄'], ['532', '금관가야가 신라에 항복'], ['554', '관산성 전투에서 백제와 함께 패배'], ['562', '대가야 멸망']],
       related: ['gaya', 'jinheung', 'gwansan'], dict: ['대가야', '금관가야'],
-      photo: ['dict-gaya'], find: [{ q: 'Jisan-dong Tombs Goryeong', cap: '고령 지산동 고분군 — 대가야 지배층의 무덤 (유네스코 세계유산)' }, { q: 'Gayageum', cap: '가야금 — 우륵이 만들었다고 전하는 현악기' }]
+      photo: ['dict-gaya']
     },
     {
       id: 'jinheung', part: 't4', y: 540, when: '540~576', kind: 'king', major: true,
@@ -345,7 +345,7 @@
       facts: [['540', '즉위'], ['545', '거칠부의 『국사』 편찬'], ['551', '백제와 함께 한강 유역 공략'], ['553', '한강 하류 점령, 신주 설치'], ['562', '대가야 정복'], ['568', '황초령비·마운령비 건립'], ['576', '세상을 떠남']],
       note: '창녕비에는 순수라는 말이 없어 척경비로 따로 부르기도 하고, 단양 적성비도 순수비가 아니다. 다만 모두 진흥왕 때의 영토 확장을 보여 준다.',
       related: ['beopheung', 'gwansan', 'hwarang', 'gaya-fall'], dict: ['진흥왕', '진흥왕 순수비'],
-      photo: ['thr-bukhansan'], find: [{ q: 'Danyang Jeokseong Silla Monument', cap: '단양 신라 적성비 (국보)' }, { q: 'Changnyeong Jinheung monument', cap: '창녕 신라 진흥왕 척경비 (국보)' }]
+      photo: ['thr-bukhansan']
     },
     {
       id: 'gwansan', part: 't4', y: 554, when: '538~554년', kind: 'war',
@@ -360,7 +360,7 @@
       facts: [['523', '즉위'], ['538', '사비 천도, 국호 남부여'], ['551', '한강 하류 회복'], ['553', '신라에 한강 하류를 빼앗김'], ['554', '관산성 전투에서 전사']],
       note: '『일본서기』는 성왕이 신라의 말 기르는 노비 출신 병사에게 목이 베였고, 신라가 그 머리를 관청 계단 아래에 묻었다고 전한다. 백제 쪽 원한이 짙게 밴 기록이다.',
       related: ['muryeong', 'jinheung', 'buddhist-art', 'nadong'], dict: ['성왕', '관산성 전투'],
-      photo: [], find: [{ q: 'Busosanseong Buyeo', cap: '부여 부소산성 — 사비 백제 왕궁의 뒷산성' }, { q: 'Neungsan-ri tombs Buyeo', cap: '부여 능산리 고분군(부여 왕릉원)' }]
+      photo: []
     },
     {
       id: 'hwarang', part: 't4', y: 576, when: '6세기 후반~7세기', kind: 'system',
@@ -374,7 +374,7 @@
       ],
       note: '화랑도가 정리된 때를 『삼국사기』는 576년으로 적었지만 562년 대가야 정복에 이미 화랑 사다함이 나온다. 앞서 있던 모임을 진흥왕 때 나라가 정비했다고 보는 것이 자연스럽다.',
       related: ['jinheung', 'golpum', 'chunchu'], dict: ['화랑도'],
-      photo: [], find: [{ q: 'Imsin Seogiseok', cap: '임신서기석 — 두 청년이 학문과 충성을 맹세한 글을 새긴 돌 (보물)' }, { q: 'Cheonjeon-ri petroglyphs Ulju', cap: '울주 천전리 각석 — 신라 왕족과 화랑의 이름이 새겨진 바위 (국보)' }]
+      photo: []
     },
     {
       id: 'to-japan', part: 't5', y: 600, when: '4~7세기', kind: 'culture',
@@ -388,7 +388,7 @@
       ],
       note: '왕인은 일본 기록에만 나오고 우리 옛 기록에는 없다. 담징이 호류지 금당 벽화를 그렸다는 이야기도 확인되지 않는데, 지금의 호류지는 670년 화재 뒤 다시 지은 것으로 본다.',
       related: ['geunchogo', 'muryeong', 'buddhist-art', 'gaya'], dict: ['무령왕', '성왕'],
-      photo: ['cl-horyuji', 'thr-chilji'], find: [{ q: 'Koryuji Miroku Bosatsu', cap: '일본 교토 고류지의 목조 미륵보살 반가 사유상' }, { q: 'Takamatsuzuka Tomb mural', cap: '일본 나라현 다카마쓰 고분 벽화의 여인들' }]
+      photo: ['cl-horyuji', 'thr-chilji']
     },
     {
       id: 'salsu', part: 't5', y: 612, when: '612년', kind: 'war', major: true,
@@ -403,7 +403,7 @@
       facts: [['589', '수의 중국 통일'], ['598', '영양왕의 요서 공격, 수의 1차 침입'], ['612', '양제의 침공, 살수 대첩'], ['613~614', '거듭된 침입을 막아 냄'], ['618', '수 멸망, 당 건국']],
       note: '둑을 막았다 터뜨려 수군을 물에 빠뜨렸다는 이야기는 당대 기록에 없는 후대의 전설이다. 113만이라는 숫자도 과장이 섞였을 수 있다.',
       related: ['yeon-gaesomun', 'ansi'], dict: ['살수 대첩'],
-      photo: ['card-euljimundeok'], find: [{ q: 'Battle of Salsu', cap: '살수 대첩 기록화' }, { q: 'Emperor Yang of Sui', cap: '수 양제 (당나라 염립본의 그림으로 전하는 『역대제왕도』)' }]
+      photo: ['card-euljimundeok']
     },
     {
       id: 'seondeok', part: 't5', y: 632, when: '632~647', kind: 'king',
@@ -432,7 +432,7 @@
       ],
       note: '『삼국유사』는 미륵사를 세운 왕비를 신라 선화 공주라 하지만, 탑에서 나온 글에는 백제 귀족 사택적덕의 딸로 적혀 있다. 왕비가 여럿이었을 가능성도 있어 논의가 이어진다.',
       related: ['gwansan', 'to-japan', 'tombs', 'seondeok'], dict: ['익산 미륵사지 석탑', '부여 정림사지 5층 석탑', '서산 용현리 마애 여래 삼존상'],
-      photo: ['three-mireuksa', 'three-bangasayusang', 'dict-seosan'], find: [{ q: 'Baekje Gilt-bronze Incense Burner', cap: '백제 금동대향로 (국보, 국립부여박물관)' }]
+      photo: ['three-mireuksa', 'three-bangasayusang', 'dict-seosan']
     },
     {
       id: 'yeon-gaesomun', part: 't5', y: 642, when: '642~665년 무렵', kind: 'person',
@@ -447,7 +447,7 @@
       facts: [['631', '천리장성 축조 시작'], ['642', '정변, 보장왕을 세움'], ['645', '당 태종의 침입'], ['662', '사수에서 당군 격파'], ['665년 무렵', '세상을 떠남']],
       note: '우리가 아는 이야기는 적국이던 당의 기록에 크게 기댄다. 잔혹한 폭군이라는 평가와 신채호 등이 내세운 자주적 영웅이라는 평가가 크게 엇갈린다. 사망 연도도 665년과 666년으로 기록이 다르다.',
       related: ['ansi', 'salsu', 'chunchu'], dict: ['천리장성(고구려)'],
-      photo: [], find: [{ q: 'Yeon Gaesomun', cap: '연개소문이 등장하는 옛 그림' }, { q: 'Yeon Namsaeng epitaph', cap: '연개소문의 아들 연남생의 묘지명' }, { q: 'Bisa Fortress Dalian', cap: '비사성 — 고구려 천리장성 남쪽 끝으로 전하는 산성 (중국 다롄)' }]
+      photo: []
     },
     {
       id: 'ansi', part: 't5', y: 645, when: '645년', kind: 'war',
@@ -462,7 +462,7 @@
       facts: [['4월', '당군이 요동의 성들을 공격'], ['5월', '요동성 함락'], ['6월', '주필산 전투에서 고구려 구원군 패배'], ['9월', '흙산을 빼앗긴 당군이 철수']],
       note: '성주 이름 양만춘은 『삼국사기』에 없고 조선 시대 책에 처음 나온다. 태종이 눈에 화살을 맞았다는 이야기도 고려 말 이후의 시와 글에 보이는 전승이다.',
       related: ['yeon-gaesomun', 'salsu', 'chunchu'], dict: ['안시성 전투'],
-      photo: [], find: [{ q: 'Emperor Taizong of Tang portrait', cap: '당 태종 초상' }, { q: 'Baekam Fortress Goguryeo Yanzhou', cap: '백암성(연주성) 성벽 — 645년 당군과 싸운 고구려 산성 (중국 랴오닝성)' }]
+      photo: []
     },
     {
       id: 'chunchu', part: 't5', y: 648, when: '642~654년', kind: 'event', major: true,
@@ -476,7 +476,7 @@
       ],
       facts: [['642', '대야성 함락, 고구려에 구원 요청 실패'], ['647', '왜에 건너감(『일본서기』)'], ['648', '당 태종과 동맹'], ['654', '태종 무열왕으로 즉위'], ['660', '나당 연합군의 백제 공격']],
       related: ['seondeok', 'yeon-gaesomun', 'ansi', 'golpum'], dict: ['나당 동맹'],
-      photo: ['nb-muyeol', 'card-kimyusin'], find: [{ q: 'Tomb of King Muyeol Gyeongju', cap: '경주 태종 무열왕릉' }]
+      photo: ['nb-muyeol', 'card-kimyusin']
     }
   ],
   roll: {

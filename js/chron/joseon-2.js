@@ -23,8 +23,7 @@
       ],
       facts: [['1567', '방계로서 처음 왕위 계승'], ['1575', '동인과 서인의 분당'], ['1589', '기축옥사'], ['1592', '임진왜란, 의주 피란'], ['1593', '한양으로 돌아옴, 훈련도감 설치'], ['1608', '승하, 목릉에 묻힘']],
       note: '선조 때의 실록은 두 가지다. 북인이 주도해 쓴 『선조실록』을 인조반정 뒤 서인이 고쳐 『선조수정실록』을 만들었다. 인물 평가가 서로 달라 함께 비교해 읽어야 한다.',
-      related: ['myeongjong', 'bungdang', 'imjin', 'gwanghaegun'], dict: ['임진왜란', '붕당'], photo: [],
-      find: [{ q: 'Mokneung Seonjo tomb', cap: '구리 동구릉의 목릉. 선조와 두 왕비의 무덤이다' }, { q: 'Calligraphy of King Seonjo', cap: '선조의 글씨' }]
+      related: ['myeongjong', 'bungdang', 'imjin', 'gwanghaegun'], dict: ['임진왜란', '붕당'], photo: []
     },
     {
       id: 'bungdang', part: 'j4', y: 1575, when: '1575', kind: 'event', major: true,
@@ -37,8 +36,7 @@
         '붕당은 단순한 패거리와는 달랐다. 공론을 내세워 서로 비판하고 견제했기에, 처음 100년가량은 한쪽이 잘못하면 다른 쪽이 바로잡는 구실을 했다. 문제는 견제의 규칙이 무너지고 상대를 죽이기 시작하면서부터였다.'
       ],
       note: '붕당 때문에 조선이 망했다는 ‘당파성론’은 일제 강점기 식민 사학이 퍼뜨린 해석이다. 오늘날에는 공론에 바탕을 둔 정치 방식이었다는 점과 뒤에 변질된 점을 나누어 평가한다.',
-      related: ['sarim', 'yi-i', 'gichuk', 'yesong'], dict: ['붕당', '이조 전랑', '사림'], photo: [],
-      find: [{ q: 'Dosan Seowon Andong', cap: '안동 도산 서원. 동인의 큰 줄기인 이황의 제자들이 세웠다' }, { q: 'Jaun Seowon Paju', cap: '파주 자운 서원. 서인이 받든 이이를 모신 곳이다' }]
+      related: ['sarim', 'yi-i', 'gichuk', 'yesong'], dict: ['붕당', '이조 전랑', '사림'], photo: []
     },
     {
       id: 'yi-i', part: 'j4', y: 1574, when: '1536~1584', kind: 'person',
@@ -52,8 +50,7 @@
       ],
       facts: [['1536', '강릉 오죽헌에서 태어남'], ['1569', '『동호문답』'], ['1574', '「만언봉사」'], ['1575', '『성학집요』'], ['1583', '병조 판서, 「시무육조」']],
       note: '임진왜란을 내다보고 ‘10만 양병’을 주장했다는 유명한 이야기는 제자 김장생이 쓴 행장 등 후대 기록에 처음 보인다. 사실인지를 두고 학자들의 견해가 갈린다.',
-      related: ['bungdang', 'daedongbeop', 'saimdang', 'toegye'], dict: ['이이', '수미법'], photo: ['card-saimdang'],
-      find: [{ q: 'Ojukheon Gangneung', cap: '강릉 오죽헌. 이이가 태어난 집이다' }, { q: 'Yi I Yulgok portrait', cap: '율곡 이이의 초상' }]
+      related: ['bungdang', 'daedongbeop', 'saimdang', 'toegye'], dict: ['이이', '수미법'], photo: ['card-saimdang']
     },
     {
       id: 'gichuk', part: 'j4', y: 1589, when: '1589~1591', kind: 'event',
@@ -66,8 +63,7 @@
         '1591년 정철이 세자를 세우자는 말을 꺼냈다가 선조의 노여움을 사 쫓겨나자 정권은 다시 동인에게 넘어갔다. 동인은 서인을 얼마나 처벌할지를 두고 온건한 **남인**과 강경한 **북인**으로 갈라졌다. 임진왜란을 겨우 한 해 앞둔 때였다.'
       ],
       note: '정여립이 정말 반란을 꾀했는지는 지금도 결론이 나지 않았다. ‘천하는 공물’이라는 그의 말을 앞선 사상으로 보는 견해와, 실제 모반이었다는 견해, 서인이 꾸몄다는 견해가 맞선다.',
-      related: ['bungdang', 'seonjo', 'imjin'], dict: ['붕당'], photo: [],
-      find: [{ q: '진안 죽도 천반산', cap: '정여립이 머물다 죽었다고 전하는 진안 죽도 일대' }, { q: 'Jeong Cheol Songgangjeong', cap: '담양 송강정. 옥사를 맡은 정철이 머물던 곳이다' }]
+      related: ['bungdang', 'seonjo', 'imjin'], dict: ['붕당'], photo: []
     },
     {
       id: 'imjin', part: 'j4', y: 1592, when: '1592. 4.', kind: 'war', major: true,
@@ -81,8 +77,7 @@
       ],
       facts: [['4. 14.', '부산진 함락, 정발 전사'], ['4. 15.', '동래성 함락, 송상현 순절'], ['4. 28.', '탄금대 전투, 신립 패배'], ['4. 30.', '선조 피란길에 오름'], ['5월 초', '한양 함락'], ['6월', '평양 함락, 명에 원군 요청']],
       note: '경복궁은 성난 백성이 불태웠다는 기록이 널리 알려져 있지만, 한양에 들어온 일본군이 궁궐을 보았다고 적은 기록도 있어 불이 난 시점과 범인을 두고 논란이 있다.',
-      related: ['seonjo', 'yisunsin', 'uibyeong', 'jeongyu'], dict: ['임진왜란'], photo: [],
-      find: [{ q: '동래부순절도', cap: '「동래부 순절도」. 동래성 전투를 그린 조선 후기 그림(보물)' }, { q: '부산진순절도', cap: '「부산진 순절도」. 부산진 전투를 그린 조선 후기 그림(보물)' }]
+      related: ['seonjo', 'yisunsin', 'uibyeong', 'jeongyu'], dict: ['임진왜란'], photo: []
     },
     {
       id: 'yisunsin', part: 'j4', y: 1592.5, when: '1592. 5.~9.', kind: 'war', major: true,
@@ -96,8 +91,7 @@
       ],
       facts: [['1592. 5.', '옥포 해전, 첫 승리'], ['1592. 5.', '사천 해전, 거북선 첫 출전'], ['1592. 7.', '한산도 대첩'], ['1592. 9.', '부산포 해전'], ['1593. 8.', '삼도 수군통제사 임명']],
       note: '거북선이 철판으로 덮인 세계 최초의 철갑선이라는 말이 널리 퍼져 있지만, 이순신의 보고에는 등에 쇠못을 꽂았다는 내용만 있다. 철갑이었는지는 학계에서도 의견이 갈린다.',
-      related: ['imjin', 'uibyeong', 'jeongyu'], dict: ['이순신', '한산도 대첩'], photo: ['card-geobukseon', 'js-nanjung', 'card-yisunsin'],
-      find: []
+      related: ['imjin', 'uibyeong', 'jeongyu'], dict: ['이순신', '한산도 대첩'], photo: ['card-geobukseon', 'js-nanjung', 'card-yisunsin']
     },
     {
       id: 'uibyeong', part: 'j4', y: 1592.8, when: '1592~1593', kind: 'war',
@@ -111,8 +105,7 @@
       ],
       facts: [['1592. 4.', '곽재우 의령에서 봉기'], ['1592. 8.', '조헌과 700의병, 금산에서 전사'], ['1592. 10.', '진주 대첩'], ['1593. 1.', '평양성 탈환'], ['1593. 2.', '행주 대첩'], ['1593. 6.', '2차 진주성 전투, 성 함락']],
       note: '행주산성의 부녀자가 치마에 돌을 날라 ‘행주치마’라는 말이 생겼다는 이야기는 후대에 덧붙은 것으로 보인다. 비슷한 낱말이 전쟁 전에 나온 책에 이미 있기 때문이다.',
-      related: ['imjin', 'yisunsin', 'jeongyu'], dict: ['곽재우', '의병(임진왜란)', '진주 대첩', '행주 대첩'], photo: ['js-haengju'],
-      find: [{ q: 'Jinju Fortress Chokseongnu', cap: '진주성 촉석루와 남강' }, { q: '평양성탈환도', cap: '평양성 탈환 전투를 그린 병풍 그림' }]
+      related: ['imjin', 'yisunsin', 'jeongyu'], dict: ['곽재우', '의병(임진왜란)', '진주 대첩', '행주 대첩'], photo: ['js-haengju']
     },
     {
       id: 'jeongyu', part: 'j4', y: 1597, when: '1597~1598', kind: 'war',
@@ -126,8 +119,7 @@
       ],
       facts: [['1597. 7.', '칠천량 해전, 조선 수군 붕괴'], ['1597. 8.', '남원성 함락'], ['1597. 9.', '직산 전투와 명량 해전'], ['1598. 8.', '도요토미 히데요시 사망'], ['1598. 11.', '노량 해전, 이순신 전사']],
       note: '명량에 쇠사슬을 걸어 일본 배를 넘어뜨렸다는 이야기는 『난중일기』에 없고 후대 기록에만 나온다. 승리의 핵심은 지형과 물살, 화포, 그리고 버틴 시간이었다.',
-      related: ['yisunsin', 'imjin', 'imjin-legacy'], dict: ['명량 해전', '이순신', '임진왜란'], photo: ['js-uldolmok'],
-      find: [{ q: '충렬사 통영', cap: '이순신을 모신 통영 충렬사' }]
+      related: ['yisunsin', 'imjin', 'imjin-legacy'], dict: ['명량 해전', '이순신', '임진왜란'], photo: ['js-uldolmok']
     },
     {
       id: 'imjin-legacy', part: 'j4', y: 1598, when: '1593~1610년대', kind: 'system',
@@ -140,8 +132,7 @@
         '사람은 더 큰 손실이었다. 수만 명이 포로로 끌려가 일부는 멀리 노예로 팔렸다. 그중 도공들은 일본에서 자기 시대를 열었고, 아리타에서는 **이삼평**이 도자기의 시조로 받들어진다. 유학자 강항은 일본 학자들에게 성리학을 전했다. 전쟁이 끝난 뒤 명은 기울고 만주의 여진은 자랐다. 다음 전쟁의 씨앗이었다.'
       ],
       note: '교토에는 전공의 증거로 베어 간 조선인과 명군의 코와 귀를 묻은 무덤이 남아 있다. ‘귀 무덤’이라 불리지만 실제로는 대부분 코였다고 한다.',
-      related: ['jeongyu', 'gwanghaegun', 'tongsinsa'], dict: ['훈련도감', '공명첩', '조선왕조실록'], photo: ['dict-sillok'],
-      find: [{ q: 'Mimizuka Kyoto', cap: '일본 교토의 귀(코) 무덤' }, { q: 'Tozan Shrine Arita', cap: '이삼평을 모신 일본 아리타의 도잔 신사' }]
+      related: ['jeongyu', 'gwanghaegun', 'tongsinsa'], dict: ['훈련도감', '공명첩', '조선왕조실록'], photo: ['dict-sillok']
     },
     {
       id: 'tongsinsa', part: 'j4', y: 1607, when: '1607~1811', kind: 'event',
@@ -154,8 +145,7 @@
         '비용 부담이 커지고 두 나라의 관심이 식으면서 1811년 쓰시마에서 국서를 주고받은 것이 마지막이 되었다. 그래도 200년 넘게 전쟁이 없었다는 사실은 무겁다. 관련 기록물은 2017년 두 나라 민간이 함께 신청해 유네스코 세계 기록 유산에 올랐다.'
       ],
       facts: [['1604~1605', '사명 대사, 이에야스와 회담'], ['1607', '국교 재개, 첫 사절'], ['1609', '기유약조'], ['1636', '‘통신사’ 이름 회복'], ['1678', '초량 왜관으로 이전'], ['1811', '마지막 통신사(쓰시마)']],
-      related: ['imjin-legacy', 'gwanghaegun', 'anyongbok'], dict: ['통신사', '기유약조', '초량 왜관'], photo: [],
-      find: [{ q: 'Joseon missions to Japan', cap: '일본 화가가 그린 조선 통신사 행렬' }, { q: '朝鮮通信使来朝図', cap: '에도 거리를 지나는 조선 통신사' }]
+      related: ['imjin-legacy', 'gwanghaegun', 'anyongbok'], dict: ['통신사', '기유약조', '초량 왜관'], photo: []
     },
     {
       id: 'gwanghaegun', part: 'j4', y: 1608, when: '1608~1623', kind: 'king',
@@ -169,8 +159,7 @@
       ],
       facts: [['1592', '세자 책봉, 분조 활동'], ['1608', '즉위, 경기도에 대동법'], ['1614', '영창 대군 죽음'], ['1618', '인목 대비 서궁 유폐'], ['1619', '강홍립 군대 파병'], ['1623', '인조반정으로 폐위'], ['1641', '제주에서 사망']],
       note: '『광해군일기』는 그를 몰아낸 세력이 편찬했다. 한편으로 ‘개혁 군주’라는 재평가도 궁궐 공사와 거듭된 옥사의 피해를 가볍게 다룬다는 비판을 받는다. 외교와 내정을 나누어 보는 편이 좋다.',
-      related: ['seonjo', 'daedongbeop', 'neutral', 'injo-coup'], dict: ['광해군', '대동법', '중립 외교'], photo: [],
-      find: [{ q: 'Gwanghaegun tomb Namyangju', cap: '남양주의 광해군 묘. 왕릉이 아니라 ‘묘’라고 부른다' }, { q: 'Donhwamun Changdeokgung', cap: '광해군 때 다시 세운 창덕궁의 정문 돈화문' }]
+      related: ['seonjo', 'daedongbeop', 'neutral', 'injo-coup'], dict: ['광해군', '대동법', '중립 외교'], photo: []
     },
     {
       id: 'daedongbeop', part: 'j4', y: 1608.5, when: '1608~1708', kind: 'system', major: true,
@@ -183,8 +172,7 @@
         '땅 없는 농민은 숨을 돌렸다. 그리고 뜻밖의 변화가 따라왔다. 관청에 물건을 대는 **공인**이 큰손이 되자 장인들은 주문을 받아 만들었고, 장터와 돈의 흐름이 활발해졌다. 세금 하나를 고친 일이 조선 후기 경제의 엔진이 된 셈이다. 다만 왕실에 바치는 진상과 지방의 잡다한 부담은 여전히 남았다.'
       ],
       facts: [['1608', '경기도 시행, 선혜청 설치'], ['1623', '강원도 확대'], ['1651', '충청도 시행(김육)'], ['1658~', '전라도 확대'], ['1678', '경상도 시행'], ['1708', '황해도 시행']],
-      related: ['yi-i', 'gwanghaegun', 'hyojong', 'sangpyeong'], dict: ['대동법', '공인', '공납', '수미법'], photo: [],
-      find: [{ q: '대동법 시행기념비 평택', cap: '평택의 대동법 시행 기념비. 충청도 백성이 김육의 뜻을 기려 세웠다' }, { q: '김육 초상', cap: '대동법 확대에 평생을 건 김육의 초상' }]
+      related: ['yi-i', 'gwanghaegun', 'hyojong', 'sangpyeong'], dict: ['대동법', '공인', '공납', '수미법'], photo: []
     },
     {
       id: 'donguibogam', part: 'j4', y: 1610, when: '1596~1613', kind: 'culture',
@@ -197,8 +185,7 @@
         '‘동의’는 중국 의학의 곁가지가 아니라 동쪽 나라 조선의 의학이라는 자부심을 담은 말이다. 책은 중국과 일본에서도 거듭 간행되었고, 2009년 의학책으로는 처음으로 유네스코 세계 기록 유산이 되었다.'
       ],
       note: '드라마와 소설에서 허준이 스승 유의태의 몸을 해부하는 장면은 지어낸 이야기다. 유의태의 모델로 보이는 유이태는 허준보다 뒤인 숙종 때 사람이다.',
-      related: ['gwanghaegun', 'imjin-legacy', 'hunmin'], dict: ['광해군'], photo: ['dict-dongui'],
-      find: [{ q: '신형장부도', cap: '『동의보감』의 신형장부도. 사람의 몸속을 그린 그림이다' }]
+      related: ['gwanghaegun', 'imjin-legacy', 'hunmin'], dict: ['광해군'], photo: ['dict-dongui']
     },
     {
       id: 'neutral', part: 'j4', y: 1619, when: '1619', kind: 'event',
@@ -211,8 +198,7 @@
         '덕분에 광해군 때 후금의 침략은 없었다. 그러나 성리학의 의리를 목숨처럼 여긴 사대부에게 이는 부모의 원수와 손잡은 배신이었다. 실리와 명분 가운데 무엇이 나라를 지키는가 하는 물음은 17년 뒤 남한산성에서 다시 터져 나온다.'
       ],
       note: '강홍립이 왕의 밀지를 받고 계획대로 항복했다는 이야기는 널리 알려졌지만, 큰 피해를 입고 어쩔 수 없이 항복했다고 보는 연구도 있다. ‘중립 외교’라는 말도 현대 역사학의 표현이다.',
-      related: ['gwanghaegun', 'injo-coup', 'jeongmyo', 'byeongja'], dict: ['중립 외교', '광해군'], photo: [],
-      find: [{ q: '충렬록 김응하 양수투항도', cap: '강홍립의 항복 장면을 담은 『충렬록』의 판화' }, { q: 'Nurhaci portrait', cap: '후금을 세운 누르하치의 초상' }, { q: 'Battle of Sarhu', cap: '사르후 전투를 그린 『만주실록』의 삽화' }]
+      related: ['gwanghaegun', 'injo-coup', 'jeongmyo', 'byeongja'], dict: ['중립 외교', '광해군'], photo: []
     },
     {
       id: 'injo', part: 'j4', y: 1623, when: '1623~1649', kind: 'king',
@@ -225,8 +211,7 @@
         '나라 살림에서는 남긴 것이 있다. 총융청과 수어청 등 군영을 두고, 1635년 전세를 풍년과 흉년에 상관없이 1결에 4~6두로 묶는 **영정법**을 정했다. 강원도로 대동법을 넓혔고 상평통보도 처음 만들어 보았다. 하지만 의리를 앞세운 외교가 백성에게 남긴 상처를 덮기에는 부족했다.'
       ],
       facts: [['1623', '반정으로 즉위'], ['1624', '이괄의 난, 공주 피란'], ['1627', '정묘호란, 강화도 피란'], ['1635', '영정법 시행'], ['1636~1637', '병자호란, 삼전도 항복'], ['1645', '소현 세자 사망'], ['1649', '승하, 파주 장릉에 묻힘']],
-      related: ['injo-coup', 'jeongmyo', 'byeongja', 'sohyeon'], dict: ['인조반정', '영정법', '병자호란'], photo: [],
-      find: [{ q: 'Jangneung Paju Injo', cap: '파주 장릉. 인조와 인열 왕후의 무덤이다' }, { q: 'Gongsanseong Gongju', cap: '이괄의 난 때 인조가 피란한 공주 공산성' }]
+      related: ['injo-coup', 'jeongmyo', 'byeongja', 'sohyeon'], dict: ['인조반정', '영정법', '병자호란'], photo: []
     },
     {
       id: 'injo-coup', part: 'j4', y: 1623.3, when: '1623. 3.', kind: 'event', major: true,
@@ -239,8 +224,7 @@
         '새 정권은 서인이 이끌고 남인이 일부 참여하는 모습이었다. 서로 견제하는 틀이 자리 잡은 면도 있지만, 외교에서는 명을 받들고 후금을 멀리한다는 **친명배금**의 깃발을 들었다. 실제로는 전쟁을 피하려고 조심하기도 했으나, 힘이 따르지 않는 명분은 곧 두 번의 호란으로 시험받았다. 이후 조선의 정치는 사실상 서인과 그 후예의 손에서 크게 벗어나지 않았다.'
       ],
       note: '반정은 ‘바른 데로 되돌린다’는 뜻으로 이긴 쪽의 말이다. 조선에서 신하가 왕을 바꾼 반정은 중종반정과 인조반정 두 번뿐이다.',
-      related: ['gwanghaegun', 'injo', 'neutral', 'banjeong'], dict: ['인조반정', '광해군'], photo: [],
-      find: [{ q: 'Changuimun Gate Seoul', cap: '창의문. 반정군이 이 문으로 도성에 들어왔다' }, { q: 'Deoksugung Seogeodang', cap: '덕수궁 석어당. 인목 대비가 갇혀 지낸 서궁이 지금의 덕수궁이다' }]
+      related: ['gwanghaegun', 'injo', 'neutral', 'banjeong'], dict: ['인조반정', '광해군'], photo: []
     },
     {
       id: 'jeongmyo', part: 'j4', y: 1627, when: '1627. 1.~3.', kind: 'war',
@@ -252,8 +236,7 @@
         '점령지 뒤에서는 다시 의병이 일어났다. 철산의 **정봉수**는 용골산성에서 수천 명을 이끌고 여러 차례의 공격을 막아 냈고, 이립도 의병을 모아 싸웠다. 깊이 들어온 후금은 명이 배후를 칠까 초조했다. 조선도 싸울 힘이 없었다. 3월 두 나라는 강화도에서 후금이 형, 조선이 아우가 되는 **형제의 맹약**을 맺었다.',
         '조선은 명과의 관계를 끊지 않는다는 조건을 지켜 냈지만, 해마다 예물을 보내고 국경에서 시장을 열어야 했다. 양쪽 모두 만족하지 못한 약속이었다. 9년 뒤 형은 임금이 되겠다고 나선다.'
       ],
-      related: ['injo', 'neutral', 'byeongja'], dict: ['정묘호란', '강화도'], photo: [],
-      find: [{ q: 'Hong Taiji portrait', cap: '정묘호란과 병자호란을 일으킨 홍타이지(청 태종)의 초상' }, { q: 'Ganghwa Yeonmudang', cap: '인조가 피란한 강화도의 옛 관아 터' }]
+      related: ['injo', 'neutral', 'byeongja'], dict: ['정묘호란', '강화도'], photo: []
     },
     {
       id: 'byeongja', part: 'j4', y: 1636, when: '1636. 12.~1637. 1.', kind: 'war', major: true,
@@ -267,8 +250,7 @@
       ],
       facts: [['1636. 4.', '후금, 국호를 청으로 고침'], ['1636. 12.', '청군 침입, 인조 남한산성으로'], ['1637. 1.', '쌍령 전투 패배, 강화도 함락'], ['1637. 1. 30.', '삼전도에서 항복'], ['1639', '삼전도비 건립']],
       note: '척화파는 무모했고 주화파만 옳았다고 단순하게 나누기 쉽다. 최명길도 병자호란 뒤 명과 몰래 연락한 일로 청에 끌려갔고, 그곳에서 김상헌과 만나 서로의 뜻을 이해했다고 전한다.',
-      related: ['injo', 'jeongmyo', 'sohyeon', 'bukbeol'], dict: ['병자호란', '남한산성', '북벌'], photo: ['topic-namhansanseong'],
-      find: [{ q: 'Samjeondo Monument', cap: '서울 송파의 삼전도비(대청황제공덕비)' }]
+      related: ['injo', 'jeongmyo', 'sohyeon', 'bukbeol'], dict: ['병자호란', '남한산성', '북벌'], photo: ['topic-namhansanseong']
     },
     {
       id: 'sohyeon', part: 'j4', y: 1645, when: '1637~1645', kind: 'person',
@@ -281,8 +263,7 @@
         '이듬해 2월 서울로 돌아온 그를 아버지는 차갑게 맞았다. 두 달 뒤 세자는 병으로 누운 지 사흘 만에 숨졌다. 실록은 시신이 온통 검은빛이어서 약물에 중독된 사람 같았다는 말을 적었다. 인조는 의원을 벌하지 않았고, 왕위는 손자가 아닌 봉림 대군에게 넘겼다. 강빈은 이듬해 사약을 받았다. 이 일은 뒷날 예송의 불씨가 된다.'
       ],
       note: '독살설은 실록의 기록과 이후 처분 때문에 끈질기게 이어지지만, 오랜 볼모 생활로 얻은 병이 원인이라는 견해도 있어 단정할 수 없다. 인조가 벼루를 던졌다는 이야기는 야사다.',
-      related: ['injo', 'byeongja', 'hyojong', 'yesong'], dict: ['병자호란'], photo: [],
-      find: [{ q: 'Johann Adam Schall von Bell', cap: '소현 세자와 교류한 예수회 선교사 아담 샬' }, { q: 'Mukden Palace Shenyang', cap: '소현 세자가 볼모로 지낸 선양의 청 궁궐' }]
+      related: ['injo', 'byeongja', 'hyojong', 'yesong'], dict: ['병자호란'], photo: []
     },
 
     /* ───────── j5 붕당 정치의 격동 ───────── */
@@ -298,8 +279,7 @@
       ],
       facts: [['1637~1645', '선양에서 볼모 생활'], ['1649', '즉위, 송시열 등 산림 등용'], ['1651', '충청도 대동법 시행'], ['1653', '시헌력 시행'], ['1654·1658', '두 차례 나선 정벌'], ['1659', '승하, 여주 영릉에 묻힘']],
       note: '효종의 영릉(寧陵)은 여주에서 세종의 영릉(英陵) 바로 옆에 있다. 소리는 같지만 한자가 다르다.',
-      related: ['sohyeon', 'bukbeol', 'daedongbeop', 'yesong'], dict: ['북벌', '대동법'], photo: [],
-      find: [{ q: 'Yeongneung Hyojong Yeoju', cap: '여주 영릉(寧陵). 효종과 인선 왕후의 무덤이다' }]
+      related: ['sohyeon', 'bukbeol', 'daedongbeop', 'yesong'], dict: ['북벌', '대동법'], photo: []
     },
     {
       id: 'hamel', part: 'j5', y: 1653, when: '1653~1666', kind: 'event',
@@ -311,8 +291,7 @@
         '일행은 서울에서 효종을 만나고 훈련도감에 배속되었다. 구경거리로 양반집에 불려 다니기도 했다. 청 사신 앞에 뛰어들어 돌려보내 달라고 호소한 사건이 일어난 뒤에는 전라도 병영으로 보내졌다. 풀을 뽑고 나막신을 만들어 팔거나 구걸로 살아가는 동안 흉년과 병으로 여럿이 죽었다. 1666년 여수에 있던 하멜 등 여덟 명은 작은 배를 사 두었다가 밤에 바다로 나가 일본에 닿았다.',
         '하멜은 밀린 임금을 받으려고 그동안의 일을 보고서로 썼다. 이 글이 1668년 네덜란드에서 책으로 나와 여러 나라 말로 옮겨지며 조선의 풍속과 지리를 유럽에 알렸다. 정작 북벌을 준비하던 조선은 서양의 배와 무기, 세계 소식을 배울 기회를 거의 살리지 못했다.'
       ],
-      related: ['hyojong', 'bukbeol'], dict: ['제주', '훈련도감'], photo: [],
-      find: [{ q: 'Hendrick Hamel Journal woodcut', cap: '『하멜 표류기』에 실린 삽화' }, { q: 'Hamel ship Jeju Yongmeori', cap: '제주 용머리 해안의 하멜 기념 시설' }]
+      related: ['hyojong', 'bukbeol'], dict: ['제주', '훈련도감'], photo: []
     },
     {
       id: 'bukbeol', part: 'j5', y: 1654, when: '1649~1659', kind: 'war',
@@ -325,8 +304,7 @@
         '갈고닦은 칼을 원수를 위해 쓴 셈이었지만 조선 조총 부대의 실력은 증명되었다. 신류가 남긴 『북정일기』에는 낯선 강가에 병사를 묻는 장수의 심정이 담겨 있다. 청은 갈수록 강해졌고, 다음 세기의 지식인들은 청을 칠 것이 아니라 배우자고 말하기 시작한다.'
       ],
       facts: [['1654', '1차 나선 정벌(변급)'], ['1658', '2차 나선 정벌(신류)'], ['1659', '효종의 죽음으로 북벌 중단'], ['숙종 초', '윤휴 등이 다시 북벌 주장']],
-      related: ['hyojong', 'byeongja', 'hamel', 'bukhak'], dict: ['북벌'], photo: ['dict-songsiyeol'],
-      find: [{ q: 'Amur River Cossacks 17th century', cap: '17세기 러시아 세력이 진출한 흑룡강(아무르강) 일대' }]
+      related: ['hyojong', 'byeongja', 'hamel', 'bukhak'], dict: ['북벌'], photo: ['dict-songsiyeol']
     },
     {
       id: 'hyeonjong', part: 'j5', y: 1659, when: '1659~1674', kind: 'king',
@@ -339,8 +317,7 @@
         '1674년 현종은 두 번째 예송에서 서인의 주장을 꾸짖고 남인의 손을 들어 주었다. 처음으로 왕이 판을 직접 뒤집은 것이다. 하지만 한 달 남짓 뒤 서른넷의 나이로 숨져, 바뀐 정국은 열네 살 숙종의 몫이 되었다.'
       ],
       facts: [['1641', '청의 선양에서 출생'], ['1659', '즉위, 기해예송'], ['1662', '전라도 산간에 대동법'], ['1670~1671', '경신대기근'], ['1674', '갑인예송, 승하(숭릉)']],
-      related: ['hyojong', 'yesong', 'sukjong'], dict: ['예송', '대동법'], photo: [],
-      find: [{ q: 'Sungneung Donggureung', cap: '구리 동구릉의 숭릉. 현종과 명성 왕후의 무덤이다' }]
+      related: ['hyojong', 'yesong', 'sukjong'], dict: ['예송', '대동법'], photo: []
     },
     {
       id: 'yesong', part: 'j5', y: 1660, when: '1659·1674', kind: 'event',
@@ -353,8 +330,7 @@
         '겉은 상복이었지만 속은 왕의 권위는 어디까지 특별한가라는 물음이었다. 아직은 책과 논리로 싸웠고 죽음은 드물었다. 그러나 이긴 쪽이 정권을 통째로 가져가는 경험은 다음 임금 숙종 때 피의 환국으로 이어졌다.'
       ],
       facts: [['기해예송(1659)', '서인 1년, 남인 3년 → 서인 승리'], ['갑인예송(1674)', '서인 9개월, 남인 1년 → 남인 승리']],
-      related: ['hyojong', 'hyeonjong', 'sohyeon', 'hwanguk'], dict: ['예송', '붕당'], photo: ['dict-songsiyeol'],
-      find: [{ q: '허목 초상', cap: '남인의 이론가 허목의 초상(보물)' }, { q: 'Yun Seondo Bogildo Seyeonjeong', cap: '보길도 세연정. 예송으로 귀양 간 윤선도가 가꾼 정원이다' }]
+      related: ['hyojong', 'hyeonjong', 'sohyeon', 'hwanguk'], dict: ['예송', '붕당'], photo: ['dict-songsiyeol']
     },
     {
       id: 'sukjong', part: 'j5', y: 1674, when: '1674~1720', kind: 'king',
@@ -368,8 +344,7 @@
       ],
       facts: [['1678', '상평통보 전국 유통'], ['1680', '경신환국'], ['1689', '기사환국'], ['1694', '갑술환국'], ['1698', '단종 복위'], ['1708', '대동법 황해도 시행'], ['1712', '백두산정계비 건립']],
       note: '백두산정계비의 ‘동쪽은 토문’이라는 글귀에서 토문이 두만강인지 다른 강인지를 두고 19세기 말 간도 문제가 불거졌다.',
-      related: ['hwanguk', 'jang-inhyeon', 'sangpyeong', 'gyeongjong'], dict: ['환국', '상평통보', '대동법'], photo: [],
-      find: [{ q: 'Myeongneung Seooreung Sukjong', cap: '고양 서오릉의 명릉. 숙종과 인현 왕후 등이 묻혔다' }, { q: 'Bukhansanseong Fortress gate', cap: '숙종 때 쌓은 북한산성' }]
+      related: ['hwanguk', 'jang-inhyeon', 'sangpyeong', 'gyeongjong'], dict: ['환국', '상평통보', '대동법'], photo: []
     },
     {
       id: 'sangpyeong', part: 'j5', y: 1678, when: '1678~18세기', kind: 'system',
@@ -382,8 +357,7 @@
         '그늘도 있었다. 부자들이 동전을 땅속에 쌓아 두자 시중에 돈이 말라 값어치가 뛰는 **전황**이 생겼다. 쌀을 팔아 돈으로 세금을 내야 하는 농민은 더 많은 쌀을 내놓아야 했다. 이익은 돈이 농촌을 망친다며 없애자고까지 했다. 그만큼 돈은 이미 조선 사회 깊숙이 들어와 있었다.'
       ],
       facts: [['1633', '인조 때 처음 주조'], ['1678', '법화로 삼아 유통 시작'], ['18세기 전반', '돈이 모자라는 전황'], ['18세기 중엽', '장시 1천여 곳']],
-      related: ['daedongbeop', 'sukjong', 'inangbeop', 'sinhae'], dict: ['상평통보', '공인', '대동법'], photo: ['dict-sangpyeong'],
-      find: [{ q: 'Korean peddler bobusang 1900', cap: '짐을 지고 장터를 도는 보부상(근대 사진)' }]
+      related: ['daedongbeop', 'sukjong', 'inangbeop', 'sinhae'], dict: ['상평통보', '공인', '대동법'], photo: ['dict-sangpyeong']
     },
     {
       id: 'hwanguk', part: 'j5', y: 1680, when: '1680~1694', kind: 'event', major: true,
@@ -396,8 +370,7 @@
         '세 번의 뒤집기로 왕권은 강해졌다. 그러나 지면 죽는다는 두려움이 붕당을 사생결단의 집단으로 만들었다. 공론은 사라지고 보복만 남았다. 이 폐허 위에서 다음 세기의 왕들은 탕평이라는 해법을 찾아야 했다.'
       ],
       facts: [['1680 경신환국', '남인 몰락, 서인 집권'], ['1689 기사환국', '서인 몰락, 남인 집권'], ['1694 갑술환국', '남인 몰락, 서인(노론·소론) 집권']],
-      related: ['sukjong', 'yesong', 'jang-inhyeon', 'tangpyeong'], dict: ['환국', '붕당', '탕평'], photo: ['dict-songsiyeol'],
-      find: [{ q: 'Namganjeongsa Daejeon Uam', cap: '대전 남간정사. 송시열이 제자를 가르치던 곳이다' }, { q: '윤휴 백호', cap: '경신환국 때 죽은 남인 학자 윤휴 관련 자료' }]
+      related: ['sukjong', 'yesong', 'jang-inhyeon', 'tangpyeong'], dict: ['환국', '붕당', '탕평'], photo: ['dict-songsiyeol']
     },
     {
       id: 'jang-inhyeon', part: 'j5', y: 1689, when: '1686~1701', kind: 'person',
@@ -410,8 +383,7 @@
         '숙종은 이후 후궁이 왕비가 되지 못하도록 못 박았다. 열네 살에 어머니를 잃은 세자는 훗날 경종이 된다. 그를 지키려는 소론과 연잉군을 미는 노론의 싸움이 이미 시작되고 있었다.'
       ],
       note: '악녀 장희빈의 모습은 『인현왕후전』처럼 서인 쪽 시각에서 쓰인 글의 영향이 크다. 사약을 거부하며 아들을 해쳤다는 이야기는 야사일 뿐 실록에 없다.',
-      related: ['sukjong', 'hwanguk', 'gyeongjong', 'yeongjo'], dict: ['환국'], photo: [],
-      find: [{ q: 'Daebinmyo Seooreung', cap: '고양 서오릉 안의 대빈묘. 희빈 장씨의 무덤이다' }, { q: 'Tongmyeongjeon Changgyeonggung', cap: '창경궁 통명전. 희빈 장씨의 저주 사건이 벌어졌다고 전하는 곳이다' }]
+      related: ['sukjong', 'hwanguk', 'gyeongjong', 'yeongjo'], dict: ['환국'], photo: []
     },
     {
       id: 'anyongbok', part: 'j5', y: 1693, when: '1693~1696', kind: 'person',
@@ -424,8 +396,7 @@
         '돌아온 그를 기다린 것은 상이 아니라 벌이었다. 허락 없이 국경을 넘고 관리를 사칭한 죄로 사형이 논의되다가 귀양으로 낮추어졌다. 뒷날 이익은 그를 영웅호걸이라 불렀다. 이 사건 뒤 조선은 정기적으로 울릉도에 관리를 보내 살폈다.'
       ],
       note: '안용복의 진술에는 과장이 섞여 있다는 지적도 있다. 다만 2005년 일본 오키섬에서 발견된 1696년의 조사 문서에도 그가 울릉도와 독도를 강원도 소속이라고 말한 내용이 적혀 있다.',
-      related: ['sukjong', 'tongsinsa'], dict: ['안용복', '독도', '초량 왜관'], photo: ['topic-dokdo'],
-      find: [{ q: 'Ulleungdo island view', cap: '울릉도' }, { q: '팔도총도 우산도', cap: '울릉도와 우산도를 그린 조선의 옛 지도' }]
+      related: ['sukjong', 'tongsinsa'], dict: ['안용복', '독도', '초량 왜관'], photo: ['topic-dokdo']
     },
     {
       id: 'inangbeop', part: 'j5', y: 1700, when: '17~18세기', kind: 'system',
@@ -437,8 +408,7 @@
         '밭에서는 돈이 되는 작물이 자랐다. 임진왜란 무렵 들어온 담배와 고추, 그리고 인삼, 목화, 채소가 장터로 팔려 나갔다. 18세기 후반에는 고구마가, 19세기에는 감자가 흉년의 구원자로 더해졌다. 소작료를 수확의 절반이 아니라 정해진 액수로 내는 도조법도 나타나, 농민이 더 부지런히 일할 까닭이 생겼다.',
         '그러나 줄어든 일손은 누군가의 일자리였다. 한 집이 넓은 땅을 부치는 **광작**이 번지자 소작 자리를 잃은 이들은 도시와 광산, 포구로 흘러가 품을 팔았다. 돈을 모은 농민은 족보와 벼슬을 사 양반 행세를 했고, 몰락한 양반은 자리를 짜서 끼니를 이었다. 김홍도의 그림 속 자리 짜는 양반이 바로 그런 시대의 얼굴이다.'
       ],
-      related: ['sangpyeong', 'silhak', 'painting', 'tongsinsa'], dict: ['이앙법', '공명첩'], photo: [],
-      find: [{ q: 'Kim Hong-do rice threshing', cap: '김홍도, 「벼타작」(단원 풍속도첩, 국립중앙박물관)' }, { q: '경직도 모내기', cap: '모내기 장면을 그린 조선 후기 경직도' }]
+      related: ['sangpyeong', 'silhak', 'painting', 'tongsinsa'], dict: ['이앙법', '공명첩'], photo: []
     },
     {
       id: 'gyeongjong', part: 'j5', y: 1720, when: '1720~1724', kind: 'king',
@@ -452,8 +422,7 @@
       ],
       facts: [['1688', '희빈 장씨의 아들로 출생'], ['1690', '세자 책봉'], ['1720', '즉위'], ['1721', '연잉군을 왕세제로 책봉'], ['1721~1722', '신임사화, 노론 4대신 처형'], ['1724', '승하, 의릉에 묻힘']],
       note: '독살설을 뒷받침할 확실한 증거는 없다. 경종은 오래전부터 병약했고, 게장과 감 이야기는 소론 강경파가 영조를 공격하는 근거로 퍼뜨렸다.',
-      related: ['jang-inhyeon', 'sukjong', 'yeongjo', 'iinjwa'], dict: ['환국', '영조'], photo: [],
-      find: [{ q: 'Uireung Seoul Gyeongjong', cap: '서울 성북구의 의릉. 경종과 선의 왕후의 무덤이다' }]
+      related: ['jang-inhyeon', 'sukjong', 'yeongjo', 'iinjwa'], dict: ['환국', '영조'], photo: []
     },
 
     /* ───────── j6 탕평과 문예 부흥 ───────── */
@@ -468,8 +437,7 @@
         '그러나 완벽을 좇는 아버지는 아들에게 가혹했다. 1762년 세자를 뒤주에 가두어 죽게 한 일은 그의 가장 어두운 그늘이다. 손자를 지켜 왕위를 잇게 한 뒤 1776년 여든셋으로 세상을 떠났다. 52년의 재위도, 그 나이도 조선 왕 가운데 가장 길다.'
       ],
       facts: [['1728', '이인좌의 난 진압'], ['1742', '성균관에 탕평비 건립'], ['1746', '『속대전』 간행'], ['1750', '균역법 시행'], ['1760', '청계천 준설'], ['1762', '사도 세자의 죽음'], ['1776', '승하, 원릉에 묻힘']],
-      related: ['tangpyeong', 'gyunyeok', 'sado', 'jeongjo'], dict: ['영조', '탕평', '균역법'], photo: [],
-      find: [{ q: 'Portrait of King Yeongjo', cap: '영조 어진(1900년에 옮겨 그림, 보물, 국립고궁박물관)' }, { q: '연잉군 초상', cap: '스물한 살의 연잉군(뒷날의 영조) 초상. 전쟁 중에 일부가 불탔다' }]
+      related: ['tangpyeong', 'gyunyeok', 'sado', 'jeongjo'], dict: ['영조', '탕평', '균역법'], photo: []
     },
     {
       id: 'iinjwa', part: 'j6', y: 1728, when: '1728. 3.', kind: 'war',
@@ -481,8 +449,7 @@
         '하지만 비밀은 거사 전에 새어 나갔다. 고발한 이들 가운데는 소론의 원로 최규서가 있었고, 토벌을 자청한 대장도 소론인 **오명항**이었다. 관군은 안성과 죽산에서 북상하던 반란군을 무너뜨렸고 이인좌는 사로잡혀 처형되었다. 영남의 반란도 곧 진압되었다.',
         '왕은 큰 교훈을 얻었다. 난을 일으킨 것도 막은 것도 소론이었다. 한 붕당을 통째로 몰아내면 반란으로 돌아온다는 것이 드러났으니, 이 경험이 **탕평**을 밀어붙이는 힘이 되었다. 반면 반역의 땅으로 찍힌 영남 선비들은 오래도록 과거와 벼슬에서 불이익을 받았다. 무신년에 일어나 무신란이라고도 한다.'
       ],
-      related: ['gyeongjong', 'yeongjo', 'tangpyeong'], dict: ['영조', '탕평'], photo: [],
-      find: [{ q: '오명항 초상', cap: '난을 진압한 오명항의 초상(보물)' }, { q: 'Sangdangsanseong Cheongju', cap: '청주 상당산성. 반란군이 청주 일대를 점령했다' }]
+      related: ['gyeongjong', 'yeongjo', 'tangpyeong'], dict: ['영조', '탕평'], photo: []
     },
     {
       id: 'painting', part: 'j6', y: 1734, when: '18세기', kind: 'culture',
@@ -496,8 +463,7 @@
       ],
       facts: [['1734', '정선, 「금강전도」'], ['1751', '정선, 「인왕제색도」'], ['18세기 후반', '김홍도, 『단원 풍속도첩』'], ['19세기 초 무렵', '신윤복, 『혜원전신첩』']],
       note: '신윤복이 남장 여성이었다는 이야기는 소설과 드라마의 설정이다. 기록에는 화원 신한평의 아들로 나온다.',
-      related: ['jeongjo', 'novel-pansori', 'inangbeop'], dict: ['진경산수화', '정선', '김홍도', '신윤복'], photo: ['joseon2-inwang', 'joseon2-ssireum', 'dict-sinyunbok'],
-      find: []
+      related: ['jeongjo', 'novel-pansori', 'inangbeop'], dict: ['진경산수화', '정선', '김홍도', '신윤복'], photo: ['joseon2-inwang', 'joseon2-ssireum', 'dict-sinyunbok']
     },
     {
       id: 'tangpyeong', part: 'j6', y: 1742, when: '1728~1800', kind: 'system', major: true,
@@ -510,8 +476,7 @@
         '덕분에 18세기 조선은 균역법과 신해통공, 활발한 문화 사업을 해낼 안정을 얻었다. 그러나 탕평은 붕당을 없앤 것이 아니라 강한 왕이 눌러 둔 것이었다. 비판하던 산림과 언론의 힘이 약해진 자리에 왕의 친척들이 들어섰고, 왕이라는 누름돌이 사라지자 권력은 외척의 손으로 굴러떨어졌다.'
       ],
       note: '청포묵에 여러 색 나물을 섞은 탕평채가 탕평책에서 나왔다는 이야기는 널리 알려졌지만, 당대 기록으로 확인되지는 않는다.',
-      related: ['hwanguk', 'yeongjo', 'jeongjo', 'sedo'], dict: ['탕평', '영조', '정조', '이조 전랑'], photo: [],
-      find: [{ q: 'Tangpyeongbi Sungkyunkwan', cap: '서울 성균관 앞의 탕평비' }, { q: 'Chae Je-gong portrait', cap: '정조가 등용한 남인 정승 채제공의 초상(이명기 그림, 보물)' }]
+      related: ['hwanguk', 'yeongjo', 'jeongjo', 'sedo'], dict: ['탕평', '영조', '정조', '이조 전랑'], photo: []
     },
     {
       id: 'gyunyeok', part: 'j6', y: 1750, when: '1750~1751', kind: 'system',
@@ -524,8 +489,7 @@
         '농민은 한숨을 돌렸다. 하지만 지주가 결작을 소작인에게 떠넘기고, 숨은 군포가 다시 늘면서 효과는 오래가지 못했다. 양반도 세금을 내야 한다는 물음은 그대로 남아, 백여 년 뒤 흥선 대원군의 호포제에서야 답을 얻는다.'
       ],
       facts: [['군포', '1년 2필 → 1필'], ['결작', '토지 1결에 쌀 2두(또는 돈 5전)'], ['선무군관포', '일부 부유한 양인에게 1필'], ['어염선세', '왕실 몫을 균역청으로']],
-      related: ['yeongjo', 'daedongbeop', 'sedo', 'gojong'], dict: ['균역법', '삼정'], photo: [],
-      find: [{ q: 'Honghwamun Changgyeonggung', cap: '창경궁 홍화문. 영조가 이 앞에서 백성에게 군포 문제를 물었다' }]
+      related: ['yeongjo', 'daedongbeop', 'sedo', 'gojong'], dict: ['균역법', '삼정'], photo: []
     },
     {
       id: 'novel-pansori', part: 'j6', y: 1754, when: '18~19세기', kind: 'culture',
@@ -538,8 +502,7 @@
         '19세기에는 양반과 왕실도 판소리에 빠졌다. 고창의 **신재효**는 재산을 들여 소리꾼을 기르고 여섯 마당의 사설을 다듬었으며, 진채선 같은 여성 소리꾼도 길러 냈다. 지금은 춘향가, 심청가, 흥보가, 수궁가, 적벽가 다섯 마당이 전하고, 유네스코 인류 무형 문화유산에 올라 있다.'
       ],
       note: '『홍길동전』은 흔히 허균이 쓴 첫 한글 소설로 배우지만, 지금 전하는 책에는 허균보다 뒤 시대의 내용이 섞여 있어 지은이를 두고 논쟁이 있다.',
-      related: ['painting', 'sangpyeong', 'hunmin', 'kimmandeok'], dict: ['판소리', '훈민정음'], photo: [],
-      find: [{ q: 'Pansori Pyeongyang folding screen Mo Heung-gap', cap: '「평양도」 병풍 속 소리꾼 모흥갑의 판소리 공연' }, { q: '홍길동전 경판본', cap: '목판으로 찍은 한글 소설 『홍길동전』' }]
+      related: ['painting', 'sangpyeong', 'hunmin', 'kimmandeok'], dict: ['판소리', '훈민정음'], photo: []
     },
     {
       id: 'sado', part: 'j6', y: 1762, when: '1762. 윤5.', kind: 'event',
@@ -552,8 +515,7 @@
         '영조는 곧 ‘생각하며 슬퍼한다’는 뜻의 **사도**라는 시호를 내렸고, 세손을 죽은 큰아들의 양자로 삼아 왕위를 잇게 했다. 신하들은 세자의 죽음을 당연하다 여기는 벽파와 안타깝게 여기는 시파로 갈라졌다. 아버지의 죽음을 본 아이는 14년 뒤 왕이 된다.'
       ],
       note: '세자의 죽음이 노론의 음모 때문이라는 해석과, 정신 질환과 부자 갈등을 중심에 두는 해석이 맞선다. 『한중록』은 귀한 증언이지만 친정을 변호하려는 목적도 있어 실록과 견주어 읽어야 한다.',
-      related: ['yeongjo', 'jeongjo', 'hwaseong'], dict: ['영조', '정조'], photo: [],
-      find: [{ q: 'Munjeongjeon Changgyeonggung', cap: '창경궁 문정전. 이 앞뜰에서 비극이 시작되었다' }, { q: 'Yungneung Hwaseong', cap: '화성 융릉. 사도 세자와 혜경궁 홍씨의 무덤이다' }]
+      related: ['yeongjo', 'jeongjo', 'hwaseong'], dict: ['영조', '정조'], photo: []
     },
     {
       id: 'silhak', part: 'j6', y: 1763, when: '17~19세기', kind: 'culture', major: true,
@@ -567,8 +529,7 @@
       ],
       facts: [['유형원', '『반계수록』, 균전론'], ['이익', '『성호사설』, 한전론'], ['정약용', '『목민심서』, 여전론·정전론'], ['유수원', '『우서』, 직업의 평등'], ['박지원·박제가', '『열하일기』·『북학의』, 상공업 진흥']],
       note: '이들이 스스로 ‘실학파’라고 부른 것은 아니다. 하나의 학파 이름으로 굳은 것은 1930년대 조선학 운동 무렵이며, 성리학과 완전히 끊어진 학문으로 보기도 어렵다.',
-      related: ['bukhak', 'jeongyakyong', 'inangbeop', 'gimjeongho'], dict: ['실학', '정약용', '유득공'], photo: [],
-      find: [{ q: '반계수록', cap: '유형원의 『반계수록』' }, { q: '성호사설 이익', cap: '이익의 『성호사설』' }, { q: 'Buan Bangye Seodang', cap: '유형원이 머물며 책을 쓴 부안 반계 서당' }]
+      related: ['bukhak', 'jeongyakyong', 'inangbeop', 'gimjeongho'], dict: ['실학', '정약용', '유득공'], photo: []
     },
     {
       id: 'jeongjo', part: 'j6', y: 1776, when: '1776~1800', kind: 'king', major: true,
@@ -582,8 +543,7 @@
       ],
       facts: [['1776', '즉위, 규장각 설치'], ['1781', '초계문신제 시행'], ['1785', '『대전통편』 편찬'], ['1791', '신해통공'], ['1793', '장용영 확대(내영·외영)'], ['1796', '수원 화성 완공'], ['1800', '승하, 화성 건릉에 묻힘']],
       note: '정조가 정적 심환지의 무리에게 독살되었다는 설이 있었다. 2009년 정조가 심환지에게 보낸 비밀 편지 300통가량이 공개되어, 둘이 물밑에서 긴밀히 의논했고 왕의 병도 깊었음이 드러났다.',
-      related: ['sado', 'gyujanggak', 'hwaseong', 'sinhae'], dict: ['정조', '규장각', '장용영', '수원 화성'], photo: ['js-hwaseong'],
-      find: [{ q: 'Geolleung Hwaseong Jeongjo', cap: '화성 건릉. 정조와 효의 왕후의 무덤이다' }, { q: '화성능행도병', cap: '1795년 정조의 화성 행차를 그린 「화성능행도」 병풍' }]
+      related: ['sado', 'gyujanggak', 'hwaseong', 'sinhae'], dict: ['정조', '규장각', '장용영', '수원 화성'], photo: ['js-hwaseong']
     },
     {
       id: 'gyujanggak', part: 'j6', y: 1776.5, when: '1776~1800', kind: 'system',
@@ -595,8 +555,7 @@
         '1781년에는 **초계문신제**를 시작했다. 과거에 붙은 서른일곱 살 이하의 문신을 뽑아 마흔 살까지 다시 공부시키는 제도로, 왕이 직접 문제를 내고 채점했다. 20년 가까이 백서른 명 넘는 인재가 거쳐 갔고 정약용과 서유구도 그 안에 있었다. 신하가 왕을 가르치던 조선에서 왕이 스승이 된 것이다.',
         '이곳에서 수많은 책이 나왔고 활자도 새로 만들었다. 청에서 사 온 5천여 권의 백과사전 『고금도서집성』은 거중기의 밑거름이 되었다. 강화도에는 **외규장각**을 지어 의궤를 나누어 두었는데, 1866년 프랑스군이 이를 약탈해 간다. 정조가 죽은 뒤 규장각은 다시 도서관으로 돌아갔다.'
       ],
-      related: ['jeongjo', 'bukhak', 'jeongyakyong', 'hwaseong'], dict: ['규장각', '초계문신제', '외규장각', '의궤'], photo: [],
-      find: [{ q: 'Juhamnu Changdeokgung', cap: '창덕궁 후원의 주합루와 부용지. 1층이 규장각이었다' }, { q: 'Kim Hong-do Gyujanggak', cap: '김홍도, 「규장각도」(1776년, 국립중앙박물관)' }]
+      related: ['jeongjo', 'bukhak', 'jeongyakyong', 'hwaseong'], dict: ['규장각', '초계문신제', '외규장각', '의궤'], photo: []
     },
     {
       id: 'bukhak', part: 'j6', y: 1780, when: '1765~1790년대', kind: 'culture',
@@ -609,8 +568,7 @@
         '재치 있는 문체는 베껴 읽히며 유행했고, 정조는 문장이 가벼워졌다며 그를 나무랐다. 북학은 곧바로 정책이 되지는 못했다. 그러나 북벌에서 북학으로의 전환은 세계를 보는 눈이 달라졌음을 보여 준다.'
       ],
       facts: [['1765', '홍대용의 베이징 여행'], ['1778', '박제가, 『북학의』'], ['1780', '박지원의 열하 여행'], ['1792 무렵', '정조의 문체반정']],
-      related: ['silhak', 'bukbeol', 'gyujanggak', 'sehando'], dict: ['박지원', '박제가', '홍대용', '실학'], photo: ['dict-yeolha'],
-      find: [{ q: 'Park Ji-won portrait Yeonam', cap: '손자 박주수가 그렸다고 전하는 박지원의 초상' }, { q: 'Hong Dae-yong portrait', cap: '청의 선비 엄성이 그린 홍대용의 초상' }]
+      related: ['silhak', 'bukbeol', 'gyujanggak', 'sehando'], dict: ['박지원', '박제가', '홍대용', '실학'], photo: ['dict-yeolha']
     },
     {
       id: 'sinhae', part: 'j6', y: 1791, when: '1791', kind: 'system',
@@ -623,8 +581,7 @@
         '값이 내리고 장사하는 사람이 늘었다. 한강의 경강상인과 이현, 칠패의 상인이 거침없이 자라났다. 나라가 정해 준 사람만 장사하는 질서에서 능력껏 경쟁하는 시장으로 옮겨 간 큰 걸음이었다. 다만 자유로워진 시장에서 큰 상인이 물건을 사재기하는 **도고**의 횡포가 새로운 숙제로 떠올랐다.'
       ],
       note: '육의전은 여섯 가지 대표 물품을 다루던 큰 시전을 묶어 부르는 말로, 품목은 시기에 따라 조금씩 달랐다. 육의전의 특권까지 사라진 것은 1894년 갑오개혁 때다.',
-      related: ['jeongjo', 'sangpyeong', 'tangpyeong', 'kimmandeok'], dict: ['신해통공', '공인'], photo: [],
-      find: [{ q: 'Taepyeong seongsido', cap: '번화한 도시의 상점과 사람들을 그린 「태평성시도」(국립중앙박물관)' }, { q: 'Jongno Seoul street 1900 shops', cap: '옛 시전이 있던 종로 거리(대한 제국 무렵)' }]
+      related: ['jeongjo', 'sangpyeong', 'tangpyeong', 'kimmandeok'], dict: ['신해통공', '공인'], photo: []
     },
     {
       id: 'kimmandeok', part: 'j6', y: 1795, when: '1739~1812', kind: 'person',
@@ -637,8 +594,7 @@
         '이름을 남긴 여성은 또 있다. 임윤지당은 여성도 성인이 될 수 있다며 성리학을 논했고, 빙허각 이씨는 살림의 지식을 모은 『**규합총서**』를 한글로 썼다. 막힌 시대에도 자기 자리를 넓힌 사람들이었다.'
       ],
       facts: [['1739', '제주에서 출생'], ['1795', '재산을 풀어 굶주린 백성 구제'], ['1796', '서울에 올라와 정조의 포상을 받음'], ['1797', '금강산 유람 뒤 귀향'], ['1809', '빙허각 이씨, 『규합총서』']],
-      related: ['jeongjo', 'sinhae', 'novel-pansori'], dict: ['김만덕', '제주'], photo: [],
-      find: [{ q: 'Kim Man-deok Jeju memorial', cap: '제주 김만덕 기념 시설' }, { q: '규합총서', cap: '빙허각 이씨의 『규합총서』' }, { q: 'Jeong Seon Geumgangsan album', cap: '조선 사람들이 꿈꾼 여행지 금강산(정선의 그림)' }]
+      related: ['jeongjo', 'sinhae', 'novel-pansori'], dict: ['김만덕', '제주'], photo: []
     },
     {
       id: 'hwaseong', part: 'j6', y: 1796, when: '1794~1796', kind: 'culture',
@@ -651,8 +607,7 @@
         '공사의 모든 것은 『**화성성역의궤**』에 남았다. 못 하나의 값과 일꾼의 이름까지 적은 이 책 덕분에 6·25 전쟁으로 부서진 성을 제 모습대로 되살렸고, 1997년 유네스코 세계 유산이 되었다.'
       ],
       facts: [['1789', '사도 세자의 묘를 화산으로 이장'], ['1794. 1.', '성 공사 시작'], ['1795. 윤2.', '혜경궁 회갑 잔치와 8일 행차'], ['1796. 9.', '완공'], ['1997', '유네스코 세계 유산 등재']],
-      related: ['jeongjo', 'sado', 'jeongyakyong', 'gyujanggak'], dict: ['수원 화성', '의궤', '장용영', '정약용'], photo: ['js-hwaseong', 'dict-geojunggi'],
-      find: [{ q: 'Hwaseong Seongyeok Uigwe geojunggi', cap: '『화성성역의궤』에 실린 거중기 그림' }]
+      related: ['jeongjo', 'sado', 'jeongyakyong', 'gyujanggak'], dict: ['수원 화성', '의궤', '장용영', '정약용'], photo: ['js-hwaseong', 'dict-geojunggi']
     },
 
     /* ───────── j7 세도 정치와 흔들리는 사회 ───────── */
@@ -667,8 +622,7 @@
         '마지막 희망은 총명한 아들 **효명 세자**였다. 1827년부터 정치를 대신한 세자는 안동 김씨를 견제하고 궁중 잔치와 춤을 새로 다듬어 왕실의 위엄을 세우려 했다. 그러나 3년 만에 스물두 살로 요절했다. 순조는 어린 손자에게 나라를 맡기고 4년 뒤 눈을 감았다.'
       ],
       facts: [['1800', '즉위, 정순 왕후 수렴청정'], ['1801', '신유박해, 공노비 해방'], ['1805', '안동 김씨 세도 시작'], ['1811', '홍경래의 난'], ['1821', '콜레라 유행'], ['1827~1830', '효명 세자 대리청정'], ['1834', '승하, 인릉에 묻힘']],
-      related: ['jeongjo', 'sinyu', 'sedo', 'honggyeongnae'], dict: ['세도 정치', '홍경래의 난'], photo: [],
-      find: [{ q: 'Illeung Seoul Sunjo', cap: '서울 서초구 헌인릉의 인릉. 순조와 순원 왕후의 무덤이다' }, { q: 'Donggwoldo', cap: '효명 세자가 대리청정하던 무렵 창덕궁과 창경궁을 그린 「동궐도」(국보)' }]
+      related: ['jeongjo', 'sinyu', 'sedo', 'honggyeongnae'], dict: ['세도 정치', '홍경래의 난'], photo: []
     },
     {
       id: 'sinyu', part: 'j7', y: 1801, when: '1784~1801', kind: 'event',
@@ -681,8 +635,7 @@
         '제천 배론의 토굴에 숨은 **황사영**은 비단에 깨알 같은 글씨로 박해를 알리는 편지를 썼다. 서양 배와 군대를 보내 달라는 대목이 들어 있었고, 도중에 발각되어 탄압은 더 거세졌다. 그래도 신자들은 산골로 숨어 옹기를 구우며 믿음을 이어 갔다.'
       ],
       facts: [['1784', '이승훈, 베이징에서 세례'], ['1791', '진산 사건, 신해박해'], ['1801', '신유박해, 황사영 백서'], ['1839', '기해박해'], ['1866', '병인박해']],
-      related: ['sunjo', 'jeongyakyong', 'donghak', 'heonjong'], dict: ['천주교', '정약용'], photo: [],
-      find: [{ q: 'Baeron Holy Ground Jecheon', cap: '황사영이 숨어 백서를 쓴 제천 배론 성지' }, { q: 'Hwang Sayeong baekseo', cap: '황사영이 비단에 쓴 백서' }, { q: 'Jeondong Cathedral Jeonju', cap: '윤지충이 순교한 자리에 세운 전주 전동 성당' }]
+      related: ['sunjo', 'jeongyakyong', 'donghak', 'heonjong'], dict: ['천주교', '정약용'], photo: []
     },
     {
       id: 'sedo', part: 'j7', y: 1805, when: '1800~1863', kind: 'system', major: true,
@@ -695,8 +648,7 @@
         '백성은 처음에는 참았고, 다음에는 관아에 호소하고 담벼락에 벽서를 붙였으며, 고향을 떠나 화전민이 되었다. 그래도 길이 없자 들고일어났다. 1811년 평안도에서 시작된 불길은 1862년 삼남을 뒤덮는다. 개인의 욕심만이 아니라, 사람을 감시하고 바로잡을 장치가 사라진 정치가 부른 결과였다.'
       ],
       facts: [['전정', '토지세. 빈 땅과 없는 땅에도 부과'], ['군정', '군포. 백골징포·황구첨정·인징·족징'], ['환곡', '구휼 곡식. 강제로 빌려주고 이자 수탈']],
-      related: ['tangpyeong', 'honggyeongnae', 'imsul', 'gyunyeok'], dict: ['세도 정치', '삼정', '환곡'], photo: [],
-      find: [{ q: '김조순 초상', cap: '안동 김씨 세도의 문을 연 김조순의 초상' }, { q: 'Bibyeonsa deungnok', cap: '비변사의 회의 기록 『비변사등록』(국보)' }]
+      related: ['tangpyeong', 'honggyeongnae', 'imsul', 'gyunyeok'], dict: ['세도 정치', '삼정', '환곡'], photo: []
     },
     {
       id: 'honggyeongnae', part: 'j7', y: 1811, when: '1811. 12.~1812. 4.', kind: 'war',
@@ -709,8 +661,7 @@
         '고립된 성은 넉 달 가까이 버텼다. 이듬해 4월 관군은 땅굴을 파 화약 1천 수백 근을 터뜨려 성벽을 무너뜨렸다. 홍경래는 총에 맞아 죽었고, 사로잡힌 사람 가운데 여자와 어린아이를 뺀 1,900여 명이 처형되었다. 그 뒤로도 홍경래가 살아 있다는 소문이 떠돌았다. 백성은 그의 죽음을 믿고 싶지 않았던 것이다.'
       ],
       note: '방랑 시인 김삿갓(김병연)의 할아버지 김익순이 이때 선천 부사로 있다가 항복해 처형되었다. 할아버지를 꾸짖는 글로 장원했다가 삿갓을 썼다는 이야기는 전설에 가깝다.',
-      related: ['sunjo', 'sedo', 'imsul'], dict: ['홍경래의 난', '세도 정치'], photo: [],
-      find: [{ q: '홍경래 정주성 전투도', cap: '관군이 정주성을 에워싼 모습을 그린 「순무영진도」' }, { q: 'Honggyeongnae Rebellion', cap: '홍경래의 난 관련 자료' }]
+      related: ['sunjo', 'sedo', 'imsul'], dict: ['홍경래의 난', '세도 정치'], photo: []
     },
     {
       id: 'jeongyakyong', part: 'j7', y: 1818, when: '1762~1836', kind: 'person',
@@ -724,8 +675,7 @@
       ],
       facts: [['1789', '문과 급제, 초계문신'], ['1792', '거중기 고안, 화성 설계안'], ['1801', '신유박해로 유배'], ['1817', '『경세유표』(미완)'], ['1818', '『목민심서』 완성, 유배에서 풀림'], ['1822', '『흠흠신서』 완성'], ['1836', '사망']],
       note: '토지 개혁론은 시기에 따라 달랐다. 마을이 함께 농사짓고 일한 만큼 나누는 여전론은 비교적 젊은 시절의 글이고, 『경세유표』에서는 현실에 맞춘 정전제로 바꾸었다.',
-      related: ['sinyu', 'silhak', 'hwaseong', 'sedo'], dict: ['정약용', '실학', '수원 화성'], photo: ['card-jeongyakyong', 'dict-geojunggi'],
-      find: [{ q: 'Dasan Chodang Gangjin', cap: '강진 다산 초당' }]
+      related: ['sinyu', 'silhak', 'hwaseong', 'sedo'], dict: ['정약용', '실학', '수원 화성'], photo: ['card-jeongyakyong', 'dict-geojunggi']
     },
     {
       id: 'heonjong', part: 'j7', y: 1834, when: '1834~1849', kind: 'king',
@@ -738,8 +688,7 @@
         '청년이 된 왕은 친위 군영을 만들고 인사에 목소리를 내며 정조를 본받으려 했다. 글씨와 도장을 사랑해 창덕궁에 단청 없는 집 **낙선재**를 짓고 서재로 삼았다. 하지만 1849년 스물셋의 나이로 후사 없이 숨졌다. 효종 때부터 이어 온 왕실의 직계 핏줄은 거의 끊어졌다. 정조를 닮고 싶어 한 젊은 왕의 꿈은 싹을 틔우기도 전에 꺾인 셈이다.'
       ],
       facts: [['1834', '여덟 살에 즉위'], ['1839', '기해박해'], ['1840', '김정희 제주 유배'], ['1846', '김대건 순교, 프랑스 함대 외연도에 옴'], ['1847', '낙선재 건립'], ['1849', '승하, 경릉에 묻힘']],
-      related: ['sunjo', 'sedo', 'sehando', 'cheoljong'], dict: ['세도 정치', '천주교'], photo: [],
-      find: [{ q: 'Nakseonjae Changdeokgung', cap: '헌종이 지은 창덕궁 낙선재' }, { q: 'Gyeongneung Donggureung Heonjong', cap: '구리 동구릉의 경릉. 헌종과 두 왕비의 봉분이 나란하다' }, { q: 'Andrew Kim Taegon', cap: '한국인 첫 신부 김대건' }]
+      related: ['sunjo', 'sedo', 'sehando', 'cheoljong'], dict: ['세도 정치', '천주교'], photo: []
     },
     {
       id: 'sehando', part: 'j7', y: 1844, when: '1840~1848', kind: 'culture',
@@ -752,8 +701,7 @@
         '제주의 바람 속에서 글씨도 달라졌다. 군더더기를 덜어 낸 굵고 가는 획이 제멋대로인 듯 균형을 이루는 **추사체**가 이때 무르익었다고 한다. 태평양 전쟁 때 일본으로 건너간 「세한도」는 서예가 손재형이 찾아가 간청한 끝에 돌아왔고, 2020년 소장자 손창근이 나라에 기증했다.'
       ],
       facts: [['1809', '아버지를 따라 청에 다녀옴'], ['1816', '북한산비가 진흥왕 순수비임을 밝힘'], ['1840', '제주도 유배'], ['1844', '「세한도」'], ['1848', '유배에서 풀림'], ['1856', '사망']],
-      related: ['bukhak', 'heonjong', 'silhak'], dict: ['김정희', '진흥왕 순수비'], photo: ['joseon2-sehan', 'dict-bukhansan'],
-      find: [{ q: '김정희 초상 이한철', cap: '화원 이한철이 그린 김정희의 초상' }]
+      related: ['bukhak', 'heonjong', 'silhak'], dict: ['김정희', '진흥왕 순수비'], photo: ['joseon2-sehan', 'dict-bukhansan']
     },
     {
       id: 'cheoljong', part: 'j7', y: 1849, when: '1849~1863', kind: 'king',
@@ -767,8 +715,7 @@
       ],
       facts: [['1844', '집안이 역모에 얽혀 강화도로 감'], ['1849', '즉위'], ['1851', '김문근의 딸과 혼인'], ['1860', '동학 창시, 연해주가 러시아 땅이 됨'], ['1862', '임술 농민 봉기, 삼정이정청 설치'], ['1863', '승하, 예릉에 묻힘']],
       note: '‘강화도령’의 순박한 첫사랑 이야기는 소설과 영화로 퍼진 것이다. 그가 글을 전혀 몰랐다는 말도 과장으로, 어린 시절 서울에서 기본적인 글공부는 했다.',
-      related: ['heonjong', 'sedo', 'imsul', 'gojong'], dict: ['세도 정치', '임술 농민 봉기'], photo: [],
-      find: [{ q: 'Portrait of King Cheoljong', cap: '철종 어진(1861년, 보물, 국립고궁박물관). 6·25 전쟁 뒤 불에 타 일부가 없어졌다' }, { q: 'Yongheunggung Ganghwa', cap: '강화 용흥궁. 철종이 왕이 되기 전에 살던 집터다' }]
+      related: ['heonjong', 'sedo', 'imsul', 'gojong'], dict: ['세도 정치', '임술 농민 봉기'], photo: []
     },
     {
       id: 'donghak', part: 'j7', y: 1860, when: '1860~1864', kind: 'culture', major: true,
@@ -781,8 +728,7 @@
         '놀란 조정은 서학과 다를 바 없는 사교라며 그를 잡아들여 1864년 3월 대구에서 처형했다. 마흔한 살이었다. 뒤를 이은 **최시형**은 보따리를 메고 산길을 다니며 교단을 지켰고 스승의 글을 책으로 펴냈다. 30년 뒤 이 조직은 동학 농민 운동의 뼈대가 된다.'
       ],
       note: '사람이 곧 하늘이라는 ‘인내천’은 동학의 정신을 대표하는 말로 알려져 있지만, 이 표현을 교리로 내세운 것은 3대 교주 손병희 때다.',
-      related: ['cheoljong', 'sinyu', 'imsul', 'gojong'], dict: ['동학', '최제우'], photo: [],
-      find: [{ q: 'Choe Je-u', cap: '동학을 창시한 최제우의 초상' }, { q: 'Yongdamjeong Gyeongju', cap: '최제우가 깨달음을 얻은 경주 용담정' }, { q: '동경대전', cap: '동학의 경전 『동경대전』' }]
+      related: ['cheoljong', 'sinyu', 'imsul', 'gojong'], dict: ['동학', '최제우'], photo: []
     },
     {
       id: 'gimjeongho', part: 'j7', y: 1861, when: '1861', kind: 'culture',
@@ -795,8 +741,7 @@
         '가장 큰 뜻은 **목판**에 있다. 손으로 베끼면 틀리기 쉽고 비싸지만, 나무에 새기면 여러 벌을 찍을 수 있다. 나라의 비밀처럼 여겨지던 지리 지식이 길 떠나는 상인과 선비의 손에 닿게 된 것이다.'
       ],
       note: '백두산을 여러 번 오르며 전국을 걸어서 그렸고, 흥선 대원군이 지도를 불태우고 그를 옥에 가두어 죽였다는 이야기는 사실이 아니다. 일제 강점기 교과서 『조선어독본』을 통해 널리 퍼졌으며, 목판은 지금도 남아 있다.',
-      related: ['silhak', 'cheoljong', 'sangpyeong'], dict: ['김정호', '실학'], photo: ['joseon2-daedong'],
-      find: [{ q: 'Daedongyeojido Seoul', cap: '「대동여지도」의 한양 부분' }, { q: 'Daedongyeojido woodblock', cap: '「대동여지도」를 찍은 목판(보물)' }]
+      related: ['silhak', 'cheoljong', 'sangpyeong'], dict: ['김정호', '실학'], photo: ['joseon2-daedong']
     },
     {
       id: 'imsul', part: 'j7', y: 1862, when: '1862', kind: 'war', major: true,
@@ -809,8 +754,7 @@
         '정부는 5월에 **삼정이정청**을 세우고 환곡을 없애 토지세로 바꾸는 개혁안을 냈다. 그러나 봉기가 잦아들자 몇 달 만에 거두어들였다. 유계춘 등은 처형되었다. 농민들은 아직 왕이나 제도를 뒤엎으려 하지는 않았다. 하지만 함께 일어서면 관아도 물러선다는 것을 배웠고, 이 기억은 1894년 동학 농민 운동으로 이어진다.'
       ],
       facts: [['2월', '단성에 이어 진주에서 봉기'], ['3~5월', '삼남 지방으로 확산'], ['5월', '삼정이정청 설치'], ['윤8월', '개혁안 발표'], ['10월', '옛 제도로 되돌아감']],
-      related: ['sedo', 'honggyeongnae', 'cheoljong', 'donghak'], dict: ['임술 농민 봉기', '삼정', '환곡'], photo: [],
-      find: [{ q: 'Jinju Fortress', cap: '진주성. 농민들이 몰려간 경상 우병영이 이 안에 있었다' }, { q: 'Park Gyu-su portrait', cap: '진주에 파견되어 봉기의 원인을 조사한 박규수' }]
+      related: ['sedo', 'honggyeongnae', 'cheoljong', 'donghak'], dict: ['임술 농민 봉기', '삼정', '환곡'], photo: []
     },
 
     /* ───────── j8 조선의 마지막 ───────── */
@@ -826,8 +770,7 @@
       ],
       facts: [['1863', '즉위, 흥선 대원군 집권'], ['1873', '직접 통치 시작'], ['1876', '강화도 조약'], ['1896', '아관 파천'], ['1897', '대한 제국 황제 즉위'], ['1907', '헤이그 특사, 강제 퇴위'], ['1919', '사망, 남양주 홍릉에 묻힘']],
       note: '우유부단한 임금이었다는 평가와, 불리한 조건에서 근대화와 외교로 독립을 지키려 했다는 평가가 맞선다. 독살설은 당시 민심을 움직였지만 사실로 확인되지는 않았다.',
-      related: ['cheoljong', 'sunjong', 'donghak', 'gyunyeok'], dict: ['흥선 대원군', '대한 제국', '아관 파천', '헤이그 특사'], photo: ['card-gojong', 'dict-daewongun', 'dict-hwangudan'],
-      find: []
+      related: ['cheoljong', 'sunjong', 'donghak', 'gyunyeok'], dict: ['흥선 대원군', '대한 제국', '아관 파천', '헤이그 특사'], photo: ['card-gojong', 'dict-daewongun', 'dict-hwangudan']
     },
     {
       id: 'sunjong', part: 'j8', y: 1907, when: '1907~1910', kind: 'king',
@@ -841,8 +784,7 @@
       ],
       facts: [['1874', '고종과 명성 황후의 아들로 출생'], ['1907. 7.', '즉위, 한일 신협약, 군대 해산'], ['1909', '남순행과 서순행'], ['1910. 8. 29.', '국권 피탈'], ['1926. 4. 25.', '사망, 남양주 유릉에 묻힘'], ['1926. 6. 10.', '장례일에 6·10 만세 운동']],
       note: '병합 조약을 알리는 칙유에는 순종의 서명이 빠져 있다. 강압 아래 절차도 갖추지 못했다는 점에서 조약이 처음부터 무효였다고 보는 근거 가운데 하나로 꼽힌다.',
-      related: ['gojong', 'taejo'], dict: ['한일 신협약', '6·10 만세 운동', '통감부'], photo: ['topic-changdeokgung'],
-      find: [{ q: 'Emperor Sunjong of Korea', cap: '순종 황제(사진)' }, { q: 'Yureung Namyangju', cap: '남양주 유릉. 순종과 두 황후가 함께 묻혔다' }]
+      related: ['gojong', 'taejo'], dict: ['한일 신협약', '6·10 만세 운동', '통감부'], photo: ['topic-changdeokgung']
     }
   ]
 });
