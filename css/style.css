@@ -1295,6 +1295,166 @@ body { font-size: 1.0625rem; }
 .yt-list > li { min-width: 0; }
 @media (max-width: 719px) { .yt-list { grid-template-columns: minmax(0, 1fr); } }
 
+/* ---------- 📜 한국사 세부 연표 ---------- */
+.chron [hidden] { display: none !important; }
+.chron-banner {
+  display: flex; align-items: center; gap: 14px; margin: 18px 0; padding: 14px 18px; border-radius: var(--radius);
+  background: var(--paper); border: 3px solid var(--green); color: var(--ink); text-decoration: none; box-shadow: var(--shadow);
+}
+.chron-banner > span:first-child { font-size: 2rem; line-height: 1; }
+.chron-banner > span:nth-child(2) { flex: 1; min-width: 0; }
+.chron-banner b { display: block; font-family: var(--font-display); font-weight: 400; font-size: 1.2rem; }
+.chron-banner small { color: var(--muted); font-size: 0.92rem; }
+.chron-banner:hover { background: var(--paper-2); }
+.chron-tabs { margin: 14px 0; }
+.chron-flow { list-style: none; margin: 14px 0; padding: 0; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.chron-flow button {
+  width: 100%; height: 100%; display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; text-align: left; cursor: pointer;
+  background: var(--paper-2); border: 2px solid var(--line); border-top: 5px solid var(--era); border-radius: 12px;
+}
+.chron-flow button:hover { border-color: var(--era); }
+.chron-flow b { font-family: var(--font-display); font-weight: 400; font-size: 1.1rem; }
+.cf-when { font-size: 0.88rem; color: var(--muted); }
+.cf-gist { font-size: 0.9rem; line-height: 1.55; color: var(--muted); }
+.chron-filter, .chron-eras { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.chron-filter button, .chron-eras button {
+  min-height: 40px; padding: 5px 12px; border-radius: 999px; cursor: pointer; white-space: nowrap;
+  background: var(--paper); border: 2px solid var(--line); font-family: var(--font-display); font-size: 0.98rem;
+}
+.chron-filter button:hover, .chron-eras button:hover { border-color: var(--era, var(--green)); }
+.chron-filter button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
+.chron-eras button { border-color: color-mix(in srgb, var(--era) 45%, var(--line)); }
+.chron-part { margin: 0 0 30px; scroll-margin-top: 130px; }
+.chron-part > header { margin: 0 0 12px; }
+.chron-part > header h2 { margin: 0; color: color-mix(in srgb, var(--era) 75%, var(--ink)); }
+.chron-part > header h2 small { font-size: 0.92rem; color: var(--muted); }
+.chron-part > header p { margin: 2px 0 8px; color: var(--muted); }
+.chron-part > header .mini { display: inline-block; text-decoration: none; color: var(--ink); }
+.clist { list-style: none; margin: 0; padding: 0; position: relative; }
+.clist::before { content: ''; position: absolute; left: 9px; top: 16px; bottom: 16px; width: 3px; background: color-mix(in srgb, var(--era) 35%, var(--paper)); }
+.ci { position: relative; padding: 0 0 10px 32px; }
+.ci::before { content: ''; position: absolute; left: 3px; top: 20px; width: 15px; height: 15px; border-radius: 50%; background: var(--paper); border: 3px solid var(--era); }
+.ci.major::before { background: var(--era); left: 0; top: 17px; width: 21px; height: 21px; }
+.ci-link {
+  display: flex; gap: 14px; align-items: flex-start; justify-content: space-between; padding: 12px 14px; border-radius: 14px;
+  background: var(--paper); border: 2px solid var(--line); color: var(--ink); text-decoration: none;
+}
+.ci-link:hover { border-color: var(--era); }
+.ci.major .ci-link { border-color: color-mix(in srgb, var(--era) 45%, var(--line)); }
+.ci-text { display: flex; flex-direction: column; min-width: 0; }
+.ci-when { font-size: 0.9rem; color: color-mix(in srgb, var(--era) 72%, var(--ink)); font-weight: 700; }
+.ci-title { font-family: var(--font-display); font-size: 1.18rem; line-height: 1.4; }
+.ci-sub { font-size: 0.88rem; color: var(--muted); }
+.ci-sum { font-size: 0.97rem; line-height: 1.6; margin-top: 2px; }
+.ci-read { font-size: 0.85rem; color: var(--good); }
+.ci-thumb { flex: none; width: 104px; height: 104px; object-fit: cover; object-position: 50% 25%; border-radius: 10px; background: var(--paper-2); }
+.chron-roll summary { cursor: pointer; font-family: var(--font-display); font-size: 1.2rem; }
+.chron-roll summary small { color: var(--muted); font-size: 0.9rem; }
+.roll { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 6px; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+.roll a, .roll div { display: flex; gap: 10px; height: 100%; padding: 8px 12px; border-radius: 10px; background: var(--paper-2); border: 2px solid var(--line); color: var(--ink); text-decoration: none; }
+.roll a:hover { border-color: var(--era); }
+.roll-no { flex: none; min-width: 1.7em; font-family: var(--font-display); color: color-mix(in srgb, var(--era) 75%, var(--ink)); }
+.roll-main b { font-size: 1.05rem; }
+.roll-main small { color: var(--muted); }
+.roll-main > span { display: block; font-size: 0.9rem; line-height: 1.5; }
+
+/* 자세한 글 */
+.chron-item h1 { margin: 6px 0 2px; }
+.chron-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; font-size: 0.92rem; color: var(--muted); }
+.ck-tag { padding: 1px 10px; border-radius: 999px; background: color-mix(in srgb, var(--era) 14%, var(--paper)); color: var(--ink); white-space: nowrap; }
+.chron-when { color: color-mix(in srgb, var(--era) 72%, var(--ink)); font-weight: 700; }
+.chron-text { max-width: 700px; }
+.chron-text b { background: linear-gradient(transparent 65%, color-mix(in srgb, var(--era) 22%, var(--paper)) 65%); }
+.chron-pic, .chron-fig { margin: 0 0 1.3em; max-width: 700px; background: var(--paper-2); border: 2px solid var(--line); border-radius: 14px; overflow: hidden; }
+.chron-pic .photo-zoom img { display: block; width: 100%; height: auto; max-height: 440px; object-fit: contain; }
+.chron-pic figcaption, .chron-fig figcaption { padding: 8px 14px 10px; font-size: 0.93rem; line-height: 1.55; }
+.chron-pic figcaption small { display: block; color: var(--muted); font-size: 0.8rem; }
+.chron-pic figcaption a { color: inherit; }
+.chron-fig figcaption { color: var(--muted); }
+.chron-fig .fig-title { margin: 0; padding: 12px 14px 8px; font-family: var(--font-display); font-size: 1.1rem; }
+.chron-facts h2, .chron-note h2 { font-size: 1.15rem; }
+.chron-facts dl { margin: 0 0 18px; max-width: 700px; }
+.chron-facts dl > div { display: grid; grid-template-columns: 7.5em 1fr; gap: 10px; padding: 7px 0; border-bottom: 1px dashed var(--line); }
+.chron-facts dt { font-weight: 700; color: color-mix(in srgb, var(--era) 72%, var(--ink)); }
+.chron-facts dd { margin: 0; line-height: 1.6; }
+.chron-note { max-width: 700px; margin: 0 0 16px; padding: 14px 16px 4px; border-radius: 12px; background: color-mix(in srgb, var(--yellow) 16%, var(--paper)); }
+.chron-dict { margin: 14px 0 0; line-height: 2.1; }
+.chron-dict .term { margin-left: 8px; }
+.chron-rel { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+.chron-rel a { display: block; height: 100%; padding: 10px 12px; border-radius: 12px; border: 2px solid var(--line); background: var(--paper-2); color: var(--ink); text-decoration: none; }
+.chron-rel a:hover, .chron-step:hover { border-color: var(--era); }
+.chron-rel small { display: block; color: var(--muted); }
+.chron-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.chron-step { padding: 12px 14px; border-radius: 14px; border: 2px solid var(--line); background: var(--paper); color: var(--ink); text-decoration: none; }
+.chron-step:last-child { text-align: right; }
+.chron-step small { display: block; color: var(--muted); }
+
+/* 직접 그린 도해 */
+.cmap { display: block; width: 100%; height: auto; margin: 0 auto; }
+.cmap .sea { fill: color-mix(in srgb, var(--blue) 14%, var(--paper)); }
+.cmap .land { fill: color-mix(in srgb, var(--yellow) 20%, var(--paper)); stroke: color-mix(in srgb, var(--ink) 38%, var(--paper)); stroke-width: 1.2; }
+.cmap .river { fill: none; stroke: color-mix(in srgb, var(--blue) 45%, var(--paper)); stroke-width: 2.5; }
+.mw-a { --mw: var(--red); } .mw-b { --mw: var(--blue); } .mw-c { --mw: var(--purple); } .mw-d { --mw: var(--ink); }
+.mw { fill: none; stroke: var(--mw); stroke-width: 5; stroke-linecap: round; opacity: 0.85; }
+.mw.dash { stroke-dasharray: 9 9; }
+.mh { fill: var(--mw); }
+.mp-cap { fill: var(--ink); stroke: var(--paper); stroke-width: 1.5; }
+.mp-win { fill: var(--green); stroke: var(--paper); stroke-width: 1.5; }
+.mp-bat { fill: none; stroke: var(--red); stroke-width: 4.5; stroke-linecap: round; }
+.mp-dot { fill: var(--muted); }
+.mt { font-family: var(--font-body); font-size: 20px; font-weight: 700; fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; }
+.mt-area { font-size: 25px; font-family: var(--font-display); font-weight: 400; }
+.map-key { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 10px 14px 0; font-size: 0.9rem; }
+.map-key li { display: inline-flex; align-items: center; gap: 6px; }
+.lg { flex: none; display: inline-block; font-style: normal; }
+.lg-cap { width: 12px; height: 12px; background: var(--ink); border-radius: 2px; }
+.lg-win { width: 13px; height: 13px; background: var(--green); border-radius: 50%; }
+.lg-bat { color: var(--red); font-weight: 700; line-height: 1; }
+.lg-way { width: 24px; height: 0; border-top: 4px solid var(--mw); }
+.lg-way.dash { border-top-style: dashed; }
+.fsteps { list-style: none; margin: 0; padding: 4px 14px 0; }
+.fsteps li { position: relative; display: flex; flex-direction: column; padding: 10px 14px; margin: 0 0 22px; background: var(--paper); border: 2px solid var(--line); border-radius: 12px; }
+.fsteps li:not(:last-child)::after { content: '▼'; position: absolute; left: 24px; bottom: -22px; font-size: 0.8rem; line-height: 20px; color: var(--era); }
+.fsteps li:last-child { margin-bottom: 4px; }
+.fs-when { font-size: 0.88rem; font-weight: 700; color: color-mix(in srgb, var(--era) 72%, var(--ink)); }
+.ftable { overflow-x: auto; padding: 0 14px; }
+.ftable table { width: 100%; min-width: 480px; border-collapse: collapse; font-size: 0.95rem; line-height: 1.55; background: var(--paper); }
+.ftable th, .ftable td { padding: 9px 11px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.ftable thead th { background: color-mix(in srgb, var(--era) 16%, var(--paper)); }
+@media (max-width: 599px) {
+  .ftable { padding: 0 8px; }
+  .ftable table { min-width: 0; font-size: 0.86rem; }
+  .ftable th, .ftable td { padding: 7px 6px; }
+}
+.ftree, .ftree ul { list-style: none; margin: 0; padding: 0; }
+.ftree { padding: 2px 14px 0; }
+.ftree ul { margin-left: 14px; padding-left: 16px; border-left: 3px solid color-mix(in srgb, var(--era) 35%, var(--paper)); }
+.ftree li { position: relative; }
+.ftree ul > li::before { content: ''; position: absolute; left: -16px; top: 22px; width: 14px; border-top: 3px solid color-mix(in srgb, var(--era) 35%, var(--paper)); }
+.ft-node { display: inline-block; margin: 5px 0; padding: 6px 12px; background: var(--paper); border: 2px solid var(--line); border-radius: 10px; }
+.ft-node span { display: block; font-size: 0.9rem; line-height: 1.5; color: var(--muted); }
+.fbars { list-style: none; margin: 0; padding: 0 14px; }
+.fbars li { display: grid; grid-template-columns: 6em 1fr; gap: 0 10px; align-items: center; margin-bottom: 10px; }
+.fbars small { grid-column: 2; color: var(--muted); }
+.fb-track { height: 18px; border-radius: 6px; background: var(--line); overflow: hidden; }
+.fb-track i { display: block; height: 100%; background: var(--era); }
+.ckings { display: block; width: 100%; max-width: 480px; height: auto; margin: 0 auto; }
+.kl { fill: none; stroke: color-mix(in srgb, var(--ink) 45%, var(--paper)); stroke-width: 2.5; }
+.kl.dash { stroke-dasharray: 6 5; }
+.kb { fill: color-mix(in srgb, var(--era) 18%, var(--paper)); stroke: var(--era); stroke-width: 2; }
+.kb-no { fill: var(--paper); stroke: var(--muted); stroke-dasharray: 5 4; }
+.kt { font-family: var(--font-display); font-size: 20px; fill: var(--ink); }
+.kt-no { font-size: 17px; fill: var(--muted); }
+.ckings a:hover .kb { stroke-width: 4; }
+@media (max-width: 480px) {
+  .ci { padding-left: 26px; }
+  .ci-thumb { width: 78px; height: 78px; }
+  .ci-link { padding: 11px 12px; gap: 10px; }
+  .chron-facts dl > div { grid-template-columns: 1fr; gap: 0; }
+  .mt { font-size: 24px; }
+  .mt-area { font-size: 29px; }
+}
+
 /* DARK-AUTO-START — tools/build-dark.js가 만든 구역이에요. 손으로 고치지 마세요. */
 :root[data-theme="dark"] {
   color-scheme: dark;
@@ -1587,4 +1747,55 @@ body { font-size: 1.0625rem; }
 :where(:root[data-theme="dark"]) .set-opts button { background: var(--paper-2); color: var(--ink); }
 :where(:root[data-theme="dark"]) .set-opts button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 :where(:root[data-theme="dark"]) .set-sample { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .chron-banner { background: var(--paper); color: var(--ink); }
+:where(:root[data-theme="dark"]) .chron-banner small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .chron-banner:hover { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .chron-flow button { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .cf-when { color: var(--muted); }
+:where(:root[data-theme="dark"]) .cf-gist { color: var(--muted); }
+:where(:root[data-theme="dark"]) .chron-filter button, :where(:root[data-theme="dark"]) .chron-eras button { background: var(--paper); }
+:where(:root[data-theme="dark"]) .chron-filter button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+:where(:root[data-theme="dark"]) .chron-part > header h2 { color: color-mix(in srgb, var(--era) 75%, var(--ink)); }
+:where(:root[data-theme="dark"]) .chron-part > header h2 small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .chron-part > header p { color: var(--muted); }
+:where(:root[data-theme="dark"]) .chron-part > header .mini { color: var(--ink); }
+:where(:root[data-theme="dark"]) .clist::before { background: color-mix(in srgb, var(--era) 35%, var(--paper)); }
+:where(:root[data-theme="dark"]) .ci::before { background: var(--paper); }
+:where(:root[data-theme="dark"]) .ci.major::before { background: var(--era); }
+:where(:root[data-theme="dark"]) .ci-link { background: var(--paper); color: var(--ink); }
+:where(:root[data-theme="dark"]) .ci-when { color: color-mix(in srgb, var(--era) 72%, var(--ink)); }
+:where(:root[data-theme="dark"]) .ci-sub { color: var(--muted); }
+:where(:root[data-theme="dark"]) .ci-read { color: color-mix(in srgb, var(--good) 62%, white); }
+:where(:root[data-theme="dark"]) .ci-thumb { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .chron-roll summary small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .roll a, :where(:root[data-theme="dark"]) .roll div { background: var(--paper-2); color: var(--ink); }
+:where(:root[data-theme="dark"]) .roll-no { color: color-mix(in srgb, var(--era) 75%, var(--ink)); }
+:where(:root[data-theme="dark"]) .roll-main small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .chron-kicker { color: var(--muted); }
+:where(:root[data-theme="dark"]) .ck-tag { background: color-mix(in srgb, var(--era) 14%, var(--paper)); color: var(--ink); }
+:where(:root[data-theme="dark"]) .chron-when { color: color-mix(in srgb, var(--era) 72%, var(--ink)); }
+:where(:root[data-theme="dark"]) .chron-text b { background: linear-gradient(transparent 65%, color-mix(in srgb, var(--era) 22%, var(--paper)) 65%); }
+:where(:root[data-theme="dark"]) .chron-pic, :where(:root[data-theme="dark"]) .chron-fig { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .chron-pic figcaption small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .chron-pic figcaption a { color: inherit; }
+:where(:root[data-theme="dark"]) .chron-fig figcaption { color: var(--muted); }
+:where(:root[data-theme="dark"]) .chron-facts dt { color: color-mix(in srgb, var(--era) 72%, var(--ink)); }
+:where(:root[data-theme="dark"]) .chron-note { background: color-mix(in srgb, var(--yellow) 16%, var(--paper)); }
+:where(:root[data-theme="dark"]) .chron-rel a { background: var(--paper-2); color: var(--ink); }
+:where(:root[data-theme="dark"]) .chron-rel small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .chron-step { background: var(--paper); color: var(--ink); }
+:where(:root[data-theme="dark"]) .chron-step small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .lg-cap { background: var(--ink); }
+:where(:root[data-theme="dark"]) .lg-win { background: var(--green); }
+:where(:root[data-theme="dark"]) .lg-bat { color: color-mix(in srgb, var(--red) 62%, white); }
+:where(:root[data-theme="dark"]) .fsteps li { background: var(--paper); }
+:where(:root[data-theme="dark"]) .fsteps li:not(:last-child)::after { color: var(--era); }
+:where(:root[data-theme="dark"]) .fs-when { color: color-mix(in srgb, var(--era) 72%, var(--ink)); }
+:where(:root[data-theme="dark"]) .ftable table { background: var(--paper); }
+:where(:root[data-theme="dark"]) .ftable thead th { background: color-mix(in srgb, var(--era) 16%, var(--paper)); }
+:where(:root[data-theme="dark"]) .ft-node { background: var(--paper); }
+:where(:root[data-theme="dark"]) .ft-node span { color: var(--muted); }
+:where(:root[data-theme="dark"]) .fbars small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .fb-track { background: var(--line); }
+:where(:root[data-theme="dark"]) .fb-track i { background: var(--era); }
 /* DARK-AUTO-END */
