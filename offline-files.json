@@ -38,6 +38,7 @@
   "js/chron-view.js",
   "js/family.js",
   "js/offline.js",
+  "js/sync.js",
   "icons/icon-512.png",
   "icons/icon-maskable-512.png"
  ],
@@ -448,5 +449,5 @@
   "img/notes/topic-jongmyo.jpg",
   "img/notes/topic-namhansanseong.jpg"
  ],
- "bytes": 32852303
+ "bytes": 32877106
 }

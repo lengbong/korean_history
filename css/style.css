@@ -571,7 +571,7 @@ body.no-player .tabs, body.no-player .hud-stat { display: none; }
 
 .field { display: block; border: 0; padding: 0; margin: 0 0 16px; }
 .field > span, .field legend { display: block; font-family: var(--font-display); font-size: 1.1rem; margin-bottom: 6px; padding: 0; }
-.field input[type="text"], .field input:not([type]) {
+.field input[type="text"], .field input[type="password"], .field input:not([type]) {
   width: 100%; padding: 12px 14px; border-radius: 14px; border: 3px solid var(--line);
   font: inherit; font-size: 1.15rem; background: var(--paper-2);
 }
@@ -1270,6 +1270,18 @@ body.grown .bubble h1 { font-size: clamp(1.4rem, 4vw, 1.8rem); }
 .settings .row-gap { display: flex; flex-wrap: wrap; gap: 8px; }
 .settings .btn { min-height: 44px; }
 
+/* ---------- ☁️ 로그인 ---------- */
+.account-form h2 { margin-bottom: 12px; }
+.account-form .set-opts { margin-bottom: 8px; }
+.account-form .field { margin-bottom: 12px; }
+.account-form .field .hint { display: block; margin: 4px 0 0; }
+.account-form .btn { width: 100%; }
+.acc-show { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+.acc-show input { width: 20px; height: 20px; flex: none; }
+.acc-msg { min-height: 1.6em; margin: 4px 0 8px; font-weight: 700; color: var(--bad); }
+.account-invite { margin-top: 18px; }
+.account-invite .row-gap { display: flex; flex-wrap: wrap; gap: 8px; }
+
 /* ---------- 🔎 글자 크기: --rs(1 ~ 1.35)만큼 본문 글자를 키워요 ---------- */
 html { font-size: calc(100% * var(--rs, 1)); }
 body { font-size: 1.0625rem; }
@@ -1690,7 +1702,7 @@ body { font-size: 1.0625rem; }
 :where(:root[data-theme="dark"]) .now { background: var(--yellow); color: #5a3d00; }
 :where(:root[data-theme="dark"]) .mini { background: var(--paper-2); }
 :where(:root[data-theme="dark"]) .mini.danger { color: color-mix(in srgb, var(--bad) 62%, white); }
-:where(:root[data-theme="dark"]) .field input[type="text"], :where(:root[data-theme="dark"]) .field input:not([type]) { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .field input[type="text"], :where(:root[data-theme="dark"]) .field input[type="password"], :where(:root[data-theme="dark"]) .field input:not([type]) { background: var(--paper-2); }
 :where(:root[data-theme="dark"]) .avatar-opt span { background: var(--paper-2); }
 :where(:root[data-theme="dark"]) .avatar-opt input:checked + span { background: #342d1c; }
 :where(:root[data-theme="dark"]) .level-opt span { background: var(--paper-2); }
@@ -1872,6 +1884,7 @@ body { font-size: 1.0625rem; }
 :where(:root[data-theme="dark"]) .set-opts button { background: var(--paper-2); color: var(--ink); }
 :where(:root[data-theme="dark"]) .set-opts button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 :where(:root[data-theme="dark"]) .set-sample { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .acc-msg { color: color-mix(in srgb, var(--bad) 62%, white); }
 :where(:root[data-theme="dark"]) .chron-banner { background: var(--paper); color: var(--ink); }
 :where(:root[data-theme="dark"]) .chron-banner small { color: var(--muted); }
 :where(:root[data-theme="dark"]) .chron-banner:hover { background: var(--paper-2); }
