@@ -85,6 +85,8 @@
       d.wrong[qid]++;
       if (d.wrong[qid] >= 2) delete d.wrong[qid];
     }
+    const act = A.getHook('activity'); // 오늘의 탐험(js/family.js)에 ‘오늘 한 일’로 적어요
+    if (act) act(A.me());
   }
 
   function unitProgress(id) {

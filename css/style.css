@@ -1467,6 +1467,131 @@ body { font-size: 1.0625rem; }
   .mt-area { font-size: 29px; }
 }
 
+/* ---------- 오늘의 탐험과 가족 놀이터 (js/family.js) ---------- */
+.today { border-color: color-mix(in srgb, var(--orange) 45%, white); }
+.today-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 14px; }
+.today-head h2 { margin: 0; }
+.today-head h2 small { font-family: var(--font-body); font-size: 0.9rem; color: var(--muted); margin-left: 4px; }
+.streak { padding: 4px 14px; border-radius: 999px; background: var(--paper-2); border: 2px solid var(--line); font-family: var(--font-display); color: var(--muted); }
+.streak.on { background: #fff1dc; border-color: #f6c88a; color: #a4500a; }
+.streak b { font-weight: 400; font-size: 1.2rem; }
+.week { list-style: none; display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin: 14px 0; padding: 0; }
+.week li { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.wk-day { font-size: 0.85rem; color: var(--muted); }
+.wk-dot { width: 100%; max-width: 46px; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; font-size: 1.15rem; line-height: 1; background: var(--paper-2); border: 2px dashed var(--line); }
+.week li.wk-on .wk-dot { background: #ffe9c2; border: 2px solid #f6c88a; }
+.week li.wk-now .wk-day { color: var(--ink); font-weight: 700; }
+.week li.wk-now .wk-dot { box-shadow: 0 0 0 3px color-mix(in srgb, var(--orange) 40%, transparent); }
+.anniv { background: #fff8e3; border-radius: 14px; padding: 10px 14px; margin: 0 0 12px; border-left: 6px solid var(--orange); }
+.anniv.soon { background: var(--paper-2); border-left-color: var(--line); }
+.anniv p { margin: 4px 0; }
+.anniv small { color: var(--muted); }
+.missions { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.mission { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 16px; background: var(--paper-2); border: 2px solid var(--line); }
+.mission.done { background: var(--good-bg); border-color: #9fd9bb; }
+.mission-check { flex: none; font-size: 1.6rem; line-height: 1; width: 36px; text-align: center; }
+.mission-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.mission-text b { font-family: var(--font-display); font-weight: 400; font-size: 1.1rem; }
+.mission-text small { color: var(--muted); font-size: 0.88rem; line-height: 1.35; }
+.mission-go {
+  flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 4px 14px;
+  border-radius: 14px; border: 2px solid var(--line); background: var(--paper); color: var(--ink);
+  font-family: var(--font-display); font-size: 1rem; text-decoration: none; cursor: pointer;
+}
+.mission-go:hover { border-color: var(--yellow); }
+.mission-thumb { width: 34px; height: 34px; border-radius: 10px; overflow: hidden; display: grid; place-items: center; font-size: 1.4rem; background: var(--paper-2); }
+.mission-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.today-foot { margin: 10px 0 0; }
+.fam-streaks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; padding-top: 10px; border-top: 2px dashed var(--line); }
+.fam-chip { padding: 3px 10px; border-radius: 999px; background: var(--paper-2); border: 2px solid var(--line); font-size: 0.92rem; }
+.fam-chip.me { border-color: #f6c88a; }
+.fam-chip b { font-weight: 400; font-family: var(--font-display); }
+.fam-chip small { color: var(--muted); }
+
+.toast {
+  position: fixed; left: 50%; bottom: calc(var(--tabbar-h) + 20px); transform: translateX(-50%); z-index: 60;
+  max-width: min(92vw, 460px); padding: 12px 18px; border-radius: 16px;
+  background: #3a2e27; color: #fff; font-family: var(--font-display); font-size: 1.05rem; text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3); animation: pop 0.25s ease;
+}
+
+.play-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 640px) { .play-grid { grid-template-columns: repeat(3, 1fr); } }
+.play-tile {
+  display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 18px;
+  text-decoration: none; color: #fff; background: var(--tile);
+  box-shadow: 0 5px 0 color-mix(in srgb, var(--tile) 70%, black); transition: transform 0.12s ease;
+}
+.play-tile:hover { transform: translateY(-2px); }
+.play-tile:active { transform: translateY(3px); box-shadow: 0 2px 0 color-mix(in srgb, var(--tile) 70%, black); }
+.play-emoji { flex: none; font-size: 2.2rem; line-height: 1; }
+.play-text { display: flex; flex-direction: column; }
+.play-text b { font-family: var(--font-display); font-weight: 400; font-size: 1.25rem; }
+.play-text small { opacity: 0.95; line-height: 1.35; }
+@media (min-width: 640px) { .play-tile { flex-direction: column; align-items: flex-start; } }
+
+/* 가족 대결 */
+.bt-players { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 10px; }
+.bt-player {
+  display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 8px; border-radius: 18px;
+  background: var(--paper-2); border: 3px solid var(--line); color: var(--ink); cursor: pointer; font-family: var(--font-body); font-size: 1rem;
+  opacity: 0.6;
+}
+.bt-player[aria-pressed="true"] { opacity: 1; border-color: var(--red); background: #fdecec; }
+.bt-player b { font-family: var(--font-display); font-weight: 400; font-size: 1.15rem; }
+.bt-player small { color: var(--muted); }
+.bt-avatar { font-size: 2.2rem; line-height: 1.1; }
+.bt-board { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 12px; }
+.bt-score { padding: 4px 12px; border-radius: 999px; background: var(--paper); border: 2px solid var(--line); font-size: 0.95rem; }
+.bt-score.now { border-color: var(--red); background: #fdecec; }
+.bt-score b { font-family: var(--font-display); font-weight: 400; font-size: 1.1rem; margin-left: 2px; }
+.bt-handoff { text-align: center; }
+.bt-handoff h1 { margin: 4px 0; font-size: clamp(1.8rem, 6vw, 2.6rem); }
+.bt-round { font-family: var(--font-display); color: var(--muted); margin: 0; }
+.bt-big { font-size: 6rem; line-height: 1.1; animation: bob 2s ease-in-out infinite; }
+.bt-rank { list-style: none; margin: 14px auto; padding: 0; max-width: 420px; display: grid; gap: 8px; text-align: left; }
+.bt-rank li { display: flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 16px; background: var(--paper-2); border: 2px solid var(--line); }
+.bt-rank li.win { background: #fff1dc; border-color: #f6c88a; }
+.bt-rank .bt-avatar { font-size: 1.7rem; }
+.bt-rank b { flex: 1; font-family: var(--font-display); font-weight: 400; font-size: 1.2rem; }
+.bt-medal { font-size: 1.5rem; }
+.bt-pts { font-family: var(--font-display); font-size: 1.15rem; }
+
+/* 짝 맞추기 */
+.match-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.match-grid.n12 { grid-template-columns: repeat(3, 1fr); }
+@media (min-width: 560px) { .match-grid.n12 { grid-template-columns: repeat(4, 1fr); } }
+.mtile {
+  position: relative; aspect-ratio: 3 / 4; padding: 0; border-radius: 14px; cursor: pointer; overflow: hidden;
+  border: 3px solid #d97a1c; background: var(--orange); color: var(--ink); font-family: var(--font-body);
+  transition: transform 0.15s ease;
+}
+.mtile:hover:not(.up) { transform: translateY(-2px); }
+.mt-back { position: absolute; inset: 0; display: grid; place-items: center; font-size: 2rem; }
+.mt-front { position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 2px; padding: 4px; }
+.mtile.up { background: var(--paper); border-color: var(--line); cursor: default; animation: flipIn 0.3s ease; }
+.mtile.up .mt-back { display: none; }
+.mtile.up .mt-front { display: flex; }
+.mtile.found { border-color: #9fd9bb; background: var(--good-bg); }
+.mt-pic { width: 100%; flex: 1; min-height: 0; border-radius: 8px; overflow: hidden; display: grid; place-items: center; font-size: 2rem; }
+.mt-pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mt-name { font-family: var(--font-display); font-size: 0.82rem; line-height: 1.2; text-align: center; }
+.mt-txt { font-size: 0.86rem; line-height: 1.3; text-align: center; word-break: keep-all; }
+@media (min-width: 560px) { .mt-name { font-size: 1rem; } .mt-txt { font-size: 1.05rem; } .mt-back { font-size: 2.8rem; } }
+.match-msg { margin: 12px 0; padding: 10px 14px; border-radius: 14px; background: var(--paper); border: 2px solid var(--line); min-height: 48px; }
+
+/* 사진 보고 맞히기 */
+.pq-photo { margin: 0 auto 12px; max-width: 420px; }
+.pq-photo img { display: block; width: 100%; max-height: 46vh; object-fit: contain; border-radius: 16px; background: var(--paper-2); }
+.pq-photo figcaption { display: flex; flex-direction: column; gap: 2px; margin-top: 6px; font-size: 0.86rem; color: var(--muted); }
+.pq-photo small { font-size: 0.72rem; word-break: break-all; }
+.pq-photo small a { color: inherit; }
+.qtype .chip { vertical-align: middle; }
+
+/* 오프라인으로 쓰기 (js/offline.js) */
+.off-state { margin: 4px 0 8px; }
+.off-bar { margin: 8px 0; }
+
 /* DARK-AUTO-START — tools/build-dark.js가 만든 구역이에요. 손으로 고치지 마세요. */
 :root[data-theme="dark"] {
   color-scheme: dark;
@@ -1811,4 +1936,40 @@ body { font-size: 1.0625rem; }
 :where(:root[data-theme="dark"]) .fbars small { color: var(--muted); }
 :where(:root[data-theme="dark"]) .fb-track { background: var(--line); }
 :where(:root[data-theme="dark"]) .fb-track i { background: var(--era); }
+:where(:root[data-theme="dark"]) .today { border-color: color-mix(in srgb, var(--orange) 45%, var(--paper)); }
+:where(:root[data-theme="dark"]) .today-head h2 small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .streak { background: var(--paper-2); color: var(--muted); }
+:where(:root[data-theme="dark"]) .streak.on { background: #32291b; border-color: #a07233; color: #e8c9af; }
+:where(:root[data-theme="dark"]) .wk-day { color: var(--muted); }
+:where(:root[data-theme="dark"]) .wk-dot { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .week li.wk-on .wk-dot { background: #3a301f; border: 2px solid #a07233; }
+:where(:root[data-theme="dark"]) .week li.wk-now .wk-day { color: var(--ink); }
+:where(:root[data-theme="dark"]) .anniv { background: #302a1a; }
+:where(:root[data-theme="dark"]) .anniv.soon { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .anniv small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .mission { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .mission.done { background: var(--good-bg); border-color: #4d8266; }
+:where(:root[data-theme="dark"]) .mission-text small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .mission-go { background: var(--paper); color: var(--ink); }
+:where(:root[data-theme="dark"]) .mission-thumb { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .fam-chip { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .fam-chip.me { border-color: #a07233; }
+:where(:root[data-theme="dark"]) .fam-chip small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .toast { background: #3a2e27; color: #fff; }
+:where(:root[data-theme="dark"]) .play-tile { color: #fff; background: var(--tile); }
+:where(:root[data-theme="dark"]) .bt-player { background: var(--paper-2); color: var(--ink); }
+:where(:root[data-theme="dark"]) .bt-player[aria-pressed="true"] { background: #2c1b1b; }
+:where(:root[data-theme="dark"]) .bt-player small { color: var(--muted); }
+:where(:root[data-theme="dark"]) .bt-score { background: var(--paper); }
+:where(:root[data-theme="dark"]) .bt-score.now { background: #2c1b1b; }
+:where(:root[data-theme="dark"]) .bt-round { color: var(--muted); }
+:where(:root[data-theme="dark"]) .bt-rank li { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .bt-rank li.win { background: #32291b; border-color: #a07233; }
+:where(:root[data-theme="dark"]) .mtile { background: var(--orange); color: var(--ink); }
+:where(:root[data-theme="dark"]) .mtile.up { background: var(--paper); }
+:where(:root[data-theme="dark"]) .mtile.found { border-color: #4d8266; background: var(--good-bg); }
+:where(:root[data-theme="dark"]) .match-msg { background: var(--paper); }
+:where(:root[data-theme="dark"]) .pq-photo img { background: var(--paper-2); }
+:where(:root[data-theme="dark"]) .pq-photo figcaption { color: var(--muted); }
+:where(:root[data-theme="dark"]) .pq-photo small a { color: inherit; }
 /* DARK-AUTO-END */

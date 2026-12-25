@@ -17,6 +17,7 @@
 (() => {
   'use strict';
   const A = window.HistoryApp;
+  if (!A || !A.syncPort) return; // 저장해 둔 옛 app.js와 섞여 열렸을 때 (다음에 열면 맞춰져요)
   const P = A.syncPort;
   const URL_BASE = 'https://abntaxzhhjezlkbkuxoz.supabase.co/rest/v1/rpc/';
   // 브라우저에 공개해도 되는 열쇠예요. 이 열쇠로는 history_* 함수만 부를 수 있고 표는 볼 수 없어요.
@@ -85,6 +86,15 @@
       out.nations.best = maxMap(ln.best, rn.best);
     }
     if (l.exam || r.exam) out.exam = mergeExam(known, obj(b.exam), obj(l.exam), obj(r.exam));
+    if (l.daily || r.daily) {
+      const [bd, ld, rd] = [obj(b.daily), obj(l.daily), obj(r.daily)];
+      out.daily = mapOf(bd, ld, rd, (x, y, z) => three(known, x, y, z));
+      out.daily.best = Math.max(num(ld.best), num(rd.best));
+      // 같은 날 두 기기에서 한 일은 모두 한 것으로 쳐요
+      out.daily.days = mapOf(bd.days, ld.days, rd.days, (x, y, z) => (y && z
+        ? Object.assign({}, z, y, { m: union(y.m, z.m) }, y.bonus || z.bonus ? { bonus: 1 } : {})
+        : three(known, x, y, z)));
+    }
     return out;
   }
 
@@ -155,7 +165,14 @@
     const before = stable(st.players);
     let base = s.base;
     if (!base) base = joinSameNames(remote);
-    st.players = clone(mergePlayers(base, clone(st.players), clone(remote)));
+    // 가족 대결처럼 대원 객체를 붙잡고 있는 화면이 있어서, 있던 객체는 그대로 두고 내용만 바꿔요
+    const held = new Map(st.players.map(p => [p.id, p]));
+    st.players = clone(mergePlayers(base, clone(st.players), clone(remote))).map(p => {
+      const old = held.get(p.id);
+      if (!old) return p;
+      Object.keys(old).forEach(k => { if (!has(p, k)) delete old[k]; });
+      return Object.assign(old, p);
+    });
     s.base = remote;
     s.rev = rev;
     P.persist();

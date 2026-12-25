@@ -454,6 +454,7 @@
     const p = me();
     p.stars += stars;
     cards.forEach(c => { if (!p.cards.includes(c.id)) p.cards.push(c.id); });
+    hook('activity', p); // 오늘의 탐험(js/family.js)이 ‘오늘 한 일’로 적어 둬요
     save();
     renderHud();
   }
@@ -477,7 +478,7 @@
   }
 
   function setActiveTab(page) {
-    const tab = { era: 'timeline', chron: 'timeline', nations: 'timeline', nation: 'timeline', nstory: 'timeline', nquiz: 'quiz' }[page] || page;
+    const tab = { daily: 'home', play: 'home', battle: 'home', match: 'home', photo: 'home', era: 'timeline', chron: 'timeline', nations: 'timeline', nation: 'timeline', nstory: 'timeline', nquiz: 'quiz' }[page] || page;
     document.querySelectorAll('.tabs a').forEach(a => {
       if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
@@ -552,6 +553,7 @@
           <p>나는 역사 탐험대장 <b>범이</b>야. 오늘은 어떤 모험을 떠나 볼까?</p>`}
         </div>
       </section>
+      ${hook('homeTop')}
       ${g ? examBanner : ''}
       <nav class="menu-grid" aria-label="${g ? '메뉴 고르기' : '놀이 고르기'}">
         ${g ? `
@@ -1359,7 +1361,8 @@
           <input type="file" id="backup-file" accept=".json,.txt,application/json,text/plain" hidden>
         </div>
         <p class="hint" id="backup-msg" role="status"></p>
-      </div>`;
+      </div>
+      ${hook('settings')}`;
   }
   function openSettings() {
     openModal(`<div class="settings" id="settings">${settingsHtml()}</div>`, '설정');
@@ -1426,7 +1429,7 @@
     if (!STORY_MODES[p.storyMode]) delete p.storyMode;
     if (p.ui && typeof p.ui === 'object') p.ui = { theme: THEMES[p.ui.theme] ? p.ui.theme : 'light', font: FONT_SCALES[p.ui.font] ? Number(p.ui.font) : 0 };
     else delete p.ui;
-    ['nations', 'exam'].forEach(k => { if (p[k] && (typeof p[k] !== 'object' || Array.isArray(p[k]))) delete p[k]; });
+    ['nations', 'exam', 'daily'].forEach(k => { if (p[k] && (typeof p[k] !== 'object' || Array.isArray(p[k]))) delete p[k]; });
     return p;
   }
   function loadBackup(file) {
@@ -1471,6 +1474,9 @@
     award, cardTile, rewardCards, speakBtn, stopSpeak, cardById, eraById,
     grown, praise, wrongMsg, storyMode, setStoryMode, STORY_MODES, loadDeep, readMin,
     loadVideos, videoPanel, ytGroup, viewEra, setTrack, syncPort,
+    // 가족 놀이터·오늘의 탐험(js/family.js)에서 써요
+    players: () => state.players, renderHud, takeLocked, cardPhoto, photoCredit, eraChip, deepOf,
+    TRACKS, LEVELS, ALL_CARDS, ALL_QUESTIONS, ALL_ERAS,
   };
 
   // ---------- 이벤트 ----------
