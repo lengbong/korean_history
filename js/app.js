@@ -76,8 +76,9 @@
   const cardsOfEra = id => ALL_CARDS.filter(c => c.era === id);
   const cardsOfTrack = t => ALL_CARDS.filter(c => trackOf(c) === t);
 
-  // ---------- 저장 (이 기기의 브라우저에만) ----------
+  // ---------- 저장 (이 기기의 브라우저에 먼저. 로그인했으면 js/sync.js가 서버와 맞춰요) ----------
   let state = load();
+  const syncPort = { state: () => state, persist: () => persist(), cleanPlayer: raw => cleanPlayer(raw), refresh: () => refresh(), onSave: null };
 
   function load() {
     const empty = { players: [], currentId: null, sound: true, track: 'kr', orderMode: 'kr', ui: {} };
@@ -96,8 +97,12 @@
     }
   }
 
-  function save() {
+  function persist() {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { /* 저장이 막힌 브라우저 */ }
+  }
+  function save() {
+    persist();
+    if (syncPort.onSave) syncPort.onSave();
   }
 
   function blankPlayer() {
@@ -468,7 +473,7 @@
       <a class="hud-player" href="#/players" title="대원 바꾸기"><span class="hud-avatar" aria-hidden="true">${p.avatar}</span><span class="hud-name">${esc(p.name)}</span><span class="visually-hidden"> 대원 (대원 바꾸기)</span></a>
       <span class="hud-stat" title="모은 별"><span aria-hidden="true">⭐</span><span class="visually-hidden">별</span><b>${p.stars}</b></span>
       <span class="hud-stat" title="모은 카드"><span aria-hidden="true">🃏</span><span class="visually-hidden">카드</span><b>${p.cards.length}</b></span>` : '') +
-      `<button class="hud-sound" type="button" data-action="settings" title="설정: 효과음·화면·글자 크기·기록 백업"><span aria-hidden="true">⚙️</span><span class="visually-hidden">설정</span></button>`;
+      `<button class="hud-sound" type="button" data-action="settings" title="설정: 효과음·화면·글자 크기·로그인·기록 백업"><span aria-hidden="true">⚙️</span><span class="visually-hidden">설정</span></button>`;
   }
 
   function setActiveTab(page) {
@@ -502,6 +507,19 @@
     setActiveTab(page);
     window.scrollTo(0, 0);
     focusHeading();
+  }
+
+  // 다른 기기의 기록을 받아 왔을 때: 하던 문제나 읽던 글은 건드리지 않고, 목록 화면만 다시 그려요
+  function refresh() {
+    if (!me() && state.players.length) { state.currentId = state.players[0].id; persist(); }
+    if (!me()) { closeModal(false); route(); return; }
+    renderHud();
+    const page = location.hash.replace(/^#\/?/, '').split('/')[0] || 'home';
+    const typing = document.activeElement && document.activeElement.closest && document.activeElement.closest('#new-player');
+    if (document.getElementById('modal') || typing || !['home', 'timeline', 'cards', 'players'].includes(page)) return;
+    const y = window.scrollY;
+    route();
+    window.scrollTo(0, y);
   }
 
   // ---------- 홈 ----------
@@ -1286,7 +1304,8 @@
           <div class="levels">${[1, 2, 3].map(l => `<label class="level-opt"><input type="radio" name="level" value="${l}" ${l === 1 ? 'checked' : ''}><span><b>${LEVELS[l].icon} ${LEVELS[l].name}</b><small>${LEVELS[l].hint}</small></span></label>`).join('')}</div>
         </fieldset>
         <button class="btn btn-green" type="submit">🚀 탐험 시작!</button>
-      </form>` : `<p class="hint">대원은 ${MAX_PLAYERS}명까지 등록할 수 있어요.</p>`}`;
+      </form>` : `<p class="hint">대원은 ${MAX_PLAYERS}명까지 등록할 수 있어요.</p>`}
+      ${hook('players')}`;
   }
 
   function addPlayer(form) {
@@ -1309,7 +1328,7 @@
   function deletePlayer(id) {
     const p = state.players.find(x => x.id === id);
     if (!p) return;
-    if (!window.confirm(`정말 ‘${p.name}’ 대원의 기록을 모두 지울까요?\n지운 기록은 되돌릴 수 없어요.`)) return;
+    if (!window.confirm(`정말 ‘${p.name}’ 대원의 기록을 모두 지울까요?\n지운 기록은 되돌릴 수 없어요.${state.sync && state.sync.token ? '\n로그인한 다른 기기에서도 지워져요.' : ''}`)) return;
     state.players = state.players.filter(x => x.id !== id);
     if (state.currentId === id) state.currentId = state.players[0] ? state.players[0].id : null;
     save();
@@ -1330,8 +1349,9 @@
       <div class="set-row"><h3>🔎 글자 크기</h3>${pick3('font', u.font, FONT_NAMES.map((n, i) => [i, n]))}
         <p class="set-sample">긴 글을 읽기 편한 크기로 골라 보세요. 세종은 1446년 훈민정음을 반포했습니다.</p></div>
       <p class="hint">${p ? `화면과 글자 크기는 <b>${esc(p.name)}</b> 대원에게만 적용돼요. 대원마다 따로 정할 수 있어요.` : '대원을 등록하면 화면과 글자 크기를 대원마다 따로 정할 수 있어요.'}</p>
+      ${hook('account')}
       <div class="set-row"><h3>💾 학습 기록 백업</h3>
-        <p class="hint">학습 기록은 이 기기의 브라우저에만 저장돼요. 휴대폰을 바꾸거나 브라우저 기록을 지우기 전에 파일로 저장해 두면, 다른 기기에서 불러올 수 있어요.</p>
+        <p class="hint">로그인하지 않으면 학습 기록은 이 기기의 브라우저에만 저장돼요. 휴대폰을 바꾸거나 브라우저 기록을 지우기 전에 파일로 저장해 두면, 다른 기기에서 불러올 수 있어요.</p>
         <div class="row-gap">
           <button class="btn btn-ghost" type="button" data-action="backup-save" ${state.players.length ? '' : 'disabled'}>💾 파일로 저장</button>
           ${canShare ? `<button class="btn btn-ghost" type="button" data-action="backup-share" ${state.players.length ? '' : 'disabled'}>📤 보내기(공유)</button>` : ''}
@@ -1361,7 +1381,7 @@
   function backupFile(ext) {
     const d = new Date();
     const stamp = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
-    const body = JSON.stringify({ app: 'beomi-history', version: 1, savedAt: d.toISOString(), state });
+    const body = JSON.stringify({ app: 'beomi-history', version: 1, savedAt: d.toISOString(), state: Object.assign({}, state, { sync: undefined }) }); // 로그인 표는 파일에 담지 않아요
     return new File([body], `history-backup-${stamp}.${ext}`, { type: ext === 'txt' ? 'text/plain' : 'application/json' });
   }
   const backupMsg = text => { const el = document.getElementById('backup-msg'); if (el) el.textContent = text; };
@@ -1450,7 +1470,7 @@
     me, save, esc, shuffle, pick, sfx, confetti, openModal, closeModal, focusHeading,
     award, cardTile, rewardCards, speakBtn, stopSpeak, cardById, eraById,
     grown, praise, wrongMsg, storyMode, setStoryMode, STORY_MODES, loadDeep, readMin,
-    loadVideos, videoPanel, ytGroup, viewEra, setTrack,
+    loadVideos, videoPanel, ytGroup, viewEra, setTrack, syncPort,
   };
 
   // ---------- 이벤트 ----------
