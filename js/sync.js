@@ -1,7 +1,7 @@
 /*
  * 범이의 역사 탐험대 — 로그인과 기기 사이 기록 맞추기
  *
- * 기록은 늘 이 기기에 먼저 저장하고(js/app.js), 로그인했을 때만 서버(Supabase)와 맞춰요.
+ * 로그인해야 쓸 수 있어요(잠금 화면은 js/app.js의 viewGate). 기록은 늘 이 기기에 먼저 저장하고(js/app.js) 서버(Supabase)와 맞춰요.
  * 두 기기에서 따로 공부해도 기록이 사라지지 않도록, 마지막으로 맞춘 기록(base)을 기준으로
  * ‘이 기기에서 바뀐 것’과 ‘서버에서 바뀐 것’을 합쳐요(덮어쓰지 않아요).
  *
@@ -224,6 +224,7 @@
         const now = S();
         if (now) { now.token = null; P.persist(); }
         setStatus('expired');
+        P.refresh(); // 잠금 화면으로 돌아가요
       } else {
         setStatus(e.code === 'too_big' ? 'too_big' : 'error');
         if (e.code !== 'too_big') later(60000);
@@ -385,7 +386,7 @@
     const s = S();
     if (!s || !s.token) {
       return `<div class="set-row"><h3>☁️ 다른 기기에서 이어 하기</h3>
-        <p class="hint">${s && s.owner ? `‘${esc(s.owner)}’ 계정에서 로그아웃된 상태예요. 다시 로그인하면 그동안의 기록을 합쳐요.` : '로그인하면 휴대폰, 태블릿, 컴퓨터에서 같은 기록으로 이어서 공부할 수 있어요.'}</p>
+        <p class="hint">${s && s.owner ? `‘${esc(s.owner)}’ 계정에서 로그아웃된 상태예요. 다시 로그인하면 그동안의 기록을 합쳐요.` : '로그인해야 역사 탐험대를 쓸 수 있어요.'}</p>
         <div class="row-gap"><button class="btn btn-ghost" type="button" data-acc="login">로그인</button>
         ${s && s.owner ? '' : '<button class="btn btn-ghost" type="button" data-acc="signup">가족 계정 만들기</button>'}</div></div>`;
     }
@@ -398,13 +399,15 @@
       </div>
       <label class="acc-show"><input type="checkbox" id="acc-wipe"> 로그아웃할 때 이 기기의 기록 지우기 (남의 기기일 때)</label></div>`;
   });
-  A.registerHook('players', () => {
+  // 로그인하지 않았을 때 나오는 잠금 화면(js/app.js의 viewGate)에 들어가요
+  A.registerHook('gate', () => {
     const s = S();
-    if (s && s.token) return '';
-    return `<section class="panel account-invite"><h2>☁️ 다른 기기에서 하던 기록이 있나요?</h2>
-      <p>로그인하면 그 기록 그대로 이어서 할 수 있어요.</p>
-      <div class="row-gap"><button class="btn btn-ghost" type="button" data-acc="login">로그인</button>
-      <button class="btn btn-ghost" type="button" data-acc="signup">가족 계정 만들기</button></div></section>`;
+    const note = status === 'expired' ? ERR.session
+      : s && s.owner ? `‘${esc(s.owner)}’ 계정에서 로그아웃된 상태예요.` : '';
+    return `${note ? `<p class="gate-note" role="status">${note}</p>` : ''}
+      <div class="cta-row"><button class="btn btn-green" type="button" data-acc="login">☁️ 로그인</button>
+      <button class="btn btn-ghost" type="button" data-acc="signup">처음이에요 (가족 계정 만들기)</button></div>
+      <p class="hint">계정을 만들려면 가족 가입 코드가 필요해요. 한 번 로그인하면 이 기기에서는 로그아웃할 때까지 인터넷 없이도 쓸 수 있어요.</p>`;
   });
 
   document.addEventListener('click', e => {

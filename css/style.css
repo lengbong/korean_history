@@ -1279,8 +1279,10 @@ body.grown .bubble h1 { font-size: clamp(1.4rem, 4vw, 1.8rem); }
 .acc-show { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
 .acc-show input { width: 20px; height: 20px; flex: none; }
 .acc-msg { min-height: 1.6em; margin: 4px 0 8px; font-weight: 700; color: var(--bad); }
-.account-invite { margin-top: 18px; }
-.account-invite .row-gap { display: flex; flex-wrap: wrap; gap: 8px; }
+body.locked .tabs, body.locked .footer { display: none; }
+.gate { text-align: center; }
+.gate .cta-row { margin-top: 6px; }
+.gate-note { font-weight: 700; }
 
 /* ---------- 🔎 글자 크기: --rs(1 ~ 1.35)만큼 본문 글자를 키워요 ---------- */
 html { font-size: calc(100% * var(--rs, 1)); }

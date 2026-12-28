@@ -97,6 +97,9 @@
     }
   }
 
+  // 로그인한 기기에서만 쓸 수 있어요. 한 번 로그인하면 로그아웃할 때까지 인터넷 없이도 열려요
+  const locked = () => !(state.sync && state.sync.token);
+
   function persist() {
     try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) { /* 저장이 막힌 브라우저 */ }
   }
@@ -466,7 +469,8 @@
 
   // ---------- 머리글 ----------
   function renderHud() {
-    const p = me();
+    const p = locked() ? null : me();
+    document.body.classList.toggle('locked', locked());
     document.body.classList.toggle('no-player', !p);
     document.body.classList.toggle('grown', grown());
     applyUi();
@@ -498,6 +502,14 @@
     closeModal(false);
     const [rawPage, arg] = location.hash.replace(/^#\/?/, '').split('/');
     const page = rawPage || 'home';
+    if (locked()) {
+      // 주소는 그대로 두어서, 로그인하면 보려던 화면이 열려요
+      viewGate();
+      renderHud();
+      window.scrollTo(0, 0);
+      focusHeading();
+      return;
+    }
     if (!me() && page !== 'players') {
       location.replace('#/players');
       return;
@@ -513,6 +525,8 @@
   // 다른 기기의 기록을 받아 왔을 때: 하던 문제나 읽던 글은 건드리지 않고, 목록 화면만 다시 그려요
   function refresh() {
     if (!me() && state.players.length) { state.currentId = state.players[0].id; persist(); }
+    // 로그인했거나 로그인이 풀렸으면 화면을 통째로 바꿔요
+    if (locked() || document.body.classList.contains('locked')) { route(); return; }
     if (!me()) { closeModal(false); route(); return; }
     renderHud();
     const page = location.hash.replace(/^#\/?/, '').split('/')[0] || 'home';
@@ -521,6 +535,22 @@
     const y = window.scrollY;
     route();
     window.scrollTo(0, y);
+  }
+
+  // ---------- 잠금 화면 (로그인 전) ----------
+  function viewGate() {
+    $app.innerHTML = `
+      <section class="hero">
+        <div class="mascot" aria-hidden="true">🐯</div>
+        <div class="bubble">
+          <h1>로그인하고 탐험을 시작해요</h1>
+          <p>역사 탐험대는 가족 계정으로 로그인한 사람만 쓸 수 있어요.</p>
+        </div>
+      </section>
+      <section class="panel gate">
+        ${hooks.gate ? hook('gate') : '<p>로그인 기능을 불러오지 못했어요. 인터넷 연결을 확인하고 화면을 새로 고쳐 주세요.</p>'}
+        ${state.players.length ? '<p class="hint">이 기기에 쌓아 둔 기록은 그대로 있어요. 로그인하면 계정의 기록과 합쳐요.</p>' : ''}
+      </section>`;
   }
 
   // ---------- 홈 ----------
@@ -1306,8 +1336,7 @@
           <div class="levels">${[1, 2, 3].map(l => `<label class="level-opt"><input type="radio" name="level" value="${l}" ${l === 1 ? 'checked' : ''}><span><b>${LEVELS[l].icon} ${LEVELS[l].name}</b><small>${LEVELS[l].hint}</small></span></label>`).join('')}</div>
         </fieldset>
         <button class="btn btn-green" type="submit">🚀 탐험 시작!</button>
-      </form>` : `<p class="hint">대원은 ${MAX_PLAYERS}명까지 등록할 수 있어요.</p>`}
-      ${hook('players')}`;
+      </form>` : `<p class="hint">대원은 ${MAX_PLAYERS}명까지 등록할 수 있어요.</p>`}`;
   }
 
   function addPlayer(form) {
@@ -1353,7 +1382,7 @@
       <p class="hint">${p ? `화면과 글자 크기는 <b>${esc(p.name)}</b> 대원에게만 적용돼요. 대원마다 따로 정할 수 있어요.` : '대원을 등록하면 화면과 글자 크기를 대원마다 따로 정할 수 있어요.'}</p>
       ${hook('account')}
       <div class="set-row"><h3>💾 학습 기록 백업</h3>
-        <p class="hint">로그인하지 않으면 학습 기록은 이 기기의 브라우저에만 저장돼요. 휴대폰을 바꾸거나 브라우저 기록을 지우기 전에 파일로 저장해 두면, 다른 기기에서 불러올 수 있어요.</p>
+        <p class="hint">휴대폰을 바꾸거나 브라우저 기록을 지우기 전에 파일로 저장해 두면, 다른 기기에서 불러올 수 있어요.</p>
         <div class="row-gap">
           <button class="btn btn-ghost" type="button" data-action="backup-save" ${state.players.length ? '' : 'disabled'}>💾 파일로 저장</button>
           ${canShare ? `<button class="btn btn-ghost" type="button" data-action="backup-share" ${state.players.length ? '' : 'disabled'}>📤 보내기(공유)</button>` : ''}
